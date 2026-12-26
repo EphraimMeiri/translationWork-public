@@ -111,6 +111,8 @@ Each `he/` directory contains Hebrew Markdown. Files ending in `.doubts.md` reco
 
 ## Source text
 
+**[Browse original OCR by work](ocr/README.md)** · [Journal volumes and download sources](ocr/journals.md)
+
 Raw OCR contains recognition errors and missing passages. The collection has no complete parallel transcription. The original PDFs and full journal dumps are omitted.
 
 - [Krauss I–III and Löw, Aramaeische Pflanzennamen](mishnah-panel/txt/) use Internet Archive item identifiers as filenames.
