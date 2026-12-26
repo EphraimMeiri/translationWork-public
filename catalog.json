@@ -1,0 +1,2643 @@
+{
+  "schema_version": 1,
+  "credit": "תיקון טבת / Ephraim Meiri and contributors",
+  "project_license": "CC-BY-4.0",
+  "license_scope": "Project contributions only",
+  "repository": "https://github.com/EphraimMeiri/translationWork-public",
+  "works": [
+    {
+      "id": "aptowitzer-schriftwort",
+      "citation": "V. Aptowitzer, *Das Schriftwort in der rabbinischen Literatur* I–V, 1906–1915",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/aptowitzer-schriftwort.docx",
+      "markdown": "markdown/he/aptowitzer-schriftwort.md",
+      "jsonl": "records/aptowitzer-schriftwort.jsonl",
+      "paragraphs": 4901,
+      "footnotes": 2521,
+      "ocr_ids": [
+        "aptowitzer-schriftwort"
+      ],
+      "related_files": [
+        "aptowitzer-schriftwort/he/001.doubts.md",
+        "aptowitzer-schriftwort/he/001.md",
+        "aptowitzer-schriftwort/he/021.doubts.md",
+        "aptowitzer-schriftwort/he/021.md",
+        "aptowitzer-schriftwort/he/042.doubts.md",
+        "aptowitzer-schriftwort/he/042.md",
+        "aptowitzer-schriftwort/he/065.doubts.md",
+        "aptowitzer-schriftwort/he/065.md",
+        "aptowitzer-schriftwort/he/091.doubts.md",
+        "aptowitzer-schriftwort/he/091.md",
+        "aptowitzer-schriftwort/he/117.doubts.md",
+        "aptowitzer-schriftwort/he/117.md",
+        "aptowitzer-schriftwort/he/145.doubts.md",
+        "aptowitzer-schriftwort/he/145.md",
+        "aptowitzer-schriftwort/he/171.doubts.md",
+        "aptowitzer-schriftwort/he/171.md",
+        "aptowitzer-schriftwort/he/193.doubts.md",
+        "aptowitzer-schriftwort/he/193.md",
+        "aptowitzer-schriftwort/he/215.doubts.md",
+        "aptowitzer-schriftwort/he/215.md",
+        "aptowitzer-schriftwort/he/243.doubts.md",
+        "aptowitzer-schriftwort/he/243.md",
+        "aptowitzer-schriftwort/he/269.doubts.md",
+        "aptowitzer-schriftwort/he/269.md",
+        "aptowitzer-schriftwort/he/295.doubts.md",
+        "aptowitzer-schriftwort/he/295.md",
+        "aptowitzer-schriftwort/he/327.doubts.md",
+        "aptowitzer-schriftwort/he/327.md",
+        "aptowitzer-schriftwort/he/353.doubts.md",
+        "aptowitzer-schriftwort/he/353.md",
+        "aptowitzer-schriftwort/he/380.doubts.md",
+        "aptowitzer-schriftwort/he/380.md"
+      ]
+    },
+    {
+      "id": "bacher-agron",
+      "citation": "W. Bacher, *Ein räthselhaftes Wort in Saadja’s Agrôn* / *Noch einmal das räthselhafte Wort in Saadja’s Agron*, MGWJ 39 (1894–1895)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-agron.docx",
+      "markdown": "markdown/he/bacher-agron.md",
+      "jsonl": "records/bacher-agron.jsonl",
+      "paragraphs": 18,
+      "footnotes": 0,
+      "ocr_ids": [
+        "bacher-agron-1",
+        "bacher-agron-2"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/agron.doubts.md",
+        "bacher-mgwj/he/agron.md"
+      ]
+    },
+    {
+      "id": "bacher-bab-supplement",
+      "citation": "W. Bacher, *Ergänzungen und Berichtigungen zur „Agada der babylonischen Amoräer“*, Frankfurt a. M. 1913",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-bab-supplement.docx",
+      "markdown": "markdown/he/bacher-bab-supplement.md",
+      "jsonl": "records/bacher-bab-supplement.jsonl",
+      "paragraphs": 97,
+      "footnotes": 0,
+      "ocr_ids": [
+        "bacher-bab-amoraer-ergaenzungen-1913"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "bacher-bab",
+      "citation": "W. Bacher, *Die Agada der babylonischen Amoräer*, Strassburg 1878",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-bab.docx",
+      "markdown": "markdown/he/bacher-bab.md",
+      "jsonl": "records/bacher-bab.jsonl",
+      "paragraphs": 224,
+      "footnotes": 846,
+      "ocr_ids": [
+        "bacher-bab-1878",
+        "bacher-bab-ocr"
+      ],
+      "related_files": [
+        "bacher-bab/he/b1.doubts.md",
+        "bacher-bab/he/b1.md",
+        "bacher-bab/he/b2.doubts.md",
+        "bacher-bab/he/b2.md",
+        "bacher-bab/he/b3.doubts.md",
+        "bacher-bab/he/b3.md",
+        "bacher-bab/he/b4.doubts.md",
+        "bacher-bab/he/b4.md",
+        "bacher-bab/he/b5.doubts.md",
+        "bacher-bab/he/b5.md",
+        "bacher-bab/he/b6.doubts.md",
+        "bacher-bab/he/b6.md",
+        "bacher-bab/he/b7.doubts.md",
+        "bacher-bab/he/b7.md",
+        "bacher-bab/review/b1.changes.md",
+        "bacher-bab/review/b1.md",
+        "bacher-bab/review/b2.changes.md",
+        "bacher-bab/review/b2.md",
+        "bacher-bab/review/b3.changes.md",
+        "bacher-bab/review/b3.md",
+        "bacher-bab/review/b4.changes.md",
+        "bacher-bab/review/b4.md",
+        "bacher-bab/review/b5.changes.md",
+        "bacher-bab/review/b5.md",
+        "bacher-bab/review/b6.changes.md",
+        "bacher-bab/review/b6.md",
+        "bacher-bab/review/b7.changes.md",
+        "bacher-bab/review/b7.md"
+      ]
+    },
+    {
+      "id": "bacher-caesarea",
+      "citation": "W. Bacher, *Die Gelehrten von Cäsarea*, MGWJ 45 (1901)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-caesarea.docx",
+      "markdown": "markdown/he/bacher-caesarea.md",
+      "jsonl": "records/bacher-caesarea.jsonl",
+      "paragraphs": 34,
+      "footnotes": 35,
+      "ocr_ids": [
+        "bacher-caesarea-1"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/caesarea.doubts.md",
+        "bacher-mgwj/he/caesarea.md"
+      ]
+    },
+    {
+      "id": "bacher-dunasch",
+      "citation": "W. Bacher, *Die Echtheit der Dûnasch zugeschriebenen Kritik gegen Saadja*, MGWJ 46 (1902)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-dunasch.docx",
+      "markdown": "markdown/he/bacher-dunasch.md",
+      "jsonl": "records/bacher-dunasch.jsonl",
+      "paragraphs": 6,
+      "footnotes": 5,
+      "ocr_ids": [
+        "bacher-dunasch-1"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/dunasch.doubts.md",
+        "bacher-mgwj/he/dunasch.md"
+      ]
+    },
+    {
+      "id": "bacher-grammar",
+      "citation": "W. Bacher, *Die Anfänge der hebräischen Grammatik*, Leipzig 1895",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-grammar.docx",
+      "markdown": "markdown/he/bacher-grammar.md",
+      "jsonl": "records/bacher-grammar.jsonl",
+      "paragraphs": 533,
+      "footnotes": 578,
+      "ocr_ids": [],
+      "related_files": [
+        "bacher-grammar/he/p001.doubts.md",
+        "bacher-grammar/he/p001.md",
+        "bacher-grammar/he/p013.doubts.md",
+        "bacher-grammar/he/p013.md",
+        "bacher-grammar/he/p023.doubts.md",
+        "bacher-grammar/he/p023.md",
+        "bacher-grammar/he/p038.doubts.md",
+        "bacher-grammar/he/p038.md",
+        "bacher-grammar/he/p050.doubts.md",
+        "bacher-grammar/he/p050.md",
+        "bacher-grammar/he/p063.doubts.md",
+        "bacher-grammar/he/p063.md",
+        "bacher-grammar/he/p070.doubts.md",
+        "bacher-grammar/he/p070.md",
+        "bacher-grammar/he/p085.doubts.md",
+        "bacher-grammar/he/p085.md",
+        "bacher-grammar/he/p100.doubts.md",
+        "bacher-grammar/he/p100.md",
+        "bacher-grammar/he/p115.doubts.md",
+        "bacher-grammar/he/p115.md",
+        "bacher-grammar/he/p118.doubts.md",
+        "bacher-grammar/he/p118.md"
+      ]
+    },
+    {
+      "id": "bacher-hadassi",
+      "citation": "W. Bacher, „Jehuda Hadassi's Hermeneutik und Grammatik“, MGWJ 40 (1895)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-hadassi.docx",
+      "markdown": "markdown/he/bacher-hadassi.md",
+      "jsonl": "records/bacher-hadassi.jsonl",
+      "paragraphs": 147,
+      "footnotes": 281,
+      "ocr_ids": [
+        "bacher-hadassi-1",
+        "bacher-hadassi-2",
+        "bacher-hadassi-3"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/hadassi-1.doubts.md",
+        "bacher-mgwj/he/hadassi-1.md",
+        "bacher-mgwj/he/hadassi-3.doubts.md",
+        "bacher-mgwj/he/hadassi-3.md"
+      ]
+    },
+    {
+      "id": "bacher-hayyuj",
+      "citation": "W. Bacher, Die grammatische Terminologie des Jehuda b. David Ḥajjug, 1882",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-hayyuj.docx",
+      "markdown": "markdown/he/bacher-hayyuj.md",
+      "jsonl": "records/bacher-hayyuj.jsonl",
+      "paragraphs": 916,
+      "footnotes": 128,
+      "ocr_ids": [
+        "bacher-hayyuj-1882"
+      ],
+      "related_files": [
+        "bacher-hayyuj/he/p1103.doubts.md",
+        "bacher-hayyuj/he/p1103.md",
+        "bacher-hayyuj/he/p1113.doubts.md",
+        "bacher-hayyuj/he/p1113.md",
+        "bacher-hayyuj/he/p1123.doubts.md",
+        "bacher-hayyuj/he/p1123.md",
+        "bacher-hayyuj/he/p1133.doubts.md",
+        "bacher-hayyuj/he/p1133.md",
+        "bacher-hayyuj/he/p1144.doubts.md",
+        "bacher-hayyuj/he/p1144.md"
+      ]
+    },
+    {
+      "id": "bacher-ibn-balaam",
+      "citation": "W. Bacher, „Bemerkungen über die dem Jehuda Ibn Balaam zugeschriebene Schrift zur hebräischen Laut- und Accentlehre“, MGWJ 34 (1885)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-ibn-balaam.docx",
+      "markdown": "markdown/he/bacher-ibn-balaam.md",
+      "jsonl": "records/bacher-ibn-balaam.jsonl",
+      "paragraphs": 44,
+      "footnotes": 26,
+      "ocr_ids": [
+        "bacher-ibn-balaam-1",
+        "bacher-ibn-balaam-2"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/balaam.doubts.md",
+        "bacher-mgwj/he/balaam.md"
+      ]
+    },
+    {
+      "id": "bacher-ibn-janah",
+      "citation": "W. Bacher, *Vier Abhandlungen über Abulwalîd Ibn Ganâḥ*, Budapest–Wien 1884–1889 (Amsterdam 1970)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-ibn-janah.docx",
+      "markdown": "markdown/he/bacher-ibn-janah.md",
+      "jsonl": "records/bacher-ibn-janah.jsonl",
+      "paragraphs": 1549,
+      "footnotes": 1590,
+      "ocr_ids": [
+        "bacher-ibn-janah-1",
+        "bacher-ibn-janah-2",
+        "bacher-ibn-janah-3"
+      ],
+      "related_files": [
+        "bacher-abulwalid/he/s1-001.doubts.md",
+        "bacher-abulwalid/he/s1-001.md",
+        "bacher-abulwalid/he/s1-026.doubts.md",
+        "bacher-abulwalid/he/s1-026.md",
+        "bacher-abulwalid/he/s1-050.doubts.md",
+        "bacher-abulwalid/he/s1-050.md",
+        "bacher-abulwalid/he/s1-079.doubts.md",
+        "bacher-abulwalid/he/s1-079.md",
+        "bacher-abulwalid/he/s2-003.doubts.md",
+        "bacher-abulwalid/he/s2-003.md",
+        "bacher-abulwalid/he/s2-032.doubts.md",
+        "bacher-abulwalid/he/s2-032.md",
+        "bacher-abulwalid/he/s2-055.doubts.md",
+        "bacher-abulwalid/he/s2-055.md",
+        "bacher-abulwalid/he/s3-003.doubts.md",
+        "bacher-abulwalid/he/s3-003.md",
+        "bacher-abulwalid/he/s3-022.doubts.md",
+        "bacher-abulwalid/he/s3-022.md",
+        "bacher-abulwalid/he/s4-001.doubts.md",
+        "bacher-abulwalid/he/s4-001.md",
+        "bacher-abulwalid/he/s4-030.doubts.md",
+        "bacher-abulwalid/he/s4-030.md",
+        "bacher-abulwalid/he/s4-058.doubts.md",
+        "bacher-abulwalid/he/s4-058.md",
+        "bacher-abulwalid/he/s4-088.doubts.md",
+        "bacher-abulwalid/he/s4-088.md"
+      ]
+    },
+    {
+      "id": "bacher-job-targum",
+      "citation": "W. Bacher, *Das Targum zu Hiob* / *Nachträgliches zum Hiob-Targum*, MGWJ 20 (1871)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-job-targum.docx",
+      "markdown": "markdown/he/bacher-job-targum.md",
+      "jsonl": "records/bacher-job-targum.jsonl",
+      "paragraphs": 192,
+      "footnotes": 26,
+      "ocr_ids": [
+        "bacher-job-1",
+        "bacher-job-2"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/job-targum-addendum.md",
+        "bacher-mgwj/he/job-targum.doubts.md",
+        "bacher-mgwj/he/job-targum.md"
+      ]
+    },
+    {
+      "id": "bacher-psalms-targum",
+      "citation": "W. Bacher, *Das Targum zu den Psalmen*, MGWJ 21 (1872)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-psalms-targum.docx",
+      "markdown": "markdown/he/bacher-psalms-targum.md",
+      "jsonl": "records/bacher-psalms-targum.jsonl",
+      "paragraphs": 148,
+      "footnotes": 13,
+      "ocr_ids": [
+        "bacher-psalms-1",
+        "bacher-psalms-2"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/psalms-targum-1.doubts.md",
+        "bacher-mgwj/he/psalms-targum-1.md",
+        "bacher-mgwj/he/psalms-targum-2.doubts.md",
+        "bacher-mgwj/he/psalms-targum-2.md"
+      ]
+    },
+    {
+      "id": "bacher-rabbanan",
+      "citation": "W. Bacher, Rabbanan, die Gelehrten der Tradition, 1914",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-rabbanan.docx",
+      "markdown": "markdown/he/bacher-rabbanan.md",
+      "jsonl": "records/bacher-rabbanan.jsonl",
+      "paragraphs": 882,
+      "footnotes": 602,
+      "ocr_ids": [
+        "bacher-rabbanan-1914"
+      ],
+      "related_files": [
+        "bacher-rabbanan/he/front.doubts.md",
+        "bacher-rabbanan/he/front.md",
+        "bacher-rabbanan/he/p001.doubts.md",
+        "bacher-rabbanan/he/p001.md",
+        "bacher-rabbanan/he/p011.doubts.md",
+        "bacher-rabbanan/he/p011.md",
+        "bacher-rabbanan/he/p021.doubts.md",
+        "bacher-rabbanan/he/p021.md",
+        "bacher-rabbanan/he/p031.doubts.md",
+        "bacher-rabbanan/he/p031.md",
+        "bacher-rabbanan/he/p041.doubts.md",
+        "bacher-rabbanan/he/p041.md",
+        "bacher-rabbanan/he/p051.doubts.md",
+        "bacher-rabbanan/he/p051.md",
+        "bacher-rabbanan/he/p061.doubts.md",
+        "bacher-rabbanan/he/p061.md",
+        "bacher-rabbanan/he/p076.doubts.md",
+        "bacher-rabbanan/he/p076.md",
+        "bacher-rabbanan/he/p091.doubts.md",
+        "bacher-rabbanan/he/p091.md"
+      ]
+    },
+    {
+      "id": "bacher-review-notes",
+      "citation": "Project review notes",
+      "language": "he",
+      "kind": "notes",
+      "docx": "export/bacher-review-notes.docx",
+      "markdown": "markdown/he/bacher-review-notes.md",
+      "jsonl": "records/bacher-review-notes.jsonl",
+      "paragraphs": 19,
+      "footnotes": 0,
+      "ocr_ids": [],
+      "related_files": [
+        "export/bacher-review-notes.md"
+      ]
+    },
+    {
+      "id": "bacher-tradenten",
+      "citation": "W. Bacher, *Tradition und Tradenten*, Leipzig 1914",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-tradenten.docx",
+      "markdown": "markdown/he/bacher-tradenten.md",
+      "jsonl": "records/bacher-tradenten.jsonl",
+      "paragraphs": 7427,
+      "footnotes": 6816,
+      "ocr_ids": [
+        "bacher-tradition-tradenten-1914"
+      ],
+      "related_files": [
+        "bacher-tradenten/he/c01.doubts.md",
+        "bacher-tradenten/he/c01.md",
+        "bacher-tradenten/he/c02.doubts.md",
+        "bacher-tradenten/he/c02.md",
+        "bacher-tradenten/he/c03.doubts.md",
+        "bacher-tradenten/he/c03.md",
+        "bacher-tradenten/he/c04.doubts.md",
+        "bacher-tradenten/he/c04.md",
+        "bacher-tradenten/he/c05.doubts.md",
+        "bacher-tradenten/he/c05.md",
+        "bacher-tradenten/he/c06.doubts.md",
+        "bacher-tradenten/he/c06.md",
+        "bacher-tradenten/he/c07.doubts.md",
+        "bacher-tradenten/he/c07.md",
+        "bacher-tradenten/he/c08.doubts.md",
+        "bacher-tradenten/he/c08.md",
+        "bacher-tradenten/he/c09.doubts.md",
+        "bacher-tradenten/he/c09.md",
+        "bacher-tradenten/he/c10.doubts.md",
+        "bacher-tradenten/he/c10.md",
+        "bacher-tradenten/he/c11.doubts.md",
+        "bacher-tradenten/he/c11.md",
+        "bacher-tradenten/he/c12.doubts.md",
+        "bacher-tradenten/he/c12.md",
+        "bacher-tradenten/he/c13.doubts.md",
+        "bacher-tradenten/he/c13.md",
+        "bacher-tradenten/he/c14.doubts.md",
+        "bacher-tradenten/he/c14.md",
+        "bacher-tradenten/he/c15.doubts.md",
+        "bacher-tradenten/he/c15.md",
+        "bacher-tradenten/he/c16.doubts.md",
+        "bacher-tradenten/he/c16.md",
+        "bacher-tradenten/he/c17.doubts.md",
+        "bacher-tradenten/he/c17.md",
+        "bacher-tradenten/he/c18.doubts.md",
+        "bacher-tradenten/he/c18.md",
+        "bacher-tradenten/he/c19.doubts.md",
+        "bacher-tradenten/he/c19.md",
+        "bacher-tradenten/he/c19a.doubts.md",
+        "bacher-tradenten/he/c19a.md",
+        "bacher-tradenten/he/c20.doubts.md",
+        "bacher-tradenten/he/c20.md",
+        "bacher-tradenten/he/c21.doubts.md",
+        "bacher-tradenten/he/c21.md",
+        "bacher-tradenten/he/c22.doubts.md",
+        "bacher-tradenten/he/c22.md",
+        "bacher-tradenten/he/c23.doubts.md",
+        "bacher-tradenten/he/c23.md",
+        "bacher-tradenten/he/c24.doubts.md",
+        "bacher-tradenten/he/c24.md",
+        "bacher-tradenten/he/c25.doubts.md",
+        "bacher-tradenten/he/c25.md",
+        "bacher-tradenten/he/c26.doubts.md",
+        "bacher-tradenten/he/c26.md",
+        "bacher-tradenten/he/c27.doubts.md",
+        "bacher-tradenten/he/c27.md",
+        "bacher-tradenten/he/c28.doubts.md",
+        "bacher-tradenten/he/c28.md",
+        "bacher-tradenten/he/c29.doubts.md",
+        "bacher-tradenten/he/c29.md",
+        "bacher-tradenten/he/c30.doubts.md",
+        "bacher-tradenten/he/c30.md",
+        "bacher-tradenten/he/c31.doubts.md",
+        "bacher-tradenten/he/c31.md",
+        "bacher-tradenten/he/c32.doubts.md",
+        "bacher-tradenten/he/c32.md",
+        "bacher-tradenten/he/c33.doubts.md",
+        "bacher-tradenten/he/c33.md",
+        "bacher-tradenten/he/c34-395.doubts.md",
+        "bacher-tradenten/he/c34-395.md",
+        "bacher-tradenten/he/c34-423.doubts.md",
+        "bacher-tradenten/he/c34-423.md",
+        "bacher-tradenten/he/c34-450.doubts.md",
+        "bacher-tradenten/he/c34-450.md",
+        "bacher-tradenten/he/c35.doubts.md",
+        "bacher-tradenten/he/c35.md",
+        "bacher-tradenten/he/c36.doubts.md",
+        "bacher-tradenten/he/c36.md",
+        "bacher-tradenten/he/c37.doubts.md",
+        "bacher-tradenten/he/c37.md",
+        "bacher-tradenten/he/c38.doubts.md",
+        "bacher-tradenten/he/c38.md",
+        "bacher-tradenten/he/c39.doubts.md",
+        "bacher-tradenten/he/c39.md",
+        "bacher-tradenten/he/c40.doubts.md",
+        "bacher-tradenten/he/c40.md",
+        "bacher-tradenten/he/c41.doubts.md",
+        "bacher-tradenten/he/c41.md",
+        "bacher-tradenten/he/c42.doubts.md",
+        "bacher-tradenten/he/c42.md",
+        "bacher-tradenten/he/c43.doubts.md",
+        "bacher-tradenten/he/c43.md",
+        "bacher-tradenten/he/c44.doubts.md",
+        "bacher-tradenten/he/c44.md",
+        "bacher-tradenten/he/c45.doubts.md",
+        "bacher-tradenten/he/c45.md",
+        "bacher-tradenten/he/front.doubts.md",
+        "bacher-tradenten/he/front.md",
+        "bacher-tradenten/he/register-627.md",
+        "bacher-tradenten/he/register-661.doubts.md",
+        "bacher-tradenten/he/register-661.md",
+        "bacher-tradenten/review/c01.a.md",
+        "bacher-tradenten/review/c01.b.md",
+        "bacher-tradenten/review/c01.changes.md",
+        "bacher-tradenten/review/c01.md",
+        "bacher-tradenten/review/c02.b.md",
+        "bacher-tradenten/review/c03.b.md"
+      ]
+    },
+    {
+      "id": "bacher-wortvertauschungen",
+      "citation": "W. Bacher, „Die ‚Wortvertauschungen‘ im Kitâb al-Luma‘ des Abulwalîd“, MGWJ 55 (1911)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bacher-wortvertauschungen.docx",
+      "markdown": "markdown/he/bacher-wortvertauschungen.md",
+      "jsonl": "records/bacher-wortvertauschungen.jsonl",
+      "paragraphs": 13,
+      "footnotes": 4,
+      "ocr_ids": [
+        "bacher-wortvertauschungen"
+      ],
+      "related_files": [
+        "bacher-mgwj/he/wortvertauschungen.doubts.md",
+        "bacher-mgwj/he/wortvertauschungen.md"
+      ]
+    },
+    {
+      "id": "bassfreund-fragmententargum",
+      "citation": "J. Bassfreund, „Das Fragmenten-Targum zum Pentateuch“, MGWJ 40 (1896)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/bassfreund-fragmententargum.docx",
+      "markdown": "markdown/he/bassfreund-fragmententargum.md",
+      "jsonl": "records/bassfreund-fragmententargum.jsonl",
+      "paragraphs": 524,
+      "footnotes": 135,
+      "ocr_ids": [
+        "bassfreund-1",
+        "bassfreund-2",
+        "bassfreund-3",
+        "bassfreund-4",
+        "bassfreund-5",
+        "bassfreund-6",
+        "bassfreund-7"
+      ],
+      "related_files": [
+        "periodicals/bassfreund-fragmententargum/he/a.doubts.md",
+        "periodicals/bassfreund-fragmententargum/he/a.md",
+        "periodicals/bassfreund-fragmententargum/he/b.doubts.md",
+        "periodicals/bassfreund-fragmententargum/he/b.md",
+        "periodicals/bassfreund-fragmententargum/he/c.doubts.md",
+        "periodicals/bassfreund-fragmententargum/he/c.md",
+        "periodicals/bassfreund-fragmententargum/review/a.changes.md",
+        "periodicals/bassfreund-fragmententargum/review/a.md",
+        "periodicals/bassfreund-fragmententargum/review/b.changes.md",
+        "periodicals/bassfreund-fragmententargum/review/b.md",
+        "periodicals/bassfreund-fragmententargum/review/c.changes.md",
+        "periodicals/bassfreund-fragmententargum/review/c.md"
+      ]
+    },
+    {
+      "id": "berliner-massorah",
+      "citation": "A. Berliner, *Die Massorah zum Targum Onkelos*, Leipzig 1877",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/berliner-massorah.docx",
+      "markdown": "markdown/he/berliner-massorah.md",
+      "jsonl": "records/berliner-massorah.jsonl",
+      "paragraphs": 3214,
+      "footnotes": 71,
+      "ocr_ids": [
+        "diemassorahzumt00berlgoog"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "berliner",
+      "citation": "A. Berliner, *Beiträge zur hebräischen Grammatik im Talmud und Midrasch*, Berlin 1879",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/berliner.docx",
+      "markdown": "markdown/he/berliner.md",
+      "jsonl": "records/berliner.jsonl",
+      "paragraphs": 268,
+      "footnotes": 77,
+      "ocr_ids": [
+        "berliner-1879",
+        "berliner-ocr"
+      ],
+      "related_files": [
+        "berliner/he/b1.doubts.md",
+        "berliner/he/b1.md",
+        "berliner/he/b2.doubts.md",
+        "berliner/he/b2.md",
+        "berliner/review/b1.changes.md",
+        "berliner/review/b1.md",
+        "berliner/review/b2.changes.md",
+        "berliner/review/b2.md"
+      ]
+    },
+    {
+      "id": "blau-buchwesen",
+      "citation": "L. Blau, *Studien zum althebräischen Buchwesen und zur biblischen Litteraturgeschichte*, Strassburg 1902",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/blau-buchwesen.docx",
+      "markdown": "markdown/he/blau-buchwesen.md",
+      "jsonl": "records/blau-buchwesen.jsonl",
+      "paragraphs": 732,
+      "footnotes": 682,
+      "ocr_ids": [
+        "blau-buchwesen"
+      ],
+      "related_files": [
+        "blau-buchwesen/he/023.doubts.md",
+        "blau-buchwesen/he/023.md",
+        "blau-buchwesen/he/046.doubts.md",
+        "blau-buchwesen/he/046.md",
+        "blau-buchwesen/he/070.doubts.md",
+        "blau-buchwesen/he/070.md",
+        "blau-buchwesen/he/097.doubts.md",
+        "blau-buchwesen/he/097.md",
+        "blau-buchwesen/he/115.doubts.md",
+        "blau-buchwesen/he/115.md",
+        "blau-buchwesen/he/142.doubts.md",
+        "blau-buchwesen/he/142.md",
+        "blau-buchwesen/he/173.doubts.md",
+        "blau-buchwesen/he/173.md",
+        "blau-buchwesen/he/195.doubts.md",
+        "blau-buchwesen/he/195.md",
+        "blau-buchwesen/he/front-001.doubts.md",
+        "blau-buchwesen/he/front-001.md"
+      ]
+    },
+    {
+      "id": "blau-zauberwesen",
+      "citation": "L. Blau, *Das altjüdische Zauberwesen*, Budapest 1898",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/blau-zauberwesen.docx",
+      "markdown": "markdown/he/blau-zauberwesen.md",
+      "jsonl": "records/blau-zauberwesen.jsonl",
+      "paragraphs": 350,
+      "footnotes": 597,
+      "ocr_ids": [
+        "blau-zauberwesen-1898-michigan",
+        "blau-zauberwesen-1898"
+      ],
+      "related_files": [
+        "blau-zauberwesen/he/023.doubts.md",
+        "blau-zauberwesen/he/023.md",
+        "blau-zauberwesen/he/049.doubts.md",
+        "blau-zauberwesen/he/049.md",
+        "blau-zauberwesen/he/073.doubts.md",
+        "blau-zauberwesen/he/073.md",
+        "blau-zauberwesen/he/096.doubts.md",
+        "blau-zauberwesen/he/096.md",
+        "blau-zauberwesen/he/117.doubts.md",
+        "blau-zauberwesen/he/117.md",
+        "blau-zauberwesen/he/146.doubts.md",
+        "blau-zauberwesen/he/146.md",
+        "blau-zauberwesen/he/front-001.doubts.md",
+        "blau-zauberwesen/he/front-001.md"
+      ]
+    },
+    {
+      "id": "buechler-todesstrafen",
+      "citation": "A. Büchler, „Die Todesstrafen der Bibel und der jüdisch-nachbiblischen Zeit“, MGWJ 50 (1906)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/buechler-todesstrafen.docx",
+      "markdown": "markdown/he/buechler-todesstrafen.md",
+      "jsonl": "records/buechler-todesstrafen.jsonl",
+      "paragraphs": 36,
+      "footnotes": 61,
+      "ocr_ids": [
+        "buechler-todesstrafen-ocr"
+      ],
+      "related_files": [
+        "periodicals/buechler-todesstrafen/he/a1.doubts.md",
+        "periodicals/buechler-todesstrafen/he/a1.md",
+        "periodicals/buechler-todesstrafen/he/a2.doubts.md",
+        "periodicals/buechler-todesstrafen/he/a2.md",
+        "periodicals/buechler-todesstrafen/review/a1.changes.md",
+        "periodicals/buechler-todesstrafen/review/a1.md",
+        "periodicals/buechler-todesstrafen/review/a2a.changes.md",
+        "periodicals/buechler-todesstrafen/review/a2a.md",
+        "periodicals/buechler-todesstrafen/review/a2b.changes.md",
+        "periodicals/buechler-todesstrafen/review/a2b.md"
+      ]
+    },
+    {
+      "id": "frankel-beweis",
+      "citation": "Z. Frankel, *Der gerichtliche Beweis nach mosaisch-talmudischem Rechte*, Berlin 1846",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/frankel-beweis.docx",
+      "markdown": "markdown/he/frankel-beweis.md",
+      "jsonl": "records/frankel-beweis.jsonl",
+      "paragraphs": 1445,
+      "footnotes": 608,
+      "ocr_ids": [
+        "frankel-beweis-1846"
+      ],
+      "related_files": [
+        "frankel-beweis/he/033.doubts.md",
+        "frankel-beweis/he/033.md",
+        "frankel-beweis/he/065.doubts.md",
+        "frankel-beweis/he/065.md",
+        "frankel-beweis/he/097.doubts.md",
+        "frankel-beweis/he/097.md",
+        "frankel-beweis/he/140.doubts.md",
+        "frankel-beweis/he/140.md",
+        "frankel-beweis/he/173.doubts.md",
+        "frankel-beweis/he/173.md",
+        "frankel-beweis/he/205.doubts.md",
+        "frankel-beweis/he/205.md",
+        "frankel-beweis/he/237.doubts.md",
+        "frankel-beweis/he/237.md",
+        "frankel-beweis/he/269.doubts.md",
+        "frankel-beweis/he/269.md",
+        "frankel-beweis/he/301.doubts.md",
+        "frankel-beweis/he/301.md",
+        "frankel-beweis/he/335.doubts.md",
+        "frankel-beweis/he/335.md",
+        "frankel-beweis/he/369.doubts.md",
+        "frankel-beweis/he/369.md",
+        "frankel-beweis/he/403.doubts.md",
+        "frankel-beweis/he/403.md",
+        "frankel-beweis/he/437.doubts.md",
+        "frankel-beweis/he/437.md",
+        "frankel-beweis/he/475.doubts.md",
+        "frankel-beweis/he/475.md",
+        "frankel-beweis/he/507.doubts.md",
+        "frankel-beweis/he/507.md",
+        "frankel-beweis/he/front-001.doubts.md",
+        "frankel-beweis/he/front-001.md"
+      ]
+    },
+    {
+      "id": "goldziher",
+      "citation": "I. Goldziher, *A nyelvtudomány történetéből az araboknál*, 1878",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/goldziher.docx",
+      "markdown": "markdown/he/goldziher.md",
+      "jsonl": "records/goldziher.jsonl",
+      "paragraphs": 419,
+      "footnotes": 160,
+      "ocr_ids": [
+        "goldziher-1878"
+      ],
+      "related_files": [
+        "goldziher/he/p001.doubts.md",
+        "goldziher/he/p001.md",
+        "goldziher/he/p011.doubts.md",
+        "goldziher/he/p011.md",
+        "goldziher/he/p021.doubts.md",
+        "goldziher/he/p021.md",
+        "goldziher/he/p031.doubts.md",
+        "goldziher/he/p031.md",
+        "goldziher/he/p041.doubts.md",
+        "goldziher/he/p041.md",
+        "goldziher/he/p051.doubts.md",
+        "goldziher/he/p051.md",
+        "goldziher/he/p061.doubts.md",
+        "goldziher/he/p061.md"
+      ]
+    },
+    {
+      "id": "herzfeld-handelsgeschichte",
+      "citation": "L. Herzfeld, *Handelsgeschichte der Juden des Alterthums*, Braunschweig 1879",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/herzfeld-handelsgeschichte.docx",
+      "markdown": "markdown/he/herzfeld-handelsgeschichte.md",
+      "jsonl": "records/herzfeld-handelsgeschichte.jsonl",
+      "paragraphs": 659,
+      "footnotes": 123,
+      "ocr_ids": [
+        "herzfeld-handelsgeschichte-1879-harvard",
+        "herzfeld-handelsgeschichte-1879"
+      ],
+      "related_files": [
+        "herzfeld-handelsgeschichte/he/001.doubts.md",
+        "herzfeld-handelsgeschichte/he/001.md",
+        "herzfeld-handelsgeschichte/he/037.doubts.md",
+        "herzfeld-handelsgeschichte/he/037.md",
+        "herzfeld-handelsgeschichte/he/067.doubts.md",
+        "herzfeld-handelsgeschichte/he/067.md",
+        "herzfeld-handelsgeschichte/he/102.doubts.md",
+        "herzfeld-handelsgeschichte/he/102.md",
+        "herzfeld-handelsgeschichte/he/130.doubts.md",
+        "herzfeld-handelsgeschichte/he/130.md",
+        "herzfeld-handelsgeschichte/he/171.doubts.md",
+        "herzfeld-handelsgeschichte/he/171.md",
+        "herzfeld-handelsgeschichte/he/199.doubts.md",
+        "herzfeld-handelsgeschichte/he/199.md",
+        "herzfeld-handelsgeschichte/he/228.doubts.md",
+        "herzfeld-handelsgeschichte/he/228.md",
+        "herzfeld-handelsgeschichte/he/259.doubts.md",
+        "herzfeld-handelsgeschichte/he/259.md",
+        "herzfeld-handelsgeschichte/he/287.doubts.md",
+        "herzfeld-handelsgeschichte/he/287.md",
+        "herzfeld-handelsgeschichte/he/315.doubts.md",
+        "herzfeld-handelsgeschichte/he/315.md"
+      ]
+    },
+    {
+      "id": "hoffmann-gerichtshof",
+      "citation": "D. Hoffmann, *Der oberste Gerichtshof in der Stadt des Heiligthums*, Berlin 1878",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/hoffmann-gerichtshof.docx",
+      "markdown": "markdown/he/hoffmann-gerichtshof.md",
+      "jsonl": "records/hoffmann-gerichtshof.jsonl",
+      "paragraphs": 109,
+      "footnotes": 116,
+      "ocr_ids": [],
+      "related_files": [
+        "hoffmann-gerichtshof/he/003.doubts.md",
+        "hoffmann-gerichtshof/he/003.md",
+        "hoffmann-gerichtshof/he/014.doubts.md",
+        "hoffmann-gerichtshof/he/014.md",
+        "hoffmann-gerichtshof/he/026.doubts.md",
+        "hoffmann-gerichtshof/he/026.md",
+        "hoffmann-gerichtshof/he/037.doubts.md",
+        "hoffmann-gerichtshof/he/037.md"
+      ]
+    },
+    {
+      "id": "hoffmann-samuel",
+      "citation": "D. Hoffmann, *Mar Samuel, Rector der jüdischen Akademie zu Nehardea in Babylonien*, Leipzig 1873",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/hoffmann-samuel.docx",
+      "markdown": "markdown/he/hoffmann-samuel.md",
+      "jsonl": "records/hoffmann-samuel.jsonl",
+      "paragraphs": 157,
+      "footnotes": 274,
+      "ocr_ids": [
+        "hoffmann-mar-samuel-1873"
+      ],
+      "related_files": [
+        "hoffmann-samuel/he/c1.doubts.md",
+        "hoffmann-samuel/he/c1.md",
+        "hoffmann-samuel/he/c2.doubts.md",
+        "hoffmann-samuel/he/c2.md",
+        "hoffmann-samuel/he/c3.doubts.md",
+        "hoffmann-samuel/he/c3.md",
+        "hoffmann-samuel/he/c4.doubts.md",
+        "hoffmann-samuel/he/c4.md",
+        "hoffmann-samuel/he/c5.doubts.md",
+        "hoffmann-samuel/he/c5.md",
+        "hoffmann-samuel/he/front.doubts.md",
+        "hoffmann-samuel/he/front.md",
+        "hoffmann-samuel/he/notes.doubts.md",
+        "hoffmann-samuel/he/notes.md"
+      ]
+    },
+    {
+      "id": "hoffmann-schulchan-aruch",
+      "citation": "D. Hoffmann, *Der Schulchan-Aruch und die Rabbinen über das Verhältniß der Juden zu Andersgläubigen*, Berlin 1894",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/hoffmann-schulchan-aruch.docx",
+      "markdown": "markdown/he/hoffmann-schulchan-aruch.md",
+      "jsonl": "records/hoffmann-schulchan-aruch.jsonl",
+      "paragraphs": 1186,
+      "footnotes": 382,
+      "ocr_ids": [
+        "hoffmann-schulchan-aruch-1894"
+      ],
+      "related_files": [
+        "hoffmann-schulchan-aruch/he/023.doubts.md",
+        "hoffmann-schulchan-aruch/he/023.md",
+        "hoffmann-schulchan-aruch/he/046.doubts.md",
+        "hoffmann-schulchan-aruch/he/046.md",
+        "hoffmann-schulchan-aruch/he/072.doubts.md",
+        "hoffmann-schulchan-aruch/he/072.md",
+        "hoffmann-schulchan-aruch/he/109.doubts.md",
+        "hoffmann-schulchan-aruch/he/109.md",
+        "hoffmann-schulchan-aruch/he/135.doubts.md",
+        "hoffmann-schulchan-aruch/he/135.md",
+        "hoffmann-schulchan-aruch/he/160.doubts.md",
+        "hoffmann-schulchan-aruch/he/160.md",
+        "hoffmann-schulchan-aruch/he/182.doubts.md",
+        "hoffmann-schulchan-aruch/he/182.md",
+        "hoffmann-schulchan-aruch/he/200.doubts.md",
+        "hoffmann-schulchan-aruch/he/200.md",
+        "hoffmann-schulchan-aruch/he/229.doubts.md",
+        "hoffmann-schulchan-aruch/he/229.md",
+        "hoffmann-schulchan-aruch/he/front-001.doubts.md",
+        "hoffmann-schulchan-aruch/he/front-001.md"
+      ]
+    },
+    {
+      "id": "horovitz-agada-pal",
+      "citation": "S. Horovitz, Besprechung: Bacher, Die Agada der palästinensischen Amoräer II, MGWJ 41 (1897)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-agada-pal.docx",
+      "markdown": "markdown/he/horovitz-agada-pal.md",
+      "jsonl": "records/horovitz-agada-pal.jsonl",
+      "paragraphs": 16,
+      "footnotes": 9,
+      "ocr_ids": [
+        "horovitz-agada-pal"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-analecten",
+      "citation": "S. Horovitz, „Analecten“, MGWJ 45 (1901)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-analecten.docx",
+      "markdown": "markdown/he/horovitz-analecten.md",
+      "jsonl": "records/horovitz-analecten.jsonl",
+      "paragraphs": 24,
+      "footnotes": 10,
+      "ocr_ids": [
+        "horovitz-analecten"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-berichtigungen",
+      "citation": "S. Horovitz, „Einige Berichtigungen zu meiner Ausgabe des Sifre“, MGWJ 61 (1917)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-berichtigungen.docx",
+      "markdown": "markdown/he/horovitz-berichtigungen.md",
+      "jsonl": "records/horovitz-berichtigungen.jsonl",
+      "paragraphs": 8,
+      "footnotes": 0,
+      "ocr_ids": [
+        "horovitz-mgwj61-1917-berichtigungen-sifre"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-duenner",
+      "citation": "S. Horovitz, „Die Dünner'schen Talmudglossen“, MGWJ 42 (1898)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-duenner.docx",
+      "markdown": "markdown/he/horovitz-duenner.md",
+      "jsonl": "records/horovitz-duenner.jsonl",
+      "paragraphs": 30,
+      "footnotes": 21,
+      "ocr_ids": [
+        "horovitz-duenner-1",
+        "horovitz-duenner-2"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-hebr-pers",
+      "citation": "S. Horovitz, „Das hebräisch-persische Wörterbuch des Salomo ben Samuel“, MGWJ 45 (1901)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-hebr-pers.docx",
+      "markdown": "markdown/he/horovitz-hebr-pers.md",
+      "jsonl": "records/horovitz-hebr-pers.jsonl",
+      "paragraphs": 167,
+      "footnotes": 1,
+      "ocr_ids": [
+        "horovitz-hebr-pers"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-komposition",
+      "citation": "S. Horovitz, „Die Komposition des Talmuds“, MGWJ 63 (1919)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-komposition.docx",
+      "markdown": "markdown/he/horovitz-komposition.md",
+      "jsonl": "records/horovitz-komposition.jsonl",
+      "paragraphs": 16,
+      "footnotes": 10,
+      "ocr_ids": [
+        "horovitz-mgwj63-1919-komposition-des-talmuds",
+        "horovitz-komposition-ocr"
+      ],
+      "related_files": [
+        "periodicals/horovitz-komposition/he/horovitz-komposition.doubts.md",
+        "periodicals/horovitz-komposition/he/horovitz-komposition.md"
+      ]
+    },
+    {
+      "id": "horovitz-kusari",
+      "citation": "S. Horovitz, „Zur Textkritik des Kusari“, MGWJ 41 (1897)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-kusari.docx",
+      "markdown": "markdown/he/horovitz-kusari.md",
+      "jsonl": "records/horovitz-kusari.jsonl",
+      "paragraphs": 53,
+      "footnotes": 25,
+      "ocr_ids": [
+        "horovitz-kusari-1",
+        "horovitz-kusari-2"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-nominalismus",
+      "citation": "S. Horovitz, „Nominalismus und Realismus“, MGWJ 48 (1904)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-nominalismus.docx",
+      "markdown": "markdown/he/horovitz-nominalismus.md",
+      "jsonl": "records/horovitz-nominalismus.jsonl",
+      "paragraphs": 26,
+      "footnotes": 41,
+      "ocr_ids": [
+        "horovitz-nominalismus-1",
+        "horovitz-nominalismus-2"
+      ],
+      "related_files": [
+        "periodicals/horovitz-nominalismus/he/horovitz-nominalismus.doubts.md",
+        "periodicals/horovitz-nominalismus/he/horovitz-nominalismus.md"
+      ]
+    },
+    {
+      "id": "horovitz-politik",
+      "citation": "S. Horovitz, „Die pseudaristotelische Politik“, MGWJ 58 (1914)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-politik.docx",
+      "markdown": "markdown/he/horovitz-politik.md",
+      "jsonl": "records/horovitz-politik.jsonl",
+      "paragraphs": 18,
+      "footnotes": 20,
+      "ocr_ids": [
+        "horovitz-mgwj58-1914-pseudaristotelische-politik",
+        "horovitz-politik-ocr"
+      ],
+      "related_files": [
+        "periodicals/horovitz-politik/he/horovitz-politik.doubts.md",
+        "periodicals/horovitz-politik/he/horovitz-politik.md"
+      ]
+    },
+    {
+      "id": "horovitz-tradenten",
+      "citation": "S. Horovitz, Besprechung: Bacher, Tradition und Tradenten, MGWJ 60 (1916)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-tradenten.docx",
+      "markdown": "markdown/he/horovitz-tradenten.md",
+      "jsonl": "records/horovitz-tradenten.jsonl",
+      "paragraphs": 33,
+      "footnotes": 22,
+      "ocr_ids": [
+        "horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-1",
+        "horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-2"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "horovitz-wort",
+      "citation": "S. Horovitz, „Das Wort ἀκμή im Aramäischen“, MGWJ 44 (1900)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/horovitz-wort.docx",
+      "markdown": "markdown/he/horovitz-wort.md",
+      "jsonl": "records/horovitz-wort.jsonl",
+      "paragraphs": 8,
+      "footnotes": 0,
+      "ocr_ids": [
+        "horovitz-wort"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "krauss2-agriculture",
+      "citation": "S. Krauss, *Talmudische Archäologie* II, Leipzig 1911",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/krauss2-agriculture.docx",
+      "markdown": "markdown/he/krauss2-agriculture.md",
+      "jsonl": "records/krauss2-agriculture.jsonl",
+      "paragraphs": 208,
+      "footnotes": 817,
+      "ocr_ids": [
+        "krauss-archaeologie-2",
+        "talmudischearch02krau"
+      ],
+      "related_files": [
+        "krauss2/he/p148.doubts.md",
+        "krauss2/he/p148.md",
+        "krauss2/he/p159.doubts.md",
+        "krauss2/he/p159.md",
+        "krauss2/he/p169.doubts.md",
+        "krauss2/he/p169.md",
+        "krauss2/he/p182.doubts.md",
+        "krauss2/he/p182.md",
+        "krauss2/he/p189.doubts.md",
+        "krauss2/he/p189.md",
+        "krauss2/he/p200.doubts.md",
+        "krauss2/he/p200.md",
+        "krauss2/he/p206.doubts.md",
+        "krauss2/he/p206.md",
+        "krauss2/he/p214.doubts.md",
+        "krauss2/he/p214.md",
+        "krauss2/he/p226.doubts.md",
+        "krauss2/he/p226.md",
+        "krauss2/he/p236.doubts.md",
+        "krauss2/he/p236.md",
+        "krauss2/review/p148.changes.md",
+        "krauss2/review/p148.md",
+        "krauss2/review/p159.changes.md",
+        "krauss2/review/p159.md",
+        "krauss2/review/p169.changes.md",
+        "krauss2/review/p169.md",
+        "krauss2/review/p182.changes.md",
+        "krauss2/review/p182.md",
+        "krauss2/review/p189.changes.md",
+        "krauss2/review/p189.md",
+        "krauss2/review/p200.changes.md",
+        "krauss2/review/p200.md",
+        "krauss2/review/p206.changes.md",
+        "krauss2/review/p206.md",
+        "krauss2/review/p214.changes.md",
+        "krauss2/review/p214.md",
+        "krauss2/review/p226.changes.md",
+        "krauss2/review/p226.md",
+        "krauss2/review/p236.changes.md",
+        "krauss2/review/p236.md"
+      ]
+    },
+    {
+      "id": "krauss2-commerce",
+      "citation": "S. Krauss, *Talmudische Archäologie* II, Leipzig 1911",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/krauss2-commerce.docx",
+      "markdown": "markdown/he/krauss2-commerce.md",
+      "jsonl": "records/krauss2-commerce.jsonl",
+      "paragraphs": 263,
+      "footnotes": 809,
+      "ocr_ids": [
+        "krauss-archaeologie-2",
+        "talmudischearch02krau"
+      ],
+      "related_files": [
+        "krauss2/he/p316.doubts.md",
+        "krauss2/he/p316.md",
+        "krauss2/he/p323.doubts.md",
+        "krauss2/he/p323.md",
+        "krauss2/he/p333.doubts.md",
+        "krauss2/he/p333.md",
+        "krauss2/he/p338.doubts.md",
+        "krauss2/he/p338.md",
+        "krauss2/he/p349.doubts.md",
+        "krauss2/he/p349.md",
+        "krauss2/he/p356.doubts.md",
+        "krauss2/he/p356.md",
+        "krauss2/he/p367.doubts.md",
+        "krauss2/he/p367.md",
+        "krauss2/he/p376.doubts.md",
+        "krauss2/he/p376.md",
+        "krauss2/he/p382.doubts.md",
+        "krauss2/he/p382.md",
+        "krauss2/he/p392.doubts.md",
+        "krauss2/he/p392.md",
+        "krauss2/he/p404.doubts.md",
+        "krauss2/he/p404.md",
+        "krauss2/he/p411.doubts.md",
+        "krauss2/he/p411.md",
+        "krauss2/he/p416.doubts.md",
+        "krauss2/he/p416.md",
+        "krauss2/review/p316.changes.md",
+        "krauss2/review/p316.md",
+        "krauss2/review/p323.changes.md",
+        "krauss2/review/p323.md",
+        "krauss2/review/p333.changes.md",
+        "krauss2/review/p333.md",
+        "krauss2/review/p338.changes.md",
+        "krauss2/review/p338.md",
+        "krauss2/review/p349.changes.md",
+        "krauss2/review/p349.md",
+        "krauss2/review/p356.changes.md",
+        "krauss2/review/p356.md",
+        "krauss2/review/p367.changes.md",
+        "krauss2/review/p367.md",
+        "krauss2/review/p376.changes.md",
+        "krauss2/review/p376.md",
+        "krauss2/review/p382.changes.md",
+        "krauss2/review/p382.md",
+        "krauss2/review/p392.changes.md",
+        "krauss2/review/p392.md"
+      ]
+    },
+    {
+      "id": "krauss2-pp147-182",
+      "citation": "S. Krauss, Talmudische Archäologie II, pp. 147–182, sample",
+      "language": "he",
+      "kind": "sample",
+      "docx": "export/krauss2-pp147-182.docx",
+      "markdown": "markdown/he/krauss2-pp147-182.md",
+      "jsonl": "records/krauss2-pp147-182.jsonl",
+      "paragraphs": 83,
+      "footnotes": 220,
+      "ocr_ids": [
+        "krauss-archaeologie-2",
+        "talmudischearch02krau"
+      ],
+      "related_files": [
+        "krauss2/he/p148.doubts.md",
+        "krauss2/he/p148.md",
+        "krauss2/he/p159.doubts.md",
+        "krauss2/he/p159.md",
+        "krauss2/he/p169.doubts.md",
+        "krauss2/he/p169.md",
+        "krauss2/he/p182.doubts.md",
+        "krauss2/he/p182.md",
+        "krauss2/review/p148.changes.md",
+        "krauss2/review/p148.md",
+        "krauss2/review/p159.changes.md",
+        "krauss2/review/p159.md",
+        "krauss2/review/p169.changes.md",
+        "krauss2/review/p169.md",
+        "krauss2/review/p182.changes.md",
+        "krauss2/review/p182.md"
+      ]
+    },
+    {
+      "id": "krauss2-trades",
+      "citation": "S. Krauss, *Talmudische Archäologie* II, Leipzig 1911",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/krauss2-trades.docx",
+      "markdown": "markdown/he/krauss2-trades.md",
+      "jsonl": "records/krauss2-trades.jsonl",
+      "paragraphs": 124,
+      "footnotes": 525,
+      "ocr_ids": [
+        "krauss-archaeologie-2",
+        "talmudischearch02krau"
+      ],
+      "related_files": [
+        "krauss2/he/p249.doubts.md",
+        "krauss2/he/p249.md",
+        "krauss2/he/p259.doubts.md",
+        "krauss2/he/p259.md",
+        "krauss2/he/p266.doubts.md",
+        "krauss2/he/p266.md",
+        "krauss2/he/p271.doubts.md",
+        "krauss2/he/p271.md",
+        "krauss2/he/p281.doubts.md",
+        "krauss2/he/p281.md",
+        "krauss2/he/p288.doubts.md",
+        "krauss2/he/p288.md",
+        "krauss2/he/p299.doubts.md",
+        "krauss2/he/p299.md",
+        "krauss2/he/p309.doubts.md",
+        "krauss2/he/p309.md",
+        "krauss2/review/p249.changes.md",
+        "krauss2/review/p249.md",
+        "krauss2/review/p259.changes.md",
+        "krauss2/review/p259.md",
+        "krauss2/review/p266.changes.md",
+        "krauss2/review/p266.md",
+        "krauss2/review/p271.changes.md",
+        "krauss2/review/p271.md",
+        "krauss2/review/p281.changes.md",
+        "krauss2/review/p281.md",
+        "krauss2/review/p288.changes.md",
+        "krauss2/review/p288.md",
+        "krauss2/review/p299.changes.md",
+        "krauss2/review/p299.md",
+        "krauss2/review/p309.changes.md",
+        "krauss2/review/p309.md"
+      ]
+    },
+    {
+      "id": "lewysohn-zoologie",
+      "citation": "L. Lewysohn, *Die Zoologie des Talmuds*, Frankfurt a. M. 1858",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/lewysohn-zoologie.docx",
+      "markdown": "markdown/he/lewysohn-zoologie.md",
+      "jsonl": "records/lewysohn-zoologie.jsonl",
+      "paragraphs": 1618,
+      "footnotes": 319,
+      "ocr_ids": [
+        "lewysohn-zoologie-1858"
+      ],
+      "related_files": [
+        "lewysohn-zoologie/he/001.doubts.md",
+        "lewysohn-zoologie/he/001.md",
+        "lewysohn-zoologie/he/031.doubts.md",
+        "lewysohn-zoologie/he/031.md",
+        "lewysohn-zoologie/he/064.doubts.md",
+        "lewysohn-zoologie/he/064.md",
+        "lewysohn-zoologie/he/099.doubts.md",
+        "lewysohn-zoologie/he/099.md",
+        "lewysohn-zoologie/he/126.doubts.md",
+        "lewysohn-zoologie/he/126.md",
+        "lewysohn-zoologie/he/159.doubts.md",
+        "lewysohn-zoologie/he/159.md",
+        "lewysohn-zoologie/he/192.doubts.md",
+        "lewysohn-zoologie/he/192.md",
+        "lewysohn-zoologie/he/218.doubts.md",
+        "lewysohn-zoologie/he/218.md",
+        "lewysohn-zoologie/he/243.doubts.md",
+        "lewysohn-zoologie/he/243.md",
+        "lewysohn-zoologie/he/279.doubts.md",
+        "lewysohn-zoologie/he/279.md",
+        "lewysohn-zoologie/he/311.doubts.md",
+        "lewysohn-zoologie/he/311.md",
+        "lewysohn-zoologie/he/342.doubts.md",
+        "lewysohn-zoologie/he/342.md",
+        "lewysohn-zoologie/he/377.doubts.md",
+        "lewysohn-zoologie/he/377.md",
+        "lewysohn-zoologie/he/382.doubts.md",
+        "lewysohn-zoologie/he/382.md",
+        "lewysohn-zoologie/he/392.doubts.md",
+        "lewysohn-zoologie/he/392.md"
+      ]
+    },
+    {
+      "id": "loew-finger",
+      "citation": "I. Löw, „Die Finger in Litteratur und Folklore der Juden“, Gedenkbuch David Kaufmann, Breslau 1900",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/loew-finger.docx",
+      "markdown": "markdown/he/loew-finger.md",
+      "jsonl": "records/loew-finger.jsonl",
+      "paragraphs": 72,
+      "footnotes": 159,
+      "ocr_ids": [
+        "kaufmann-gedenkbuch-1900-loew-die-finger"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "loew-flora-2",
+      "citation": "I. Löw, *Die Flora der Juden* II, Wien–Leipzig 1924",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/loew-flora-2.docx",
+      "markdown": "markdown/he/loew-flora-2.md",
+      "jsonl": "records/loew-flora-2.jsonl",
+      "paragraphs": 3838,
+      "footnotes": 324,
+      "ocr_ids": [
+        "loew-flora-2-1924"
+      ],
+      "related_files": [
+        "loew/flora-2/he/001.doubts.md",
+        "loew/flora-2/he/001.md",
+        "loew/flora-2/he/007.doubts.md",
+        "loew/flora-2/he/007.md",
+        "loew/flora-2/he/018.doubts.md",
+        "loew/flora-2/he/018.md",
+        "loew/flora-2/he/029.doubts.md",
+        "loew/flora-2/he/029.md",
+        "loew/flora-2/he/041.doubts.md",
+        "loew/flora-2/he/041.md",
+        "loew/flora-2/he/053.doubts.md",
+        "loew/flora-2/he/053.md",
+        "loew/flora-2/he/065.doubts.md",
+        "loew/flora-2/he/065.md",
+        "loew/flora-2/he/075.doubts.md",
+        "loew/flora-2/he/075.md",
+        "loew/flora-2/he/084.doubts.md",
+        "loew/flora-2/he/084.md",
+        "loew/flora-2/he/095.doubts.md",
+        "loew/flora-2/he/095.md",
+        "loew/flora-2/he/107.doubts.md",
+        "loew/flora-2/he/107.md",
+        "loew/flora-2/he/119.doubts.md",
+        "loew/flora-2/he/119.md",
+        "loew/flora-2/he/131.doubts.md",
+        "loew/flora-2/he/131.md",
+        "loew/flora-2/he/144.doubts.md",
+        "loew/flora-2/he/144.md",
+        "loew/flora-2/he/156.doubts.md",
+        "loew/flora-2/he/156.md",
+        "loew/flora-2/he/168.doubts.md",
+        "loew/flora-2/he/168.md",
+        "loew/flora-2/he/181.doubts.md",
+        "loew/flora-2/he/181.md",
+        "loew/flora-2/he/195.doubts.md",
+        "loew/flora-2/he/195.md",
+        "loew/flora-2/he/208.doubts.md",
+        "loew/flora-2/he/208.md",
+        "loew/flora-2/he/218.doubts.md",
+        "loew/flora-2/he/218.md",
+        "loew/flora-2/he/230.doubts.md",
+        "loew/flora-2/he/230.md",
+        "loew/flora-2/he/242.doubts.md",
+        "loew/flora-2/he/242.md",
+        "loew/flora-2/he/257.doubts.md",
+        "loew/flora-2/he/257.md",
+        "loew/flora-2/he/269.doubts.md",
+        "loew/flora-2/he/269.md",
+        "loew/flora-2/he/286.doubts.md",
+        "loew/flora-2/he/286.md",
+        "loew/flora-2/he/302.doubts.md",
+        "loew/flora-2/he/302.md",
+        "loew/flora-2/he/314.doubts.md",
+        "loew/flora-2/he/314.md",
+        "loew/flora-2/he/326.doubts.md",
+        "loew/flora-2/he/326.md",
+        "loew/flora-2/he/338.doubts.md",
+        "loew/flora-2/he/338.md",
+        "loew/flora-2/he/350.doubts.md",
+        "loew/flora-2/he/350.md",
+        "loew/flora-2/he/363.doubts.md",
+        "loew/flora-2/he/363.md",
+        "loew/flora-2/he/376.doubts.md",
+        "loew/flora-2/he/376.md",
+        "loew/flora-2/he/393.doubts.md",
+        "loew/flora-2/he/393.md",
+        "loew/flora-2/he/407.doubts.md",
+        "loew/flora-2/he/407.md",
+        "loew/flora-2/he/419.doubts.md",
+        "loew/flora-2/he/419.md",
+        "loew/flora-2/he/434.doubts.md",
+        "loew/flora-2/he/434.md",
+        "loew/flora-2/he/447.doubts.md",
+        "loew/flora-2/he/447.md",
+        "loew/flora-2/he/463.doubts.md",
+        "loew/flora-2/he/463.md",
+        "loew/flora-2/he/475.doubts.md",
+        "loew/flora-2/he/475.md",
+        "loew/flora-2/he/492.doubts.md",
+        "loew/flora-2/he/492.md",
+        "loew/flora-2/he/505.doubts.md",
+        "loew/flora-2/he/505.md",
+        "loew/flora-2/he/front.doubts.md",
+        "loew/flora-2/he/front.md"
+      ]
+    },
+    {
+      "id": "loew-kuss",
+      "citation": "I. Löw, „Der Kuß“, MGWJ 65 (1921)",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/loew-kuss.docx",
+      "markdown": "markdown/he/loew-kuss.md",
+      "jsonl": "records/loew-kuss.jsonl",
+      "paragraphs": 301,
+      "footnotes": 7,
+      "ocr_ids": [
+        "mgwj65-1921-der-kuss"
+      ],
+      "related_files": [
+        "loew/kuss/he/kuss.doubts.md",
+        "loew/kuss/he/kuss.md"
+      ]
+    },
+    {
+      "id": "noeldeke-mandaeisch",
+      "citation": "Th. Nöldeke, *Mandäische Grammatik*, Halle 1875",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/noeldeke-mandaeisch.docx",
+      "markdown": "markdown/he/noeldeke-mandaeisch.md",
+      "jsonl": "records/noeldeke-mandaeisch.jsonl",
+      "paragraphs": 3245,
+      "footnotes": 1207,
+      "ocr_ids": [
+        "noeldeke-mandaeisch-1875"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "noeldeke",
+      "citation": "Th. Nöldeke, *Kurzgefasste syrische Grammatik*, Leipzig 1898",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/noeldeke.docx",
+      "markdown": "markdown/he/noeldeke.md",
+      "jsonl": "records/noeldeke.jsonl",
+      "paragraphs": 3490,
+      "footnotes": 253,
+      "ocr_ids": [
+        "noeldeke-syrisch-1898"
+      ],
+      "related_files": [
+        "noeldeke/he/addenda.md",
+        "noeldeke/he/chart.md",
+        "noeldeke/he/comparison.md",
+        "noeldeke/he/contents.md",
+        "noeldeke/he/front.md",
+        "noeldeke/he/intro.md",
+        "noeldeke/he/p001.doubts.md",
+        "noeldeke/he/p001.md",
+        "noeldeke/he/p011.doubts.md",
+        "noeldeke/he/p011.md",
+        "noeldeke/he/p021.doubts.md",
+        "noeldeke/he/p021.md",
+        "noeldeke/he/p031.doubts.md",
+        "noeldeke/he/p031.md",
+        "noeldeke/he/p041.doubts.md",
+        "noeldeke/he/p041.md",
+        "noeldeke/he/p051.doubts.md",
+        "noeldeke/he/p051.md",
+        "noeldeke/he/p061.doubts.md",
+        "noeldeke/he/p061.md",
+        "noeldeke/he/p071.doubts.md",
+        "noeldeke/he/p071.md",
+        "noeldeke/he/p081.doubts.md",
+        "noeldeke/he/p081.md",
+        "noeldeke/he/p091.doubts.md",
+        "noeldeke/he/p091.md",
+        "noeldeke/he/p101.doubts.md",
+        "noeldeke/he/p101.md",
+        "noeldeke/he/p111.doubts.md",
+        "noeldeke/he/p111.md",
+        "noeldeke/he/p121.doubts.md",
+        "noeldeke/he/p121.md",
+        "noeldeke/he/p131.doubts.md",
+        "noeldeke/he/p131.md",
+        "noeldeke/he/p141.doubts.md",
+        "noeldeke/he/p141.md",
+        "noeldeke/he/p151.doubts.md",
+        "noeldeke/he/p151.md",
+        "noeldeke/he/p161.doubts.md",
+        "noeldeke/he/p161.md",
+        "noeldeke/he/p171.doubts.md",
+        "noeldeke/he/p171.md",
+        "noeldeke/he/p181.doubts.md",
+        "noeldeke/he/p181.md",
+        "noeldeke/he/p191.doubts.md",
+        "noeldeke/he/p191.md",
+        "noeldeke/he/p201.doubts.md",
+        "noeldeke/he/p201.md",
+        "noeldeke/he/p211.doubts.md",
+        "noeldeke/he/p211.md",
+        "noeldeke/he/p221.doubts.md",
+        "noeldeke/he/p221.md",
+        "noeldeke/he/p231.doubts.md",
+        "noeldeke/he/p231.md",
+        "noeldeke/he/p241.doubts.md",
+        "noeldeke/he/p241.md",
+        "noeldeke/he/p251.doubts.md",
+        "noeldeke/he/p251.md",
+        "noeldeke/he/p261.doubts.md",
+        "noeldeke/he/p261.md",
+        "noeldeke/he/p271.doubts.md",
+        "noeldeke/he/p271.md",
+        "noeldeke/he/p281.doubts.md",
+        "noeldeke/he/p281.md",
+        "noeldeke/he/p291.doubts.md",
+        "noeldeke/he/p291.md",
+        "noeldeke/he/p301.doubts.md",
+        "noeldeke/he/p301.md"
+      ]
+    },
+    {
+      "id": "schlesinger-satzlehre",
+      "citation": "M. Schlesinger, *Satzlehre der aramäischen Sprache des babylonischen Talmuds*, Leipzig 1928",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/schlesinger-satzlehre.docx",
+      "markdown": "markdown/he/schlesinger-satzlehre.md",
+      "jsonl": "records/schlesinger-satzlehre.jsonl",
+      "paragraphs": 4179,
+      "footnotes": 138,
+      "ocr_ids": [],
+      "related_files": []
+    },
+    {
+      "id": "spanier-tosefta",
+      "citation": "A. Spanier, *Die Toseftaperiode in der tannaitischen Literatur*, Berlin 1922",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/spanier-tosefta.docx",
+      "markdown": "markdown/he/spanier-tosefta.md",
+      "jsonl": "records/spanier-tosefta.jsonl",
+      "paragraphs": 968,
+      "footnotes": 118,
+      "ocr_ids": [
+        "spanier-toseftaperiode-1922"
+      ],
+      "related_files": []
+    },
+    {
+      "id": "steinschneider-front",
+      "citation": "M. Steinschneider, *Die hebraeischen Uebersetzungen des Mittelalters*, Berlin 1893",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/steinschneider-front.docx",
+      "markdown": "markdown/he/steinschneider-front.md",
+      "jsonl": "records/steinschneider-front.jsonl",
+      "paragraphs": 61,
+      "footnotes": 32,
+      "ocr_ids": [
+        "steinschneider-1893"
+      ],
+      "related_files": [
+        "steinschneider/he/front.doubts.md",
+        "steinschneider/he/front.md",
+        "steinschneider/review/front.changes.md",
+        "steinschneider/review/front.md"
+      ]
+    },
+    {
+      "id": "vogelstein-rieger-1",
+      "citation": "H. Vogelstein, P. Rieger, *Geschichte der Juden in Rom* I, Berlin 1896",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/vogelstein-rieger-1.docx",
+      "markdown": "markdown/he/vogelstein-rieger-1.md",
+      "jsonl": "records/vogelstein-rieger-1.jsonl",
+      "paragraphs": 1093,
+      "footnotes": 2992,
+      "ocr_ids": [
+        "vogelstein-rieger-rom-1-1896"
+      ],
+      "related_files": [
+        "vogelstein-rieger/he/v1-001.doubts.md",
+        "vogelstein-rieger/he/v1-001.md",
+        "vogelstein-rieger/he/v1-036.doubts.md",
+        "vogelstein-rieger/he/v1-036.md",
+        "vogelstein-rieger/he/v1-061.doubts.md",
+        "vogelstein-rieger/he/v1-061.md",
+        "vogelstein-rieger/he/v1-092.doubts.md",
+        "vogelstein-rieger/he/v1-092.md",
+        "vogelstein-rieger/he/v1-113.doubts.md",
+        "vogelstein-rieger/he/v1-113.md",
+        "vogelstein-rieger/he/v1-140.doubts.md",
+        "vogelstein-rieger/he/v1-140.md",
+        "vogelstein-rieger/he/v1-170.doubts.md",
+        "vogelstein-rieger/he/v1-170.md",
+        "vogelstein-rieger/he/v1-190.doubts.md",
+        "vogelstein-rieger/he/v1-190.md",
+        "vogelstein-rieger/he/v1-210.doubts.md",
+        "vogelstein-rieger/he/v1-210.md",
+        "vogelstein-rieger/he/v1-235.doubts.md",
+        "vogelstein-rieger/he/v1-235.md",
+        "vogelstein-rieger/he/v1-259.doubts.md",
+        "vogelstein-rieger/he/v1-259.md",
+        "vogelstein-rieger/he/v1-280.doubts.md",
+        "vogelstein-rieger/he/v1-280.md",
+        "vogelstein-rieger/he/v1-300.doubts.md",
+        "vogelstein-rieger/he/v1-300.md",
+        "vogelstein-rieger/he/v1-326.doubts.md",
+        "vogelstein-rieger/he/v1-326.md",
+        "vogelstein-rieger/he/v1-350.doubts.md",
+        "vogelstein-rieger/he/v1-350.md",
+        "vogelstein-rieger/he/v1-373.doubts.md",
+        "vogelstein-rieger/he/v1-373.md",
+        "vogelstein-rieger/he/v1-395.doubts.md",
+        "vogelstein-rieger/he/v1-395.md",
+        "vogelstein-rieger/he/v1-417.doubts.md",
+        "vogelstein-rieger/he/v1-417.md",
+        "vogelstein-rieger/he/v1-438.doubts.md",
+        "vogelstein-rieger/he/v1-438.md",
+        "vogelstein-rieger/he/v1-445.doubts.md",
+        "vogelstein-rieger/he/v1-445.md",
+        "vogelstein-rieger/he/v1-452.doubts.md",
+        "vogelstein-rieger/he/v1-452.md",
+        "vogelstein-rieger/he/v1-459.doubts.md",
+        "vogelstein-rieger/he/v1-459.md",
+        "vogelstein-rieger/he/v1-471.doubts.md",
+        "vogelstein-rieger/he/v1-471.md",
+        "vogelstein-rieger/he/v1-483.doubts.md",
+        "vogelstein-rieger/he/v1-483.md",
+        "vogelstein-rieger/he/v1-495.doubts.md",
+        "vogelstein-rieger/he/v1-495.md"
+      ]
+    },
+    {
+      "id": "vogelstein-rieger-2",
+      "citation": "H. Vogelstein, P. Rieger, *Geschichte der Juden in Rom* II, Berlin 1895",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/vogelstein-rieger-2.docx",
+      "markdown": "markdown/he/vogelstein-rieger-2.md",
+      "jsonl": "records/vogelstein-rieger-2.jsonl",
+      "paragraphs": 3598,
+      "footnotes": 2110,
+      "ocr_ids": [
+        "vogelstein-rieger-rom-2-1895"
+      ],
+      "related_files": [
+        "vogelstein-rieger/he/v2-001.doubts.md",
+        "vogelstein-rieger/he/v2-001.md",
+        "vogelstein-rieger/he/v2-013.doubts.md",
+        "vogelstein-rieger/he/v2-013.md",
+        "vogelstein-rieger/he/v2-031.doubts.md",
+        "vogelstein-rieger/he/v2-031.md",
+        "vogelstein-rieger/he/v2-036.doubts.md",
+        "vogelstein-rieger/he/v2-036.md",
+        "vogelstein-rieger/he/v2-046.doubts.md",
+        "vogelstein-rieger/he/v2-046.md",
+        "vogelstein-rieger/he/v2-056.doubts.md",
+        "vogelstein-rieger/he/v2-056.md",
+        "vogelstein-rieger/he/v2-066.doubts.md",
+        "vogelstein-rieger/he/v2-066.md",
+        "vogelstein-rieger/he/v2-076.doubts.md",
+        "vogelstein-rieger/he/v2-076.md",
+        "vogelstein-rieger/he/v2-086.doubts.md",
+        "vogelstein-rieger/he/v2-086.md",
+        "vogelstein-rieger/he/v2-096.doubts.md",
+        "vogelstein-rieger/he/v2-096.md",
+        "vogelstein-rieger/he/v2-106.doubts.md",
+        "vogelstein-rieger/he/v2-106.md",
+        "vogelstein-rieger/he/v2-109.doubts.md",
+        "vogelstein-rieger/he/v2-109.md",
+        "vogelstein-rieger/he/v2-119.doubts.md",
+        "vogelstein-rieger/he/v2-119.md",
+        "vogelstein-rieger/he/v2-129.doubts.md",
+        "vogelstein-rieger/he/v2-129.md",
+        "vogelstein-rieger/he/v2-139.doubts.md",
+        "vogelstein-rieger/he/v2-139.md",
+        "vogelstein-rieger/he/v2-142.doubts.md",
+        "vogelstein-rieger/he/v2-142.md",
+        "vogelstein-rieger/he/v2-152.doubts.md",
+        "vogelstein-rieger/he/v2-152.md",
+        "vogelstein-rieger/he/v2-162.doubts.md",
+        "vogelstein-rieger/he/v2-162.md",
+        "vogelstein-rieger/he/v2-172.doubts.md",
+        "vogelstein-rieger/he/v2-172.md",
+        "vogelstein-rieger/he/v2-182.doubts.md",
+        "vogelstein-rieger/he/v2-182.md",
+        "vogelstein-rieger/he/v2-192.doubts.md",
+        "vogelstein-rieger/he/v2-192.md",
+        "vogelstein-rieger/he/v2-202.doubts.md",
+        "vogelstein-rieger/he/v2-202.md",
+        "vogelstein-rieger/he/v2-212.doubts.md",
+        "vogelstein-rieger/he/v2-212.md",
+        "vogelstein-rieger/he/v2-222.doubts.md",
+        "vogelstein-rieger/he/v2-222.md",
+        "vogelstein-rieger/he/v2-232.doubts.md",
+        "vogelstein-rieger/he/v2-232.md",
+        "vogelstein-rieger/he/v2-242.doubts.md",
+        "vogelstein-rieger/he/v2-242.md",
+        "vogelstein-rieger/he/v2-255.doubts.md",
+        "vogelstein-rieger/he/v2-255.md",
+        "vogelstein-rieger/he/v2-265.doubts.md",
+        "vogelstein-rieger/he/v2-265.md",
+        "vogelstein-rieger/he/v2-275.doubts.md",
+        "vogelstein-rieger/he/v2-275.md",
+        "vogelstein-rieger/he/v2-285.doubts.md",
+        "vogelstein-rieger/he/v2-285.md",
+        "vogelstein-rieger/he/v2-290.doubts.md",
+        "vogelstein-rieger/he/v2-290.md",
+        "vogelstein-rieger/he/v2-300.doubts.md",
+        "vogelstein-rieger/he/v2-300.md",
+        "vogelstein-rieger/he/v2-310.doubts.md",
+        "vogelstein-rieger/he/v2-310.md",
+        "vogelstein-rieger/he/v2-320.doubts.md",
+        "vogelstein-rieger/he/v2-320.md",
+        "vogelstein-rieger/he/v2-330.doubts.md",
+        "vogelstein-rieger/he/v2-330.md",
+        "vogelstein-rieger/he/v2-340.doubts.md",
+        "vogelstein-rieger/he/v2-340.md",
+        "vogelstein-rieger/he/v2-345.doubts.md",
+        "vogelstein-rieger/he/v2-345.md",
+        "vogelstein-rieger/he/v2-355.doubts.md",
+        "vogelstein-rieger/he/v2-355.md",
+        "vogelstein-rieger/he/v2-365.doubts.md",
+        "vogelstein-rieger/he/v2-365.md",
+        "vogelstein-rieger/he/v2-375.doubts.md",
+        "vogelstein-rieger/he/v2-375.md",
+        "vogelstein-rieger/he/v2-385.doubts.md",
+        "vogelstein-rieger/he/v2-385.md",
+        "vogelstein-rieger/he/v2-389.doubts.md",
+        "vogelstein-rieger/he/v2-389.md",
+        "vogelstein-rieger/he/v2-399.doubts.md",
+        "vogelstein-rieger/he/v2-399.md",
+        "vogelstein-rieger/he/v2-411.doubts.md",
+        "vogelstein-rieger/he/v2-411.md",
+        "vogelstein-rieger/he/v2-420.doubts.md",
+        "vogelstein-rieger/he/v2-420.md",
+        "vogelstein-rieger/he/v2-436.doubts.md",
+        "vogelstein-rieger/he/v2-436.md",
+        "vogelstein-rieger/he/v2-440.doubts.md",
+        "vogelstein-rieger/he/v2-440.md"
+      ]
+    },
+    {
+      "id": "zuckermandel-1",
+      "citation": "M. S. Zuckermandel, *Tosefta, Mischna und Boraitha in ihrem Verhältnis zueinander* I, Frankfurt a. M. 1908",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/zuckermandel-1.docx",
+      "markdown": "markdown/he/zuckermandel-1.md",
+      "jsonl": "records/zuckermandel-1.jsonl",
+      "paragraphs": 1163,
+      "footnotes": 631,
+      "ocr_ids": [
+        "zuckermandel-tosefta-1908"
+      ],
+      "related_files": [
+        "zuckermandel/he/v1-001.doubts.md",
+        "zuckermandel/he/v1-001.md",
+        "zuckermandel/he/v1-034.doubts.md",
+        "zuckermandel/he/v1-034.md",
+        "zuckermandel/he/v1-055.doubts.md",
+        "zuckermandel/he/v1-055.md",
+        "zuckermandel/he/v1-086.doubts.md",
+        "zuckermandel/he/v1-086.md",
+        "zuckermandel/he/v1-119.doubts.md",
+        "zuckermandel/he/v1-119.md",
+        "zuckermandel/he/v1-151.doubts.md",
+        "zuckermandel/he/v1-151.md",
+        "zuckermandel/he/v1-172.doubts.md",
+        "zuckermandel/he/v1-172.md",
+        "zuckermandel/he/v1-202.doubts.md",
+        "zuckermandel/he/v1-202.md",
+        "zuckermandel/he/v1-225.doubts.md",
+        "zuckermandel/he/v1-225.md",
+        "zuckermandel/he/v1-250.doubts.md",
+        "zuckermandel/he/v1-250.md",
+        "zuckermandel/he/v1-283.doubts.md",
+        "zuckermandel/he/v1-283.md",
+        "zuckermandel/he/v1-312.doubts.md",
+        "zuckermandel/he/v1-312.md",
+        "zuckermandel/he/v1-342.doubts.md",
+        "zuckermandel/he/v1-342.md",
+        "zuckermandel/he/v1-375.doubts.md",
+        "zuckermandel/he/v1-375.md",
+        "zuckermandel/he/v1-407.doubts.md",
+        "zuckermandel/he/v1-407.md",
+        "zuckermandel/he/v1-445.doubts.md",
+        "zuckermandel/he/v1-445.md",
+        "zuckermandel/he/v1-front.doubts.md",
+        "zuckermandel/he/v1-front.md",
+        "zuckermandel/he/v1-sigla.doubts.md",
+        "zuckermandel/he/v1-sigla.md"
+      ]
+    },
+    {
+      "id": "zuckermandel-2",
+      "citation": "M. S. Zuckermandel, *Tosefta, Mischna und Boraitha in ihrem Verhältnis zueinander* II, Frankfurt a. M. 1909",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/zuckermandel-2.docx",
+      "markdown": "markdown/he/zuckermandel-2.md",
+      "jsonl": "records/zuckermandel-2.jsonl",
+      "paragraphs": 882,
+      "footnotes": 565,
+      "ocr_ids": [
+        "zuckermandel-tosefta-1908"
+      ],
+      "related_files": [
+        "zuckermandel/he/v2-001.doubts.md",
+        "zuckermandel/he/v2-001.md",
+        "zuckermandel/he/v2-042.doubts.md",
+        "zuckermandel/he/v2-042.md",
+        "zuckermandel/he/v2-085.doubts.md",
+        "zuckermandel/he/v2-085.md",
+        "zuckermandel/he/v2-121.doubts.md",
+        "zuckermandel/he/v2-121.md",
+        "zuckermandel/he/v2-147.doubts.md",
+        "zuckermandel/he/v2-147.md",
+        "zuckermandel/he/v2-189.doubts.md",
+        "zuckermandel/he/v2-189.md",
+        "zuckermandel/he/v2-225.doubts.md",
+        "zuckermandel/he/v2-225.md",
+        "zuckermandel/he/v2-267.doubts.md",
+        "zuckermandel/he/v2-267.md",
+        "zuckermandel/he/v2-294.doubts.md",
+        "zuckermandel/he/v2-294.md",
+        "zuckermandel/he/v2-324.doubts.md",
+        "zuckermandel/he/v2-324.md",
+        "zuckermandel/he/v2-357.doubts.md",
+        "zuckermandel/he/v2-357.md",
+        "zuckermandel/he/v2-386.doubts.md",
+        "zuckermandel/he/v2-386.md",
+        "zuckermandel/he/v2-414.doubts.md",
+        "zuckermandel/he/v2-414.md",
+        "zuckermandel/he/v2-439.doubts.md",
+        "zuckermandel/he/v2-439.md",
+        "zuckermandel/he/v2-464.doubts.md",
+        "zuckermandel/he/v2-464.md",
+        "zuckermandel/he/v2-483.doubts.md",
+        "zuckermandel/he/v2-483.md",
+        "zuckermandel/he/v2-front.doubts.md",
+        "zuckermandel/he/v2-front.md",
+        "zuckermandel/he/v2-sigla.doubts.md",
+        "zuckermandel/he/v2-sigla.md"
+      ]
+    }
+  ],
+  "ocr": [
+    {
+      "id": "aptowitzer-schriftwort",
+      "raw": "ocr/aptowitzer-schriftwort.txt",
+      "markdown": "markdown/ocr/aptowitzer-schriftwort.md",
+      "segments": 464,
+      "sha256": "1868bb97ff915248f9b74435a8270b7cc09176f367c7e6b7f3ceed9855856a66"
+    },
+    {
+      "id": "bacher-agron-1",
+      "raw": "ocr/bacher-agron-1.txt",
+      "markdown": "markdown/ocr/bacher-agron-1.md",
+      "segments": 3,
+      "sha256": "525eb3df354c5f95d2182dba927e921a10240ae457886abecd4bd5373ac69cfc"
+    },
+    {
+      "id": "bacher-agron-2",
+      "raw": "ocr/bacher-agron-2.txt",
+      "markdown": "markdown/ocr/bacher-agron-2.md",
+      "segments": 5,
+      "sha256": "53f1a167d5c990f9797c876c5033c6d24ce99e2efce4aac6ec17dd76a917ed9b"
+    },
+    {
+      "id": "bacher-bab-1878",
+      "raw": "ocr/bacher-bab-1878.txt",
+      "markdown": "markdown/ocr/bacher-bab-1878.md",
+      "segments": 176,
+      "sha256": "ce2248650555a64384ab16e185742eddc40fbc65338312dd9e8db4002cdc485e"
+    },
+    {
+      "id": "bacher-bab-amoraer-ergaenzungen-1913",
+      "raw": "ocr/bacher-bab-amoraer-ergaenzungen-1913.txt",
+      "markdown": "markdown/ocr/bacher-bab-amoraer-ergaenzungen-1913.md",
+      "segments": 28,
+      "sha256": "5c01db4a73310546e7280da957fd020b95cd36a3ed81478b3f1fdec189c1d59f"
+    },
+    {
+      "id": "bacher-caesarea-1",
+      "raw": "ocr/bacher-caesarea-1.txt",
+      "markdown": "markdown/ocr/bacher-caesarea-1.md",
+      "segments": 13,
+      "sha256": "92688d3d63ba3fcee8bebfb94fe783438cff5ba87720184583a9cdf4cbb010ba"
+    },
+    {
+      "id": "bacher-dunasch-1",
+      "raw": "ocr/bacher-dunasch-1.txt",
+      "markdown": "markdown/ocr/bacher-dunasch-1.md",
+      "segments": 3,
+      "sha256": "91572ed13b13695fc5be3491e0c5328cff29a3409cf81099ec1fd7807f9fcbf4"
+    },
+    {
+      "id": "bacher-hadassi-1",
+      "raw": "ocr/bacher-hadassi-1.txt",
+      "markdown": "markdown/ocr/bacher-hadassi-1.md",
+      "segments": 19,
+      "sha256": "82fb68b15e14b45ea4200711ff18c008893ca4f0a630d165e566e765ec169132"
+    },
+    {
+      "id": "bacher-hadassi-2",
+      "raw": "ocr/bacher-hadassi-2.txt",
+      "markdown": "markdown/ocr/bacher-hadassi-2.md",
+      "segments": 17,
+      "sha256": "8f69ded758ef9134ec438e54ed12343acaf802328c454ddd50e7138c2003e3cc"
+    },
+    {
+      "id": "bacher-hadassi-3",
+      "raw": "ocr/bacher-hadassi-3.txt",
+      "markdown": "markdown/ocr/bacher-hadassi-3.md",
+      "segments": 18,
+      "sha256": "bebf3212c464eac4df60e4dcc916a8a5f8be009ff7de1256b74e13d6a71867fb"
+    },
+    {
+      "id": "bacher-hayyuj-1882",
+      "raw": "ocr/bacher-hayyuj-1882.txt",
+      "markdown": "markdown/ocr/bacher-hayyuj-1882.md",
+      "segments": 52,
+      "sha256": "f9a227994e83ef8ef3f5c9f973d5062150cdd917ed57e393d92ddf756827c1ee"
+    },
+    {
+      "id": "bacher-ibn-balaam-1",
+      "raw": "ocr/bacher-ibn-balaam-1.txt",
+      "markdown": "markdown/ocr/bacher-ibn-balaam-1.md",
+      "segments": 13,
+      "sha256": "2adde9177650a1120af0929afc178bdd3e5a0485c2ec4a3eb62ae809f846bb81"
+    },
+    {
+      "id": "bacher-ibn-balaam-2",
+      "raw": "ocr/bacher-ibn-balaam-2.txt",
+      "markdown": "markdown/ocr/bacher-ibn-balaam-2.md",
+      "segments": 8,
+      "sha256": "0ccd21eb4993f26a2cf2d5f80b7c0cafd1c92786ee5fbc7469a873bb785b902e"
+    },
+    {
+      "id": "bacher-ibn-janah-1",
+      "raw": "ocr/bacher-ibn-janah-1.txt",
+      "markdown": "markdown/ocr/bacher-ibn-janah-1.md",
+      "segments": 1,
+      "sha256": "8b1c4dd012813f3ea173f0c4362e69ca62b48e316e5486cee6cbf49c59a01396"
+    },
+    {
+      "id": "bacher-ibn-janah-2",
+      "raw": "ocr/bacher-ibn-janah-2.txt",
+      "markdown": "markdown/ocr/bacher-ibn-janah-2.md",
+      "segments": 1,
+      "sha256": "737e22b68aa5256bfd5232ac4e297f5e9d98b77039fbf0e299a6f25601ebd47e"
+    },
+    {
+      "id": "bacher-ibn-janah-3",
+      "raw": "ocr/bacher-ibn-janah-3.txt",
+      "markdown": "markdown/ocr/bacher-ibn-janah-3.md",
+      "segments": 1,
+      "sha256": "e252250b07bd98e5d700bc7eb0d40a3f0b5e39716baa49edcae4b033f518dbc5"
+    },
+    {
+      "id": "bacher-job-1",
+      "raw": "ocr/bacher-job-1.txt",
+      "markdown": "markdown/ocr/bacher-job-1.md",
+      "segments": 16,
+      "sha256": "51935eaa71bc81bd693230ba8445147774a4258fe66364d82e145302a6735efa"
+    },
+    {
+      "id": "bacher-job-2",
+      "raw": "ocr/bacher-job-2.txt",
+      "markdown": "markdown/ocr/bacher-job-2.md",
+      "segments": 2,
+      "sha256": "a44c9b8e46cb1883cbd923d898fca01f6b35507d293a7416a17bc8874cd62b5b"
+    },
+    {
+      "id": "bacher-psalms-1",
+      "raw": "ocr/bacher-psalms-1.txt",
+      "markdown": "markdown/ocr/bacher-psalms-1.md",
+      "segments": 9,
+      "sha256": "1eef0d343a7065c782cdb87f73214cb3082c15c78bbb47306bc520b23c80636d"
+    },
+    {
+      "id": "bacher-psalms-2",
+      "raw": "ocr/bacher-psalms-2.txt",
+      "markdown": "markdown/ocr/bacher-psalms-2.md",
+      "segments": 11,
+      "sha256": "8ac8c2735f3364a77f98114c46da5e68cfafa486a000f3f7d89e4ec3fb384056"
+    },
+    {
+      "id": "bacher-rabbanan-1914",
+      "raw": "ocr/bacher-rabbanan-1914.txt",
+      "markdown": "markdown/ocr/bacher-rabbanan-1914.md",
+      "segments": 120,
+      "sha256": "0b4b2059132fca6b9a74e03d8a74e03110c0e90e8a5fcd675d18fee6362f864f"
+    },
+    {
+      "id": "bacher-tradition-tradenten-1914",
+      "raw": "ocr/bacher-tradition-tradenten-1914.txt",
+      "markdown": "markdown/ocr/bacher-tradition-tradenten-1914.md",
+      "segments": 728,
+      "sha256": "b5ab8a9f76aa4ef3ec2cf83590e8f68946db1c59ea203c2bff01306a2c2610a0"
+    },
+    {
+      "id": "bacher-wortvertauschungen",
+      "raw": "ocr/bacher-wortvertauschungen.txt",
+      "markdown": "markdown/ocr/bacher-wortvertauschungen.md",
+      "segments": 1,
+      "sha256": "f324e5f23548540ea3d8cab4c3c83cc341e648cc95cf63c3014c26120553418d"
+    },
+    {
+      "id": "bassfreund-1",
+      "raw": "ocr/bassfreund-1.txt",
+      "markdown": "markdown/ocr/bassfreund-1.md",
+      "segments": 14,
+      "sha256": "784e1d3019de4d7b4436c789c4631ca54dae002af33c30f671c60859ff577eab"
+    },
+    {
+      "id": "bassfreund-2",
+      "raw": "ocr/bassfreund-2.txt",
+      "markdown": "markdown/ocr/bassfreund-2.md",
+      "segments": 19,
+      "sha256": "9c62fbcd737530595a5bc97916e48a2c3467f6efc4164b3b79e62bd2ccacb9e4"
+    },
+    {
+      "id": "bassfreund-3",
+      "raw": "ocr/bassfreund-3.txt",
+      "markdown": "markdown/ocr/bassfreund-3.md",
+      "segments": 13,
+      "sha256": "35bc9acf7c14f606c89ed57b755a42c95843cc1ddf75bd8a2eb184c5ae665ef7"
+    },
+    {
+      "id": "bassfreund-4",
+      "raw": "ocr/bassfreund-4.txt",
+      "markdown": "markdown/ocr/bassfreund-4.md",
+      "segments": 19,
+      "sha256": "0b0f0f537834abeea92d0cb08fda363033d1d41261ca1ca82767d7d053eef066"
+    },
+    {
+      "id": "bassfreund-5",
+      "raw": "ocr/bassfreund-5.txt",
+      "markdown": "markdown/ocr/bassfreund-5.md",
+      "segments": 12,
+      "sha256": "1880bc28df585a067f187bdd225dd16e2e0d9956ed0ecd23a5a154ab4a731b6a"
+    },
+    {
+      "id": "bassfreund-6",
+      "raw": "ocr/bassfreund-6.txt",
+      "markdown": "markdown/ocr/bassfreund-6.md",
+      "segments": 13,
+      "sha256": "f48b6a3d6e8ee4421b4b7becbf4c1fccc747ed404fb47a6896fe5f362e8e2540"
+    },
+    {
+      "id": "bassfreund-7",
+      "raw": "ocr/bassfreund-7.txt",
+      "markdown": "markdown/ocr/bassfreund-7.md",
+      "segments": 10,
+      "sha256": "5ba9d708ae3a46d192f27a515825849a7c252c3d4114a3a2597f457224bfb482"
+    },
+    {
+      "id": "berliner-1879",
+      "raw": "ocr/berliner-1879.txt",
+      "markdown": "markdown/ocr/berliner-1879.md",
+      "segments": 59,
+      "sha256": "38abd486ac46baeb52ea4221905ce132ab56c79b3f57941e320590d71bfaf306"
+    },
+    {
+      "id": "blau-buchwesen",
+      "raw": "ocr/blau-buchwesen.txt",
+      "markdown": "markdown/ocr/blau-buchwesen.md",
+      "segments": 1,
+      "sha256": "30d03685a6030c3493a6b1ba92a98e1aed0e6bae374f27c6985bfba969aed2b1"
+    },
+    {
+      "id": "blau-zauberwesen-1898-michigan",
+      "raw": "ocr/blau-zauberwesen-1898-michigan.txt",
+      "markdown": "markdown/ocr/blau-zauberwesen-1898-michigan.md",
+      "segments": 1,
+      "sha256": "2bc0aa4af339da94b3d5c48d5b1d6f2122d405471560e94093af62b248d201b5"
+    },
+    {
+      "id": "blau-zauberwesen-1898",
+      "raw": "ocr/blau-zauberwesen-1898.txt",
+      "markdown": "markdown/ocr/blau-zauberwesen-1898.md",
+      "segments": 1,
+      "sha256": "2d7b47393ade695be86221ffd879c516b6657632c138c01c7530c14d18e29232"
+    },
+    {
+      "id": "buechler-am-haaretz-1906",
+      "raw": "ocr/buechler-am-haaretz-1906.txt",
+      "markdown": "markdown/ocr/buechler-am-haaretz-1906.md",
+      "segments": 1,
+      "sha256": "5b192f5848dc247d5c7f2650f7ce71d6c780c1caf25ae7cb77c21d78b4911569"
+    },
+    {
+      "id": "buechler-synedrion-1902",
+      "raw": "ocr/buechler-synedrion-1902.txt",
+      "markdown": "markdown/ocr/buechler-synedrion-1902.md",
+      "segments": 1,
+      "sha256": "0691ea309810a543c995df884dac9050ce70796f52211d21822f69a5bb0e31dd"
+    },
+    {
+      "id": "diemassorahzumt00berlgoog",
+      "raw": "ocr/diemassorahzumt00berlgoog.txt",
+      "markdown": "markdown/ocr/diemassorahzumt00berlgoog.md",
+      "segments": 1,
+      "sha256": "23497f554cdfe176abb1f1e6cebb97b9a51e88176c8013c6c07080fe6176adec"
+    },
+    {
+      "id": "frankel-beweis-1846",
+      "raw": "ocr/frankel-beweis-1846.txt",
+      "markdown": "markdown/ocr/frankel-beweis-1846.md",
+      "segments": 1,
+      "sha256": "b073de92d35ccc123d172cd733c66133f39782437c01e087db9419021eacb758"
+    },
+    {
+      "id": "goldziher-1878",
+      "raw": "ocr/goldziher-1878.txt",
+      "markdown": "markdown/ocr/goldziher-1878.md",
+      "segments": 70,
+      "sha256": "de52b3253e11507901c9bd7af31e8efdb0a02ae685b8bbfed0274780e490eea9"
+    },
+    {
+      "id": "herzfeld-handelsgeschichte-1879-harvard",
+      "raw": "ocr/herzfeld-handelsgeschichte-1879-harvard.txt",
+      "markdown": "markdown/ocr/herzfeld-handelsgeschichte-1879-harvard.md",
+      "segments": 1,
+      "sha256": "fc6ebda2ed0e481656bbbc232af562959cf220e74fe79e62b66839dd51034264"
+    },
+    {
+      "id": "herzfeld-handelsgeschichte-1879",
+      "raw": "ocr/herzfeld-handelsgeschichte-1879.txt",
+      "markdown": "markdown/ocr/herzfeld-handelsgeschichte-1879.md",
+      "segments": 358,
+      "sha256": "598d8a2f5396042b3cde52a7e131611cf24cf9cc6580dd5ad41afea9ed47f682"
+    },
+    {
+      "id": "hoffmann-mar-samuel-1873",
+      "raw": "ocr/hoffmann-mar-samuel-1873.txt",
+      "markdown": "markdown/ocr/hoffmann-mar-samuel-1873.md",
+      "segments": 94,
+      "sha256": "5b7344fcd1bb222b2c4d6f162932f9acd4abf6544bbf16dde2a7ce5a6d07ab74"
+    },
+    {
+      "id": "hoffmann-schulchan-aruch-1894",
+      "raw": "ocr/hoffmann-schulchan-aruch-1894.txt",
+      "markdown": "markdown/ocr/hoffmann-schulchan-aruch-1894.md",
+      "segments": 256,
+      "sha256": "1b1e45de1922dd90ef0acd21ec6afee04fae0568a02b1afac7a417a73dc500f0"
+    },
+    {
+      "id": "horovitz-agada-pal",
+      "raw": "ocr/horovitz-agada-pal.txt",
+      "markdown": "markdown/ocr/horovitz-agada-pal.md",
+      "segments": 7,
+      "sha256": "7ac3ceecd3a8315c79969bfdd8f1b5aa0dc55bff0517388e54acbdb4b078c56d"
+    },
+    {
+      "id": "horovitz-analecten",
+      "raw": "ocr/horovitz-analecten.txt",
+      "markdown": "markdown/ocr/horovitz-analecten.md",
+      "segments": 13,
+      "sha256": "7d55095ae6477d4e90b5514d1d3a52cf2426b9d5b2f0f826aa72989ccb586ece"
+    },
+    {
+      "id": "horovitz-duenner-1",
+      "raw": "ocr/horovitz-duenner-1.txt",
+      "markdown": "markdown/ocr/horovitz-duenner-1.md",
+      "segments": 10,
+      "sha256": "04664e38e49f4e81af4699a17f63fa32c37945b7906c56be9629cb69293114ca"
+    },
+    {
+      "id": "horovitz-duenner-2",
+      "raw": "ocr/horovitz-duenner-2.txt",
+      "markdown": "markdown/ocr/horovitz-duenner-2.md",
+      "segments": 12,
+      "sha256": "dc61bef0f85ed34f5ad20cb0eb932e2ed716714db7926bd65bb94cc912ea5c55"
+    },
+    {
+      "id": "horovitz-hebr-pers",
+      "raw": "ocr/horovitz-hebr-pers.txt",
+      "markdown": "markdown/ocr/horovitz-hebr-pers.md",
+      "segments": 18,
+      "sha256": "0b12ed68b97da160647a1248074b8055b661ac6c4c8bac0889609d19bde1ac58"
+    },
+    {
+      "id": "horovitz-kusari-1",
+      "raw": "ocr/horovitz-kusari-1.txt",
+      "markdown": "markdown/ocr/horovitz-kusari-1.md",
+      "segments": 10,
+      "sha256": "22003449479b5fc4810dbb31182aee8aad7949a082f511d4742865499d8eb177"
+    },
+    {
+      "id": "horovitz-kusari-2",
+      "raw": "ocr/horovitz-kusari-2.txt",
+      "markdown": "markdown/ocr/horovitz-kusari-2.md",
+      "segments": 10,
+      "sha256": "25c2ba3371794ce3bd2f7c206e1df6b7f5f5ea79767ba1142ce70df960b0a675"
+    },
+    {
+      "id": "horovitz-mgwj50-1906-sifre-sutta-1",
+      "raw": "ocr/horovitz-mgwj50-1906-sifre-sutta-1.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj50-1906-sifre-sutta-1.md",
+      "segments": 19,
+      "sha256": "03bde7fb1d663ea79ad7fbb3b078e8f3395b3919a1355a8162a666dc42ea6d8d"
+    },
+    {
+      "id": "horovitz-mgwj50-1906-sifre-sutta-2",
+      "raw": "ocr/horovitz-mgwj50-1906-sifre-sutta-2.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj50-1906-sifre-sutta-2.md",
+      "segments": 16,
+      "sha256": "e6c8640ac6886e05764cbc3d4863109b264bc4f1f0520e8952d55a4df6090cdc"
+    },
+    {
+      "id": "horovitz-mgwj50-1906-sifre-sutta-3",
+      "raw": "ocr/horovitz-mgwj50-1906-sifre-sutta-3.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj50-1906-sifre-sutta-3.md",
+      "segments": 20,
+      "sha256": "ad6a767b1efbd2bf6323764e16a271da855d0168cea3f16263484f17aad8dbf5"
+    },
+    {
+      "id": "horovitz-mgwj50-1906-sifre-sutta-4",
+      "raw": "ocr/horovitz-mgwj50-1906-sifre-sutta-4.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj50-1906-sifre-sutta-4.md",
+      "segments": 8,
+      "sha256": "c2b9ef1deca9d1dbf5a7be04f72b0072c9a4bb3b63d4789aedac8e05cba4a254"
+    },
+    {
+      "id": "horovitz-mgwj51-1907-sifre-sutta-1",
+      "raw": "ocr/horovitz-mgwj51-1907-sifre-sutta-1.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj51-1907-sifre-sutta-1.md",
+      "segments": 13,
+      "sha256": "fa464258d788958e4f32788aeeb178fc5e2936e664e1ac0d29dff0833f3aa892"
+    },
+    {
+      "id": "horovitz-mgwj51-1907-sifre-sutta-2",
+      "raw": "ocr/horovitz-mgwj51-1907-sifre-sutta-2.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj51-1907-sifre-sutta-2.md",
+      "segments": 9,
+      "sha256": "f6b16f83c8536f5cb5641a34b6becb593beeee47894680cdfc21025935d314a2"
+    },
+    {
+      "id": "horovitz-mgwj51-1907-sifre-sutta-3",
+      "raw": "ocr/horovitz-mgwj51-1907-sifre-sutta-3.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj51-1907-sifre-sutta-3.md",
+      "segments": 9,
+      "sha256": "d4a33b1a541a43b43078cdfb2c162de512fe9601eb829b605f0af7d4e4b3c9fd"
+    },
+    {
+      "id": "horovitz-mgwj51-1907-sifre-sutta-4",
+      "raw": "ocr/horovitz-mgwj51-1907-sifre-sutta-4.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj51-1907-sifre-sutta-4.md",
+      "segments": 9,
+      "sha256": "3b6ffdf993e9d99da331d756d26064cacfa0647a713b879666322df31319e784"
+    },
+    {
+      "id": "horovitz-mgwj51-1907-sifre-sutta-5",
+      "raw": "ocr/horovitz-mgwj51-1907-sifre-sutta-5.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj51-1907-sifre-sutta-5.md",
+      "segments": 8,
+      "sha256": "4faa7d7a10d1a774aa92c8a6f4c24af15511d1b169351737e96969d1bc8e4f1c"
+    },
+    {
+      "id": "horovitz-mgwj52-1908-sifre-sutta-1",
+      "raw": "ocr/horovitz-mgwj52-1908-sifre-sutta-1.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj52-1908-sifre-sutta-1.md",
+      "segments": 9,
+      "sha256": "6ba3181990df0ed1560206f30c3a02ecfc8ba7189f84338be4ef7297f733c9c3"
+    },
+    {
+      "id": "horovitz-mgwj52-1908-sifre-sutta-2",
+      "raw": "ocr/horovitz-mgwj52-1908-sifre-sutta-2.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj52-1908-sifre-sutta-2.md",
+      "segments": 10,
+      "sha256": "287a3ce41e8845c86c5c285e94f15c2a517eb2d188cb6ade10603b73c67a453b"
+    },
+    {
+      "id": "horovitz-mgwj52-1908-sifre-sutta-3",
+      "raw": "ocr/horovitz-mgwj52-1908-sifre-sutta-3.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj52-1908-sifre-sutta-3.md",
+      "segments": 13,
+      "sha256": "16d8225ba5fa61e78e05c476ecadf692e9cf507feddb072dafbae88764687777"
+    },
+    {
+      "id": "horovitz-mgwj52-1908-sifre-sutta-4",
+      "raw": "ocr/horovitz-mgwj52-1908-sifre-sutta-4.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj52-1908-sifre-sutta-4.md",
+      "segments": 11,
+      "sha256": "96c5fcfab05ee4b3157931dccf66da7091a54f37f0804f190f14692d8da27040"
+    },
+    {
+      "id": "horovitz-mgwj58-1914-pseudaristotelische-politik",
+      "raw": "ocr/horovitz-mgwj58-1914-pseudaristotelische-politik.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj58-1914-pseudaristotelische-politik.md",
+      "segments": 18,
+      "sha256": "63e5b8f200ccc3befd2a015aca810fb6bd9bbafb3155e3d94d1acd322f57618b"
+    },
+    {
+      "id": "horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-1",
+      "raw": "ocr/horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-1.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-1.md",
+      "segments": 8,
+      "sha256": "8f270eede61e1dd9f3608383d8d964930f893f869df665e5625031832f9e9205"
+    },
+    {
+      "id": "horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-2",
+      "raw": "ocr/horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-2.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj60-1916-rez-bacher-tradition-tradenten-2.md",
+      "segments": 7,
+      "sha256": "745ae8d5bb0f7b069fccff8bb40bb0645a4da5b444dfc7c4de4f818ebee860a5"
+    },
+    {
+      "id": "horovitz-mgwj61-1917-berichtigungen-sifre",
+      "raw": "ocr/horovitz-mgwj61-1917-berichtigungen-sifre.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj61-1917-berichtigungen-sifre.md",
+      "segments": 2,
+      "sha256": "c6655bd218abd0d5265a8ab6515e51967426adb17a17c62e8ae9c9befe281739"
+    },
+    {
+      "id": "horovitz-mgwj63-1919-komposition-des-talmuds",
+      "raw": "ocr/horovitz-mgwj63-1919-komposition-des-talmuds.txt",
+      "markdown": "markdown/ocr/horovitz-mgwj63-1919-komposition-des-talmuds.md",
+      "segments": 9,
+      "sha256": "1a973feb4f3666fcdfd946c3c3b08905da4a7d6b2158e510c1d2875eed5d4cc0"
+    },
+    {
+      "id": "horovitz-nominalismus-1",
+      "raw": "ocr/horovitz-nominalismus-1.txt",
+      "markdown": "markdown/ocr/horovitz-nominalismus-1.md",
+      "segments": 22,
+      "sha256": "bc5c3ff460e045c3383e78e7322af5340792dcc4ed109ee4e1caa3e71fd3fda8"
+    },
+    {
+      "id": "horovitz-nominalismus-2",
+      "raw": "ocr/horovitz-nominalismus-2.txt",
+      "markdown": "markdown/ocr/horovitz-nominalismus-2.md",
+      "segments": 8,
+      "sha256": "4b555c947106e9fad7f36f0a87443a77e2cff34f414d491c33a7d466c6ac939a"
+    },
+    {
+      "id": "horovitz-wort",
+      "raw": "ocr/horovitz-wort.txt",
+      "markdown": "markdown/ocr/horovitz-wort.md",
+      "segments": 1,
+      "sha256": "1d161266260d73b1b9491a7de615f537235a11d4229de25aece43aaacbf9ee80"
+    },
+    {
+      "id": "kaufmann-gedenkbuch-1900-loew-die-finger",
+      "raw": "ocr/kaufmann-gedenkbuch-1900-loew-die-finger.txt",
+      "markdown": "markdown/ocr/kaufmann-gedenkbuch-1900-loew-die-finger.md",
+      "segments": 25,
+      "sha256": "2188a591c682f0395ac6f04674107e7b3adbc1f040131c4937f15e2a19a634fd"
+    },
+    {
+      "id": "krauss-archaeologie-1",
+      "raw": "ocr/krauss-archaeologie-1.txt",
+      "markdown": "markdown/ocr/krauss-archaeologie-1.md",
+      "segments": 744,
+      "sha256": "6e696359d08693633fa2cbfd49d15f652ab3e30a2772dd9658d526d4c87414b2"
+    },
+    {
+      "id": "krauss-archaeologie-2",
+      "raw": "ocr/krauss-archaeologie-2.txt",
+      "markdown": "markdown/ocr/krauss-archaeologie-2.md",
+      "segments": 740,
+      "sha256": "e8bf6dcfc771565a24d06022a1df01a5a76f4ed026beacf77fd4b80a71aee7aa"
+    },
+    {
+      "id": "krauss-archaeologie-3",
+      "raw": "ocr/krauss-archaeologie-3.txt",
+      "markdown": "markdown/ocr/krauss-archaeologie-3.md",
+      "segments": 508,
+      "sha256": "aa1a5221d8b0acf81914ea57935a9c5e0e67421eaec883dc5131f78502a36971"
+    },
+    {
+      "id": "lewysohn-zoologie-1858",
+      "raw": "ocr/lewysohn-zoologie-1858.txt",
+      "markdown": "markdown/ocr/lewysohn-zoologie-1858.md",
+      "segments": 422,
+      "sha256": "015a95ae75dc9d4bc3d558f66b425626ccd2af614a462937b962c40a4c444a65"
+    },
+    {
+      "id": "loew-flora-2-1924",
+      "raw": "ocr/loew-flora-2-1924.txt",
+      "markdown": "markdown/ocr/loew-flora-2-1924.md",
+      "segments": 550,
+      "sha256": "cee15722addeac8a598255d810fd89f94b932094a1b9e0d60a022653cf04a16c"
+    },
+    {
+      "id": "loew-pflanzennamen-1881",
+      "raw": "ocr/loew-pflanzennamen-1881.txt",
+      "markdown": "markdown/ocr/loew-pflanzennamen-1881.md",
+      "segments": 510,
+      "sha256": "40f73ec43b73701cb2efb295ecf46538933fc5e25b7b0ff53f38253520a3c85a"
+    },
+    {
+      "id": "mgwj65-1921-der-kuss",
+      "raw": "ocr/mgwj65-1921-der-kuss.txt",
+      "markdown": "markdown/ocr/mgwj65-1921-der-kuss.md",
+      "segments": 51,
+      "sha256": "24e69b70aeab646e0c27a586a5fa2828240b029ab75a5a9edd35da6e55b4a454"
+    },
+    {
+      "id": "noeldeke-crichton-english",
+      "raw": "ocr/noeldeke-crichton-english.txt",
+      "markdown": "markdown/ocr/noeldeke-crichton-english.md",
+      "segments": 370,
+      "sha256": "a9350f198e759b438552505057eb9264b4cb9c7d3dcb4ca0472f88974d4a00f0"
+    },
+    {
+      "id": "noeldeke-mandaeisch-1875",
+      "raw": "ocr/noeldeke-mandaeisch-1875.txt",
+      "markdown": "markdown/ocr/noeldeke-mandaeisch-1875.md",
+      "segments": 1,
+      "sha256": "6d77705df77698a81394d4a1a8cc55e25ab5ee0db3844b6327a6a41398a6b27d"
+    },
+    {
+      "id": "noeldeke-syrisch-1880",
+      "raw": "ocr/noeldeke-syrisch-1880.txt",
+      "markdown": "markdown/ocr/noeldeke-syrisch-1880.md",
+      "segments": 334,
+      "sha256": "3610f9800f89baf94e8834bd1f17942871a1345a7fc703fadd2503b3a629ed68"
+    },
+    {
+      "id": "noeldeke-syrisch-1898",
+      "raw": "ocr/noeldeke-syrisch-1898.txt",
+      "markdown": "markdown/ocr/noeldeke-syrisch-1898.md",
+      "segments": 355,
+      "sha256": "bdff2ed30f1c7cd15dc22fe62a4c60ff3fb028d7864fe52fb3bf14d1eec8d52d"
+    },
+    {
+      "id": "spanier-akzente-1927",
+      "raw": "ocr/spanier-akzente-1927.txt",
+      "markdown": "markdown/ocr/spanier-akzente-1927.md",
+      "segments": 162,
+      "sha256": "4aba0deac0ee4065574c0c79d3f71fcc5739e95a779bddcd9bc8003718a7d1ce"
+    },
+    {
+      "id": "spanier-toseftaperiode-1922",
+      "raw": "ocr/spanier-toseftaperiode-1922.txt",
+      "markdown": "markdown/ocr/spanier-toseftaperiode-1922.md",
+      "segments": 175,
+      "sha256": "41992e946c5ee89964f41c36a64f32a8308c8246a7c4e37accbe9ec7ed57c688"
+    },
+    {
+      "id": "steinschneider-1893",
+      "raw": "ocr/steinschneider-1893.txt",
+      "markdown": "markdown/ocr/steinschneider-1893.md",
+      "segments": 1,
+      "sha256": "62e20c6fcb9a678681ad2dfcaa61e801011a6e5c490cdc021751bfc4a4c061a4"
+    },
+    {
+      "id": "targumonkelos01berl",
+      "raw": "ocr/targumonkelos01berl.txt",
+      "markdown": "markdown/ocr/targumonkelos01berl.md",
+      "segments": 258,
+      "sha256": "b4e400b74e47a8b1c03c0c27e09ce19abdd372c10f11356aa81ad96643995084"
+    },
+    {
+      "id": "targumonkelos02berl",
+      "raw": "ocr/targumonkelos02berl.txt",
+      "markdown": "markdown/ocr/targumonkelos02berl.md",
+      "segments": 292,
+      "sha256": "9cb84f0bbd4417ebcd05dde00459f6b5cf6e5454d47408b98dc9100344dc2b08"
+    },
+    {
+      "id": "vogelstein-rieger-rom-1-1896",
+      "raw": "ocr/vogelstein-rieger-rom-1-1896.txt",
+      "markdown": "markdown/ocr/vogelstein-rieger-rom-1-1896.md",
+      "segments": 1,
+      "sha256": "9f630d5bbfabd58a5daf2449f755669d881cf6c7f2710e1437923f9b6aa7d01a"
+    },
+    {
+      "id": "vogelstein-rieger-rom-2-1895",
+      "raw": "ocr/vogelstein-rieger-rom-2-1895.txt",
+      "markdown": "markdown/ocr/vogelstein-rieger-rom-2-1895.md",
+      "segments": 1,
+      "sha256": "9dda1507e393c2c803a3673d3d84bef2572d247e20ff070834472bf096cd40de"
+    },
+    {
+      "id": "zuckermandel-tosefta-1908",
+      "raw": "ocr/zuckermandel-tosefta-1908.txt",
+      "markdown": "markdown/ocr/zuckermandel-tosefta-1908.md",
+      "segments": 1,
+      "sha256": "4cfee89a4cf809ef30fc3cc5c485f54ac90a011e8e0079eb1f278b41c1ec1451"
+    },
+    {
+      "id": "bacher-bab-ocr",
+      "raw": "bacher-bab/ocr.txt",
+      "markdown": "markdown/ocr/bacher-bab-ocr.md",
+      "segments": 176,
+      "sha256": "ce2248650555a64384ab16e185742eddc40fbc65338312dd9e8db4002cdc485e"
+    },
+    {
+      "id": "berliner-ocr",
+      "raw": "berliner/ocr.txt",
+      "markdown": "markdown/ocr/berliner-ocr.md",
+      "segments": 1,
+      "sha256": "4d94125d0887e058d8ef4a646793251c81dcbb3ea3f0f83c9e05f9ba9410d040"
+    },
+    {
+      "id": "buechler-todesstrafen-ocr",
+      "raw": "periodicals/buechler-todesstrafen/ocr.txt",
+      "markdown": "markdown/ocr/buechler-todesstrafen-ocr.md",
+      "segments": 1,
+      "sha256": "bc47144e93926ce902f8b13722bc71db5de7ba801d68fb7f8dd1b76a08d39a5e"
+    },
+    {
+      "id": "horovitz-komposition-ocr",
+      "raw": "periodicals/horovitz-komposition/ocr.txt",
+      "markdown": "markdown/ocr/horovitz-komposition-ocr.md",
+      "segments": 1,
+      "sha256": "d2e865ddf7ffd9ec1978e3a2d5c49a6abbfca741518d39449e6128b22d0ff577"
+    },
+    {
+      "id": "horovitz-politik-ocr",
+      "raw": "periodicals/horovitz-politik/ocr.txt",
+      "markdown": "markdown/ocr/horovitz-politik-ocr.md",
+      "segments": 1,
+      "sha256": "68a14eef004201b604e7ffe8c171301be4e6b368d0fa0d88f8d3cf455c77db65"
+    },
+    {
+      "id": "aramischepflanze00lowi",
+      "raw": "mishnah-panel/txt/aramischepflanze00lowi.txt",
+      "markdown": "markdown/ocr/aramischepflanze00lowi.md",
+      "segments": 1,
+      "sha256": "b19c22d486021fc9f5150740167547cf335d007789959c0b7ce855822d851c95"
+    },
+    {
+      "id": "talmudischearch01krau",
+      "raw": "mishnah-panel/txt/talmudischearch01krau.txt",
+      "markdown": "markdown/ocr/talmudischearch01krau.md",
+      "segments": 1,
+      "sha256": "e7532bad3dde6e098db596f771b9f549a8589f6078ce615134a1f43927ebfa36"
+    },
+    {
+      "id": "talmudischearch02krau",
+      "raw": "mishnah-panel/txt/talmudischearch02krau.txt",
+      "markdown": "markdown/ocr/talmudischearch02krau.md",
+      "segments": 1,
+      "sha256": "0a89ecc294feb2e9efe69516c2509b94bc7510fc419c4101a1ae538df37acd5e"
+    },
+    {
+      "id": "talmudischearch03krau",
+      "raw": "mishnah-panel/txt/talmudischearch03krau.txt",
+      "markdown": "markdown/ocr/talmudischearch03krau.md",
+      "segments": 1,
+      "sha256": "00b7430df2ebaeb48a07802c256cefb155928b8778bf24475ab03a33b5e05930"
+    }
+  ],
+  "draft_collections": [
+    {
+      "path": "berliner-onkelos/he",
+      "ocr_ids": [
+        "targumonkelos02berl"
+      ]
+    },
+    {
+      "path": "loew/pflanzennamen/he",
+      "ocr_ids": [
+        "loew-pflanzennamen-1881",
+        "aramischepflanze00lowi"
+      ]
+    },
+    {
+      "path": "steinschneider/he",
+      "ocr_ids": [
+        "steinschneider-1893"
+      ]
+    }
+  ],
+  "bilingual_excerpts": [
+    "mishnah-panel/out2/v6a.json",
+    "mishnah-panel/out2/v6b.json",
+    "mishnah-panel/out2/v6c.json",
+    "mishnah-panel/out2/v6d.json",
+    "mishnah-panel/out2/v7a.json",
+    "mishnah-panel/out2/v7b.json",
+    "mishnah-panel/out2/v7c.json"
+  ],
+  "page_ocr": "mishnah-panel/v2_pages.json"
+}
