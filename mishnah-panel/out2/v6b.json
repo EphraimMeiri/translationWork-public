@@ -1,0 +1,218 @@
+[
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "216"
+  ],
+  "page": 182,
+  "note_page": 566,
+  "topic": "נביטת הזרע",
+  "refs": [
+   "kilayim/2/3"
+  ],
+  "fixed": {},
+  "main": [
+   "kilayim/2/3"
+  ],
+  "de": "Das in die Erde gesenkte Saatkorn geht zunächst in Fäulnis über (התליע) und fängt erst nach drei Tagen zu keimen an (הזריע), vorausgesetzt, daß es im feuchten Boden liegt, denn im trocknen Boden beginnt das Keimen später²¹⁶.",
+  "he": "גרעין הזרע הטמון באדמה עובר תחילה לידי ריקבון (התליע), ורק אחרי שלושה ימים הוא מתחיל לנבוט (הזריע), ובלבד שהוא מונח בקרקע לחה, שכן בקרקע יבשה הנביטה מתחילה מאוחר יותר.",
+  "note_de": "MKil 2,3 עד שתתליע, T 1,16, 74₂₄ (שיתלה l. mit ed. Wilna שתתלע), j 2,3, 27ᵈ₂₂ עד כמה היא מזרעת (nicht in מתלעת zu ändern! VOGELSTEIN S. 51 A 1), vgl. RN bei K 8,237. Siehe auch Tosafoth bPesach 55ᵃ.",
+  "note_he": "משנה כלאים ב, ג: עד שתתליע; תוספתא א, טז (עמ׳ 74, שו׳ 24) (שיתלה, וקרא כמהדורת וילנה שתתלע); ירושלמי ב, ג, כז ע״ד (שו׳ 22): עד כמה היא מזרעת (אין לתקן מתלעת! VOGELSTEIN, עמ׳ 51, הערה 1); השווה הערוך אצל K 8,237. ראה גם תוספות בבלי פסחים נה ע״א.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "217",
+   "218"
+  ],
+  "page": 182,
+  "note_page": 566,
+  "topic": "השרשה וצמיחה",
+  "refs": [
+   "kilayim/7/7",
+   "menachot/10/7",
+   "maasrot/5/2",
+   "kilayim/2/3",
+   "bava-batra/6/1",
+   "terumot/7/7",
+   "terumot/9/6"
+  ],
+  "fixed": {},
+  "main": [
+   "kilayim/7/7",
+   "menachot/10/7",
+   "maasrot/5/2",
+   "kilayim/2/3",
+   "bava-batra/6/1",
+   "terumot/7/7",
+   "terumot/9/6"
+  ],
+  "de": "Das Korn schlägt nun Wurzeln (השריש), und zwar geht die Annahme dahin, daß die Wurzeln des Weizens drei Ellen tief in das Erdreich dringen (בקע)²¹⁷, und mit der Zeit geht der Halm auf (צמח, נבט, S. 152), während das Samenkorn zunichte wird (כלה, אבד)²¹⁸.",
+  "he": "הגרעין מכה עתה שורשים (השריש), וההנחה היא ששורשי החיטה חודרים לעומק שלוש אמות באדמה (בקע); ובמשך הזמן עולה הגבעול (צמח, נבט, עמ׳ 152), ואילו גרעין הזרע כלה (כלה, אבד).",
+  "note_de": "217) השריש MKil 7,7, T 14,12, 79₁₅, MMenach 10(6),7, Mekh RSbJ zu Exod 23,10 p. 156. Vgl. Jes 27,6. Ein anderes ist השריש בעלייה (z. B. Zwiebel MMaʿas 5,2), vgl. TMakhš 3,1, 675₁₄ צמח. […] 218) צמח MKil 2,3, MBb 6,1, TDemai 1,23, 46₂₄. […] כלה und אבד TDemai 1,23, 46₂₂. ₂₄. זרעו כלה MTerum 7 Ende, ib. 9,6, T 8,4, 39₁₇.",
+  "note_he": "217) השריש: משנה כלאים ז, ז; תוספתא יד, יב (עמ׳ 79, שו׳ 15); משנה מנחות י (ו), ז; מכילתא דרשב״י לשמות כג, י, עמ׳ 156. השווה ישעיהו כז, ו. דבר אחר הוא השריש בעלייה (למשל בצל, משנה מעשרות ה, ב), השווה תוספתא מכשירין ג, א (עמ׳ 675, שו׳ 14): צמח. […] 218) צמח: משנה כלאים ב, ג; משנה בבא בתרא ו, א; תוספתא דמאי א, כג (עמ׳ 46, שו׳ 24). […] כלה ואבד: תוספתא דמאי א, כג (עמ׳ 46, שו׳ 22, 24). זרעו כלה: סוף משנה תרומות ז, ושם ט, ו; תוספתא ח, ד (עמ׳ 39, שו׳ 17).",
+  "unsure": "הציונים ״T 14,12״ ו״T 8,4״ נראים כך בסריקה ולא נבדקו בתוספתא."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "219"
+  ],
+  "page": 182,
+  "note_page": 567,
+  "topic": "הבאת שליש",
+  "refs": [
+   "terumot/9/1",
+   "challah/1/3",
+   "maasrot/1/3"
+  ],
+  "fixed": {},
+  "main": [
+   "terumot/9/1",
+   "challah/1/3",
+   "maasrot/1/3"
+  ],
+  "de": "Oft wird von dem Erlangen des Drittels der Reife (הכניס שליש, הביא שליש) gesprochen; die Probe darauf ist, daß in einem früheren Stadium das Korn, wenn in die Erde gesenkt, nicht zum Wachstum kommt (הצמיח)²¹⁹.",
+  "he": "לעיתים קרובות מדובר בהגעה לשליש הבשלות (הכניס שליש, הביא שליש); המבחן לכך הוא שבשלב מוקדם יותר הגרעין, אם הוא נטמן באדמה, אינו מגיע לצמיחה (הצמיח).",
+  "note_de": "הביא שליש von Getreide: MTerum 9,1, T 2,14, 28₁₄ (wo auch die Probe; zu מצמחת, also הצמיח intransitiv, vgl. הזריע, doch steht in cod. Wien משצמחה), MChalla 1,3, MMaʿas 1,3 (הכניס שליש), j 5,4, 51ᵈ₄₀, bRh 13ᵃ. — Von Flachs; MTerum 9,1. […]",
+  "note_he": "הביא שליש בתבואה: משנה תרומות ט, א; תוספתא ב, יד (עמ׳ 28, שו׳ 14) (ושם גם המבחן; על מצמחת, כלומר הצמיח כפועל עומד, השווה הזריע, אך בכתב יד וינה כתוב משצמחה); משנה חלה א, ג; משנה מעשרות א, ג (הכניס שליש); ירושלמי ה, ד, נא ע״ד (שו׳ 40); בבלי ראש השנה יג ע״א. — בפשתן: משנה תרומות ט, א. […]",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "220"
+  ],
+  "page": 182,
+  "note_page": 567,
+  "topic": "חלקי השיבולת והקנה",
+  "refs": [
+   "peah/1/3",
+   "peah/3/2",
+   "peah/3/5",
+   "peah/1/6",
+   "peah/6/7",
+   "peah/2/7",
+   "peah/4/7",
+   "peah/6/8",
+   "eduyot/2/4",
+   "menachot/10/9",
+   "kilayim/3/6",
+   "uktzin/1/3",
+   "kelim/9/8",
+   "peah/5/2",
+   "kilayim/5/7",
+   "uktzin/1/2",
+   "sheviit/9/7"
+  ],
+  "fixed": {},
+  "main": [
+   "peah/1/3",
+   "peah/3/2",
+   "peah/3/5",
+   "peah/6/7",
+   "peah/6/8",
+   "menachot/10/9",
+   "kilayim/3/6",
+   "uktzin/1/3",
+   "kelim/9/8",
+   "peah/5/2",
+   "kilayim/5/7",
+   "uktzin/1/2",
+   "sheviit/9/7"
+  ],
+  "de": "Das noch auf dem Felde stehende Getreide heißt (bh. und nh.) קמה, und erst nach der Ernte heißt die Frucht תבואה oder דגן (vgl. S. 179), das einzelne Korn, wenigstens bei Gerste, ענבה (oder ענוה) „Traubenkorn“. Das Getreide, ganz zeitig bloß Gras (עשבים), später Stengel (קלח) genannt, schießt in Halm (קנה, wovon Verb אקן und daraus אקנתא), der mehrere Knoten (קשר oder מיצה) zeigt und in der Ähre (שבולת, pl. שובלין, bei beginnender Reife אביב) endet. Die Ähre trägt die Spindel (שדרה oder שזרה), die Spelze (לבוש), die Grannen (מלעין, מלאין, סאסא) und die Fruchtschale (קליפה). Der ganz reife Halm heißt קש und גילא (w. u.), und „Frucht im Halm“ (תבואה בקשה) bezeichnet das noch nicht ausgedroschene Korn²²⁰.",
+  "he": "התבואה העומדת עדיין בשדה נקראת (בלשון המקרא ובלשון חכמים) קמה, ורק אחרי הקציר נקרא היבול תבואה או דגן (השווה עמ׳ 179); הגרעין היחיד, לפחות בשעורה, ענבה (או ענוה), ״גרגיר ענב״. התבואה, שבראשיתה נקראת סתם עשב (עשבים) ואחר כך גבעול (קלח), עולה בקנה (קנה, ומכאן הפועל אקן וממנו אקנתא), שיש בו כמה קשרים (קשר או מיצה), ובסופו השיבולת (שבולת, ברבים שובלין, ובתחילת ההבשלה אביב). בשיבולת מצויים השדרה (שדרה או שזרה), המוץ העוטף (לבוש), המלענים (מלעין, מלאין, סאסא) וקליפת הפרי (קליפה). הקנה הבשל לגמרי נקרא קש וגילא (ראה להלן), ו״תבואה בקש״ (תבואה בקשה) מציין את הדגן שעדיין לא נידוש.",
+  "note_de": "קלח z. B. MPeʾa 1,3, ib. 3,2 קלחים לחים, j 17ᵈ₇ קלח אחד ובו חמש שיבלין; jDemai 6,6, 25ᵈ₂₀; vgl. קלחי אילן MPeʾa 3,5; L 4,308. […] Zu ענבה (Var. ענוה MPeʾa 1,6; 6,7) s. V. 64 A. 61, der dem Worte die Bedeutung „Ertrag“ gibt. Richtiger mit vielen alten Erklärern „Traube“, daher „Getreidekorn“. Auch von Linsen ענבה jSanh 2,5, 20ᵇ₇₃. Vgl. soeben auch קלח gemeinsam für Getreide und Baum. קמה MPeʾa 2,7; 4,7; 6,8, MʿEduj 2,4; MMenach 10(6),9, TPeʾa 1,5, 18₁₇ 12,9, 19₃₀ TBm 9,9, 391₂₂, TŠebuʿoth 3,3, 449₁₅ und oft; vgl. MKil 3,6 קמת בצלים. Es verdient angemerkt zu werden, daß Gerste aufrecht steht (זקוף), während Linsen sich zur Erde neigen (נמוכין jSanh 2,5, 20ᵇ₇₅). — קנה (vgl. calamus) MUḳz 1,3 […] — מיצה MKel 9,8 (שיפון, קנה). — שבולת MPeʾa 5,2 ש׳ של לקט, T 2,15, 20₁₃ ש׳ של קמה opp. שבקציר […]. אביב MKil 5,7 (ינפץ „zerschlagen“ zeigt, daß es bereits einen brüchigen Halm hat), opp. עשבים und דגן. […] — שדרה MUḳz 1,2 (Maim. ms. bei I. LÖW S. 114 שזרה). — לבוש siehe S. 177. מלעין MUḳz 1,3, מלאי שבשבלים bChull 119ᵇ […]. תבואה בקשה jPeʾa 4,1, 18ᵃ₅₀. תבן וקש MŠebiʿith 9,7. Vgl. bTaʿan 6ᵃ.",
+  "note_he": "קלח: למשל משנה פאה א, ג; שם ג, ב: קלחים לחים; ירושלמי יז ע״ד (שו׳ 7): קלח אחד ובו חמש שיבלין; ירושלמי דמאי ו, ו, כה ע״ד (שו׳ 20); השווה קלחי אילן, משנה פאה ג, ה; L 4,308. […] על ענבה (נוסח אחר ענוה, משנה פאה א, ו; ו, ז) ראה VOGELSTEIN, עמ׳ 64, הערה 61, המייחס למילה את המשמעות ״יבול״. נכון יותר, עם מפרשים קדומים רבים, ״ענב״, ומכאן ״גרעין תבואה״. גם בעדשים ענבה, ירושלמי סנהדרין ב, ה, כ ע״ב (שו׳ 73). השווה גם קלח, שהובא זה עתה, המשותף לתבואה ולאילן. קמה: משנה פאה ב, ז; ד, ז; ו, ח; משנה עדויות ב, ד; משנה מנחות י (ו), ט; תוספתא פאה א, ה (עמ׳ 18, שו׳ 17), יב, ט (עמ׳ 19, שו׳ 30); תוספתא בבא מציעא ט, ט (עמ׳ 391, שו׳ 22); תוספתא שבועות ג, ג (עמ׳ 449, שו׳ 15), ועוד הרבה; השווה משנה כלאים ג, ו: קמת בצלים. ראוי להעיר שהשעורה עומדת זקופה (זקוף), ואילו העדשים נוטות לארץ (נמוכין, ירושלמי סנהדרין ב, ה, כ ע״ב, שו׳ 75). — קנה (השווה calamus): משנה עוקצין א, ג […] — מיצה: משנה כלים ט, ח (שיפון, קנה). — שבולת: משנה פאה ה, ב: ש׳ של לקט; תוספתא ב, טו (עמ׳ 20, שו׳ 13): ש׳ של קמה בניגוד לשבקציר […]. אביב: משנה כלאים ה, ז (ינפץ, ״לנפץ״, מראה שכבר יש לו קנה פריך), בניגוד לעשבים ולדגן. […] — שדרה: משנה עוקצין א, ב (הרמב״ם בכ״י אצל I. LÖW, עמ׳ 114: שזרה). — לבוש ראה עמ׳ 177. מלעין: משנה עוקצין א, ג; מלאי שבשבלים: בבלי חולין קיט ע״ב […]. תבואה בקשה: ירושלמי פאה ד, א, יח ע״א (שו׳ 50). תבן וקש: משנה שביעית ט, ז. השווה בבלי תענית ו ע״א.",
+  "unsure": "בנוסחנו אין ״ענוה״ או ״ענבה״ בפאה א, ו, אלא רק בפאה ו, ז, ולכן א, ו לא נכללה. הציון לתוספתא פאה ״12,9״ נראה כך בסריקה, ואין בתוספתא פאה פרק יב; כנראה טעות דפוס במקום ב, ט."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "221"
+  ],
+  "page": 183,
+  "note_page": 567,
+  "topic": "שרביט הקטנית",
+  "refs": [
+   "uktzin/1/5"
+  ],
+  "fixed": {},
+  "main": [
+   "uktzin/1/5"
+  ],
+  "de": "Es mag angereiht werden, daß die Teile der Hülsengewächse teils dieselben (קמה, גילא), teils andere Benennungen (עץ Stroh, שרביט Schoten) haben²²¹.",
+  "he": "אפשר לצרף לכאן שחלקי הקטניות נקראים מקצתם באותם שמות (קמה, גילא) ומקצתם בשמות אחרים (עץ, תבן; שרביט, תרמילים).",
+  "note_de": "[…] שרביט MʿUḳz 1,5 (vgl. שרביט Raši bBeza 12ᵇ zu אסורייתא). […]",
+  "note_he": "[…] שרביט: משנה עוקצין א, ה (השווה שרביט, רש״י בבלי ביצה יב ע״ב על אסורייתא). […]",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "222"
+  ],
+  "page": 183,
+  "note_page": 567,
+  "topic": "מזיקי השדה",
+  "refs": [
+   "moed-katan/1/4",
+   "kelim/21/3",
+   "bava-metzia/3/7",
+   "bava-batra/10/6",
+   "peah/2/7",
+   "peah/4/11",
+   "maasrot/5/7",
+   "makhshirin/6/1",
+   "taanit/3/5",
+   "bava-metzia/9/6"
+  ],
+  "fixed": {},
+  "main": [
+   "moed-katan/1/4",
+   "kelim/21/3",
+   "bava-metzia/3/7",
+   "peah/2/7",
+   "peah/4/11",
+   "maasrot/5/7",
+   "makhshirin/6/1",
+   "taanit/3/5",
+   "bava-metzia/9/6"
+  ],
+  "de": "Das Gedeihen der Saaten ist in erster Reihe von den Witterungsverhältnissen bedingt. Regenmangel und auch zu reichlicher Regen (S. 151), Hagel (S. 153), Sturm (S. 156) und selbst der Tau (S. 154) können Schaden bringen und bisweilen die Saaten ganz vernichten. Außerdem droht ihnen Verderben von seiten gewisser Tiere. Das Schwein wühlt den Boden mit dem Rüssel auf (נבר), der Maulwurf (אישות) vergräbt sich darin, Mäuse (עכברים), die manchmal ganze Strecken heimsuchen, benagen (גצץ, אכל) die jungen Halme und verzehren auch die bereits eingesammelte Frucht, Ameisen (נמלה, pl. נמלים) fressen (קרסם) unten die Halme ab und tragen die Körner in ihre Löcher (חור), Maden (כנימה) und andere Würmer (תולעים) nisten sich in der Frucht ein und bringen sie zur Fäulnis (הרקיב), ganz besonders aber schadet den Saaten die Heuschrecke (ארבה, חסיל, גובי, חגב), die mitunter in großen Scharen von der Ferne heranzieht und zur Landplage wird, die ebenso wie die gleichartigen Kalamitäten (S. 151) öffentliche Bußveranstaltungen hervorriefen²²².",
+  "he": "שגשוג הזרעים תלוי בראש ובראשונה בתנאי מזג האוויר. מחסור בגשם וגם גשם מרובה מדי (עמ׳ 151), ברד (עמ׳ 153), סערה (עמ׳ 156) ואפילו הטל (עמ׳ 154) יכולים להזיק, ולפעמים להשמיד את הזרעים כליל. נוסף על כך צפויה להם כליה מצד בעלי חיים מסוימים. החזיר נובר באדמה בחוטמו (נבר), החפרפרת (אישות) מתחפרת בה, עכברים (עכברים), הפוקדים לפעמים אזורים שלמים, מכרסמים (גצץ, אכל) את הקנים הצעירים ואוכלים גם את היבול שכבר נאסף, נמלים (נמלה, ברבים נמלים) כוססות (קרסם) את הקנים מלמטה ונושאות את הגרעינים לחוריהן (חור), רימות (כנימה) ותולעים אחרות (תולעים) מקננות ביבול ומביאות אותו לידי ריקבון (הרקיב); אבל במיוחד מזיק לזרעים הארבה (ארבה, חסיל, גובי, חגב), הבא לפעמים בלהקות גדולות מרחוק ונעשה למכת מדינה, שגררה, כמו הפגעים הדומים לה (עמ׳ 151), סדרי תשובה ציבוריים.",
+  "note_de": "[…] — אישות MMḳ 1,4, MKel 21,3 (der Maulwurf schadet jedoch mehr den Bäumen, bMḳ 7ᵃ). — עכבר MMḳ 1,4, MBm 3,7, vgl. MBb 10,6. […] ib. die Bosheit der Mäuse besteht darin, daß sie selbst die versteinerten Bohnen benagen […], bezw. darin, daß sie selbst den Stil des Spatens benagen […]. — נמלה MPeʾa 2,7 קרסמוה נמלים, T 1,8, 19₃ und Sifra zu Lev 19,9, p. 87ᵇ ebenso in Sifre Dt 282 p. 124ᵃ כרסמוה vgl. כרסם Ps 80,14; dasselbe Wort in der Ölkultur, GOLDMANN S. 13. MPeʾa 4,11 חורי הנמלים שבתוך הקמה; MMaʿas 5,7; TPeʾa 2,16, 20₁₅ נקררין גזוזין. — Zur Sache s. ZDPV 9,29. — כנימה MMakhš 6,1, T 3,1, 675₁₅, vgl. כלמי bBerakh 51ᵇ, wo Raši כלמתא = כנים […]. — ארבה und חסיל Bar bTaʿan 22ᵃ. Vgl. מכה מהלכת MTaʿan 3,5. גובאי und חגב TTaʿan 2,10, 218₂. […] חגב MBm 9,6. Zum ganzen Thema s. VOGELSTEIN S. 53. […]",
+  "note_he": "[…] — אישות: משנה מועד קטן א, ד; משנה כלים כא, ג (אולם החפרפרת מזיקה יותר לאילנות, בבלי מועד קטן ז ע״א). — עכבר: משנה מועד קטן א, ד; משנה בבא מציעא ג, ז; השווה משנה בבא בתרא י, ו. […] שם: רשעותם של העכברים היא בכך שהם מכרסמים אפילו את הפולים שהתאבנו […], או בכך שהם מכרסמים אפילו את ידית האת […]. — נמלה: משנה פאה ב, ז: קרסמוה נמלים; תוספתא א, ח (עמ׳ 19, שו׳ 3) וספרא לויקרא יט, ט, עמ׳ 87ב, וכן בספרי דברים רפב, עמ׳ 124א: כרסמוה, השווה כרסם, תהילים פ, יד; אותה מילה בגידול הזיתים, GOLDMANN, עמ׳ 13. משנה פאה ד, יא: חורי הנמלים שבתוך הקמה; משנה מעשרות ה, ז; תוספתא פאה ב, טז (עמ׳ 20, שו׳ 15): נקררין גזוזין. — לעצם העניין ראה ZDPV 9,29. — כנימה: משנה מכשירין ו, א; תוספתא ג, א (עמ׳ 675, שו׳ 15); השווה כלמי, בבלי ברכות נא ע״ב, ושם רש״י: כלמתא = כנים […]. — ארבה וחסיל: ברייתא בבלי תענית כב ע״א. השווה מכה מהלכת, משנה תענית ג, ה. גובאי וחגב: תוספתא תענית ב, י (עמ׳ 218, שו׳ 2). […] חגב: משנה בבא מציעא ט, ו. לכל הנושא ראה VOGELSTEIN, עמ׳ 53. […]",
+  "unsure": "בגוף הספר גובי, ובהערה גובאי. במשנה תענית ג, ה הביטוי ״מכה מהלכת״ מוסב על החרב, והארבה והחסיל נמנים לפניו. בבבא בתרא י, ו העכברים מאיימים על שובר ולא על תבואה, ולכן אינה בין המשניות העיקריות."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "223"
+  ],
+  "page": 183,
+  "note_page": 568,
+  "topic": "מפולת על זרעים",
+  "refs": [
+   "maasrot/5/2"
+  ],
+  "fixed": {},
+  "main": [
+   "maasrot/5/2"
+  ],
+  "de": "Infolge der Terrassenwirtschaft besteht auch die Gefahr, daß ein Mauereinsturz die Sämereien bedeckt und erstickt (מפולת)²²³.",
+  "he": "בגלל החקלאות בטרסות קיימת גם הסכנה שמפולת קיר תכסה את הזרעונים ותחנוק אותם (מפולת).",
+  "note_de": "MMaʿas 5,2, TMaʿas r 3,9, 85₇.",
+  "note_he": "משנה מעשרות ה, ב; תוספתא מעשרות ג, ט (עמ׳ 85, שו׳ 7).",
+  "unsure": "במשנה המפולת נופלת על בצלים, ולא נזכר בה שהיא מן הטרסות; זה פירושו של Krauss."
+ }
+]

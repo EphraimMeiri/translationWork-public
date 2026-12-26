@@ -1,0 +1,1135 @@
+[
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "7"
+  ],
+  "page": 149,
+  "note_page": 531,
+  "topic": "תחילת הגשמים, הסתיו",
+  "refs": [
+   "taanit/1/3",
+   "taanit/1/4",
+   "taanit/1/5",
+   "bikkurim/1/6"
+  ],
+  "fixed": {},
+  "main": [
+   "taanit/1/3",
+   "taanit/1/4",
+   "taanit/1/5"
+  ],
+  "de": "Einen ähnlichen Übergang nahm man auch im Herbst wahr⁷.",
+  "he": "מעבר דומה הבחינו גם בסתיו.",
+  "note_de": "Folgt aus der Bestimmung des Regengebetes MTaʿan 1,3. 4. 5, wonach der Regen zuweilen erst im Kislev einsetzt. Vgl. die Periode von Sukkoth bis Chanukka MBikk 1,6 (A. 10).",
+  "note_he": "עולה מקביעת [זמנה של] תפילת הגשמים, משנה תענית א, ג, ד, ה, שלפיה מתחיל הגשם לפעמים רק בכסלו. השווה את התקופה מסוכות עד חנוכה, משנה ביכורים א, ו (הערה 10).",
+  "unsure": "המשפט הקודם בגוף הספר עוסק באביב, מעבר בין העונה הקרה לחמה; ״מעבר דומה״ מוסב עליו."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "10"
+  ],
+  "page": 149,
+  "note_page": 532,
+  "topic": "לוח חקלאי: זמן הזרע",
+  "refs": [
+   "bikkurim/1/6"
+  ],
+  "fixed": {},
+  "main": [
+   "bikkurim/1/6"
+  ],
+  "de": "In einer Art landwirtschaftlichen Kalenders, der, ähnlich dem in Gezer gefundenen altisraelitischen Kalender⁹, hauptsächlich von den landwirtschaftlichen Arbeiten ausgeht, werden sechs Jahreszeiten unterschieden: 1. Halb Tišri, Marchešvan und halb Kislev: Aussaat (זרע); 2. halb Kislev, Tebeth und halb Šebat: Winter (חורף); 3. halb Šebat, Adar und halb Nisan: Frost (קור); 4. halb Nisan, Ijjar und halb Sivan: Ernte (קציר); 5. halb Sivan, Tammuz und halb Ab: Obstlese (קייץ); 6. halb Ab, Elul und halb Tišri: Hitze (חום)¹⁰.",
+  "he": "במעין לוח חקלאי, שבדומה ללוח הישראלי הקדום שנמצא בגזר יוצא בעיקר מן העבודות החקלאיות, מבחינים בשש עונות בשנה: 1. חצי תשרי, מרחשוון וחצי כסלו: זריעה (זרע); 2. חצי כסלו, טבת וחצי שבט: חורף (חורף); 3. חצי שבט, אדר וחצי ניסן: כפור (קור); 4. חצי ניסן, אייר וחצי סיוון: קציר (קציר); 5. חצי סיוון, תמוז וחצי אב: לקיטת הפירות (קייץ); 6. חצי אב, אלול וחצי תשרי: חום (חום).",
+  "note_de": "TTaʿan 1,7, 215₁₅. Die erste Periode entspricht genau dem Termin מן החג עד חנוכה MBikk 1,6 (vgl. A. 7).",
+  "note_he": "תוספתא תענית א, ז (עמ׳ 215, שו׳ 15). התקופה הראשונה מקבילה בדיוק לזמן ״מן החג עד חנוכה״, משנה ביכורים א, ו (השווה הערה 7).",
+  "unsure": "הערה 9, על לוח גזר, היא ביבליוגרפיה בלבד והושמטה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "11"
+  ],
+  "page": 149,
+  "note_page": 532,
+  "topic": "ימות הגשמים, רביעה וגריד",
+  "refs": [
+   "sheviit/2/9",
+   "bava-metzia/5/10",
+   "sheviit/9/7",
+   "taanit/1/1",
+   "rosh-hashanah/1/2"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/2/9",
+   "bava-metzia/5/10",
+   "sheviit/9/7",
+   "taanit/1/1"
+  ],
+  "de": "Für gewöhnlich jedoch werden nach den eingangs erwähnten Witterungsverhältnissen nur zwei Jahreszeiten unterschieden: die Regenzeit (ימות הגשמים, gleichbedeutend mit „kalter Zeit“ S. 148 und die beiden Perioden „Winter“ und „Frost“ umfassend) und die Sonnenzeit (ימות החמה, gleichbedeutend mit „Hitze“ S. 148). Feststehende Namen sind das nicht, denn daneben gibt es noch die Namen Ergußzeit (ימי רביעה, kurz רביעה) und Erdtrockenheit (ימי הגריד), zwei Bezeichnungen, in denen der Landmann die ihm wichtigsten Momente des Jahres treffend zusammenfaßt¹¹.",
+  "he": "אולם בדרך כלל מבחינים, לפי תנאי מזג האוויר שהוזכרו בפתח הדברים, רק בשתי עונות: עונת הגשמים (ימות הגשמים, שווה בהוראתה ל״זמן הקר״ שבעמ׳ 148, והיא כוללת את שתי התקופות ״חורף״ ו״כפור״) ועונת השמש (ימות החמה, שווה בהוראתה ל״חום״ שבעמ׳ 148). אין אלה שמות קבועים, שהרי לצידם יש עוד השמות זמן השפיכה (ימי רביעה, ובקיצור רביעה) ויובש האדמה (ימי הגריד), שני כינויים שבהם מסכם האיכר בקליעה את הרגעים החשובים לו ביותר בשנה.",
+  "note_de": "ימות הגשמים opp. ימות החמה z. B. Sifre Dt 306 p. 132ᵃ […]. Auch עונת הגשמים jʿErub 8 E. 25ᵇ₅₃, Gen R 82,7; vgl. עונות MŠebiʿith 2,9. — ימי רביעה opp. ימי גריד MBm 5,10, T 6,15, 384₂₂, Bar b 87ᵃ. Einfach הגשמים MŠebiʿith 9,7. Einfach רביעה jBeza 5 E. 63ᵇ₆₃. Am Laubhüttenfest beginnt die Regenperiode (פרק גשמים) TSukka 3 Ende, 198₃, vgl. MTaʿan 1,1, MRh 1,2, b 16ᵃ.",
+  "note_he": "ימות הגשמים בניגוד לימות החמה, למשל ספרי דברים שו (עמ׳ קלב ע״א) […]. גם עונת הגשמים: ירושלמי עירובין סוף פ״ח, כה ע״ב (שו׳ 53), בראשית רבה פב, ז; השווה עונות במשנה שביעית ב, ט. — ימי רביעה בניגוד לימי גריד: משנה בבא מציעא ה, י; תוספתא ו, טו (עמ׳ 384, שו׳ 22); ברייתא בבלי פז ע״א. סתם הגשמים: משנה שביעית ט, ז. סתם רביעה: ירושלמי ביצה סוף פ״ה, סג ע״ב (שו׳ 63). בחג הסוכות מתחילה תקופת הגשמים (פרק גשמים): תוספתא סוכה סוף פ״ג (עמ׳ 198, שו׳ 3), השווה משנה תענית א, א; משנה ראש השנה א, ב; בבלי טז ע״א.",
+  "unsure": "״Ergußzeit״ תורגם ״זמן השפיכה״; לדעת Krauss (הערה 13) רביעה = השקיה או שפיכת מים, מלשון רבץ."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "12"
+  ],
+  "page": 149,
+  "note_page": 532,
+  "topic": "יורה: זמנו",
+  "refs": [
+   "taanit/1/3",
+   "taanit/1/2"
+  ],
+  "fixed": {},
+  "main": [
+   "taanit/1/3",
+   "taanit/1/2"
+  ],
+  "de": "a) Der Frühregen (bh. und nh. יורה, bh. auch מורה) ist in normalen Jahren im Marchešvan (Oktober), spätestens im Kislev (November) zu erwarten, das ist bald nach dem Herbstäquinoctium¹².",
+  "he": "א) את היורה (בלשון המקרא ובלשון חכמים יורה, במקרא גם מורה) יש לצפות בשנים רגילות במרחשוון (אוקטובר), ולכל המאוחר בכסלו (נובמבר), כלומר זמן קצר אחר יום השוויון של הסתיו.",
+  "note_de": "MTaʿan 1,3. Die Tosefta Taʿan beginnt abrupt mit der Ansicht RMeirs (auch in Mišna vorhanden), daß sowohl Früh- als Spätregen auf (die ersten fünfzehn Tage von) Nisan fallen, allem Anscheine nach messianische Vorstellung auf Grund von Ezech 47,12, und messianisch ist sie auch bei der retrospektiven Betrachtung in b 5ᵃ, wonach in den Zeiten des Propheten Joel der Fall eingetreten wäre. […]",
+  "note_he": "משנה תענית א, ג. תוספתא תענית פותחת בלא הקדמה בדעת ר׳ מאיר (המצויה גם במשנה), שגם היורה וגם המלקוש יורדים ב(חמישה עשר הימים הראשונים של) ניסן; ככל הנראה רעיון משיחי על יסוד יחזקאל מז, יב, ומשיחי הוא גם בהסתכלות לאחור שבבבלי ה ע״א, שלפיה אירע הדבר בימי יואל הנביא. […]",
+  "unsure": "Krauss מפנה במספר רק למשנה א, ג; דעת ר׳ מאיר ״המצויה גם במשנה״ היא במשנה א, ב, וההפניה נוספה כאן על פי זה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "14"
+  ],
+  "page": 150,
+  "note_page": 532,
+  "topic": "רביעה ראשונה, שנייה ושלישית",
+  "refs": [
+   "sheviit/2/9",
+   "peah/8/1",
+   "sheviit/9/7",
+   "sheviit/6/4",
+   "terumot/4/6",
+   "sheviit/9/4",
+   "taanit/3/1",
+   "avot/5/8"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/2/9",
+   "peah/8/1",
+   "sheviit/9/7",
+   "sheviit/6/4",
+   "taanit/3/1"
+  ],
+  "de": "Man unterschied drei Perioden (עונות, vgl. ימות הגשמים S. 149) des Frühregens, die als erster, zweiter oder dritter Erguß (רביעה ראשונה, bezw. שנייה und שלישית), oder auch als früherer, mittlerer und späterer (בכירה, בינונית, אפילה) bezeichnet werden. Sie erstrecken sich über einen Zeitraum von etlichen vierzehn Tagen. Von dem ersten Erguß nahm man als normal das Quantum an, das einen Tefach tief in die Erde dringt; von dem zweiten, das die Erde so erweicht, daß man damit die Mündung eines Fasses verschmieren könnte. […] Bei Verwischung der drei Regenperioden scheint der Regen etwas später als gewöhnlich einzusetzen; die befürchtete Dürre (בצורת) veranlaßt die Gemeinde zu einem feierlichen Fasten (תענית), das aber bei erfolgtem Regenguß sofort aufhört, vorausgesetzt, daß er so ergiebig ist, daß er in ein dürres Ackerland 1 Tefach, in ein mitteltrockenes 2 Tefach, in ein aufgebrochenes 3 Tefach tief eindringt. […]¹⁴.",
+  "he": "הבחינו בשלוש תקופות (עונות, השווה ימות הגשמים, עמ׳ 149) של היורה, והן מכונות שפיכה ראשונה, שנייה או שלישית (רביעה ראשונה, ולהלן שנייה ושלישית), או גם מוקדמת, בינונית ומאוחרת (בכירה, בינונית, אפילה). הן נמשכות על פני פרק זמן של כארבעה עשר ימים. לרביעה הראשונה שיערו ככמות רגילה זו החודרת טפח בעומק האדמה; לשנייה, זו המרככת את האדמה עד שאפשר לסתום בה פי חבית. […] כשמיטשטשות שלוש תקופות הגשם נראה שהגשם מתחיל מעט מאוחר מן הרגיל; הבצורת שחוששים מפניה (בצורת) מביאה את הציבור לתענית חגיגית (תענית), אך זו פוסקת מיד כשיורד הגשם, ובלבד שהוא שופע עד כדי שייכנס באדמת חריש יבשה טפח, בבינונית טפחיים ובעבודה שלושה טפחים. […]",
+  "note_de": "Vgl. שתי עונות „zwei Berieselungsperioden“ MŠebiʿith 2,9; in T 2,4, 62₁₆ sinnlos מריעות, lies mit alten Agg. מרביעות, nach A. SCHWARZ, Tosifta Ordo Seraim, I, 192 richtig synonym mit רביעה; j 2,7, 34ᵃ₄₂. ₄₄ […] vielleicht ein anderes Wort (L 3,238 Anwüchse). — Die einzelnen Perioden (רביעות) werden oft erwähnt, z. B. MPeʾa 8,1, TTaʿan 1,3 f., 214₂₃ f., j 1,3, 64ᵃ, bNedar 63ᵃ, bTaʿan 6ᵃ (das Wort ראשונה ist zu streichen); TTohar 7,8, 668₁, MŠebiʿith 9,7, T 7,18, 72₁₃, j 9,7, 39ᵃ₃₂. […] — Die Bezeichnung אפילה, בינונית, בכירה TTaʿan 1,3, Bar b 6ᵃ; sie wurde auf die Zeitbestimmung offenbar von den Stadien der Pflanzenreife übertragen; vgl. MŠebiʿith 6,4 הבכיר opp. האפל; bh. הלקשה = מאפליה Bar bMḳ 11ᵇ, Num R 23,10. Dreiteilung von den Stadien der Reife auch MTerum 4,6, T 10,2, 42₁₉ סיפות, אמצע הקיץ, בכורות. Vgl. MŠebiʿith 9,4, T 7,15, 71₃₁. — Die Zeit der einzelnen Regenperioden ist nach RMeïr der 3. 7. und 17., nach RJuda der 7., 17. und 23. Marchešvan (TTaʿan 1,3, zu berichtigen nach b 6ᵃ). […] Zu בצֹרת s. A. 16. MTaʿan 3,1, MAb 5,8. […]",
+  "note_he": "השווה שתי עונות, ״שתי תקופות השקיה״, משנה שביעית ב, ט; בתוספתא ב, ד (עמ׳ 62, שו׳ 16) מריעות, חסר מובן, וקרא כדפוסים ישנים מרביעות, ולדעת A. SCHWARZ, Tosifta Ordo Seraim, I, 192 נרדף, כראוי, לרביעה; בירושלמי ב, ז, לד ע״א (שו׳ 42, 44) […] אולי מילה אחרת (L 3,238: גידולי לוואי). — הרביעות עצמן (רביעות) נזכרות לעיתים קרובות, למשל משנה פאה ח, א; תוספתא תענית א, ג ואילך (עמ׳ 214, שו׳ 23 ואילך); ירושלמי א, ג, סד ע״א; בבלי נדרים סג ע״א; בבלי תענית ו ע״א (יש למחוק את המילה ראשונה); תוספתא טהרות ז, ח (עמ׳ 668, שו׳ 1); משנה שביעית ט, ז; תוספתא ז, יח (עמ׳ 72, שו׳ 13); ירושלמי ט, ז, לט ע״א (שו׳ 32). […] — הכינויים אפילה, בינונית, בכירה: תוספתא תענית א, ג, ברייתא בבלי ו ע״א; כנראה הועברו לקביעת הזמן משלבי הבשלת הצמחים; השווה משנה שביעית ו, ד: הבכיר בניגוד להאפל; הלקשה שבמקרא = מאפליה, ברייתא בבלי מועד קטן יא ע״ב, במדבר רבה כג, י. חלוקה לשלושה של שלבי ההבשלה גם במשנה תרומות ד, ו, תוספתא י, ב (עמ׳ 42, שו׳ 19): סיפות, אמצע הקיץ, בכורות. השווה משנה שביעית ט, ד; תוספתא ז, טו (עמ׳ 71, שו׳ 31). — זמני הרביעות הם לר׳ מאיר ג׳, ז׳ וי״ז, ולר׳ יהודה ז׳, י״ז וכ״ג במרחשוון (תוספתא תענית א, ג, ויש לתקנה על פי הבבלי ו ע״א). […] על בצֹרת ראה הערה 16. משנה תענית ג, א; משנה אבות ה, ח. […]",
+  "unsure": "המילה שהוא מביא מן הירושלמי ב, ז אינה ברורה בסריקה והושמטה; גם מרביעות מטושטשת, ונקראה על פי הערה 13. בנוסחנו בשביעית ו, ד ״האפיל״. המשפטים על שיעור הכלי, על גשם של שבעה ימים ועל התהום קוצרו."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "15",
+   "16"
+  ],
+  "page": 150,
+  "note_page": 533,
+  "topic": "תפילת הגשמים ותעניות הגשמים",
+  "refs": [
+   "makhshirin/6/8",
+   "berakhot/5/2",
+   "taanit/1/1",
+   "taanit/1/2",
+   "sheviit/9/7",
+   "taanit/1/4",
+   "taanit/1/5",
+   "taanit/1/6",
+   "taanit/1/7",
+   "taanit/2/1",
+   "taanit/2/2",
+   "taanit/3/1",
+   "taanit/3/2",
+   "taanit/3/3",
+   "avot/5/8"
+  ],
+  "fixed": {},
+  "main": [
+   "makhshirin/6/8",
+   "berakhot/5/2",
+   "taanit/1/1",
+   "taanit/1/2",
+   "sheviit/9/7",
+   "taanit/1/4",
+   "taanit/1/5",
+   "taanit/1/6",
+   "taanit/1/7",
+   "taanit/2/1",
+   "taanit/2/2",
+   "taanit/3/1",
+   "taanit/3/2",
+   "taanit/3/3",
+   "avot/5/8"
+  ],
+  "de": "Durch die ganze Dauer der Regenzeit wurde im täglichen Gebete des sich im Regen kundgebenden göttlichen Wunders (גבורות הגשמים) Erwähnung getan (הזכיר), in Palästina vom 7. Marchešvan an, in Babylonien erst vom 60. Tage der Herbstsonnenwende an auch eine Bitte um Regen und Tau ausgesprochen (שאל). Trat der Regen nicht rechtzeitig ein — als äußerster Zeitpunkt galt, wie bemerkt, der 1. Kislev — sahen sich einzelne Fromme, bei fernerem bangen Erwarten auch die Gemeinden und schließlich das ganze jüdische Volk Palästinas genötigt, Fast- und Bußtage zu halten, die in einem feierlichen Bittgange endigten. Bei der bereits angegebenen Regenmenge hörte das Fasten auf, es setzte jedoch eine Bußveranstaltung von neuem ein, wenn sich abermals Regennot zeigte, die man darin erblickte, daß es mitten in der Regenzeit 40 Tage hintereinander nicht geregnet hatte, und ebenso, wenn der Regen sporadisch auftrat, wobei bald die Saaten, bald die Bäume (Öl- und Weinkulturen), bald auch die Zisternen und sonstige Wasseransammlungen, je auf andern Gebieten gelegen, die nötige Nahrung nicht erhielten¹⁵. So konnten auch einzelne Städte regenlos bleiben, die dann die Buße für sich veranstalteten. Hier sei bemerkt, daß auch bei andern Landplagen, bei Seuche, bei Brand und Rost des Getreides, bei Heuschrecken und Krieg ähnliche Bußveranstaltungen stattfanden (vgl. auch Bd. I, S. 139)¹⁵. Man mußte damit rechnen, daß selbst bis Nisan kein Regen falle, und es bestand die Furcht, daß man Hungers sterben müsse. In außerpalästinischen Orten, z. B. in Ninive, kam es vor, daß auch nach dem Paschafest um Regen gefastet wurde¹⁶.",
+  "he": "במשך כל עונת הגשמים הזכירו בתפילה היומית (הזכיר) את הפלא האלוהי המתגלה בגשם (גבורות הגשמים); בארץ ישראל מן ז׳ במרחשוון ואילך, ובבבל רק מן היום השישים לתקופת הסתיו, נאמרה גם בקשה על גשם וטל (שאל). אם לא בא הגשם בזמנו — כמועד האחרון נחשב, כאמור, א׳ בכסלו — ראו עצמם חסידים יחידים, ומשנמשכה הציפייה החרדה גם הקהילות, ולבסוף כל העם היהודי בארץ ישראל, אנוסים לקיים ימי צום ותשובה, שהסתיימו בתהלוכת תחינה חגיגית. משירדה כמות הגשם שכבר צוינה פסק הצום, אך סדר תשובה התחיל מחדש אם שוב נראתה מצוקת גשם; וזו נחשבה כשלא ירד גשם באמצע עונת הגשמים ארבעים יום רצופים, וכן כשהופיע הגשם לסירוגין, ופעם הזרעים, פעם האילנות (מטעי זיתים וגפנים), ופעם גם הבורות ושאר מקווי המים, שכל אחד מהם במקום אחר, לא קיבלו את המזון הדרוש להם. כך יכלו גם ערים יחידות להישאר בלא גשם, והן קיימו אז את התשובה לעצמן. יש להעיר כאן שגם במכות אחרות של הארץ, במגפה, בשידפון ובחילדון של התבואה, בארבה ובמלחמה, התקיימו סדרי תשובה דומים (השווה גם כרך א, עמ׳ 139). היה צורך להביא בחשבון שגם עד ניסן לא ירד גשם, והיה חשש שימותו ברעב. במקומות שמחוץ לארץ ישראל, למשל בנינוה, אירע שצמו על הגשם גם אחרי חג הפסח.",
+  "note_de": "15) Siehe nächstfolgende A. und vgl. MMakhš Ende: Regen ist nur zu geringem Teile für den Menschen zu trinken da, sonst dient er den Ackerfeldern (לארצות) und den Bäumen (לאילנות). 16) מזכירין גבורות גשמים MBerakh 5,2 (b 33ᵃ) usw., ib. שאלה; Zeit des Erwähnens und Bittens MTaʿan 1,1 f., j 63ᵈ f., b 2ᵃ f. In Babylonien gab es länger als in Palästina Frucht (oder Obst) auf dem Felde (פירי בדברא b 4ᵇ), darum Bitte um Regen später (b 10ᵇ); auch Brennholz in großem Quantum wurde erst damals unters Dach gebracht (ib.). In Pal. begann man schon bei der zweiten Regenperiode zu heizen, MŠebiʿith 9,7, vgl. A. 3. Über das Fasten s. M 1, 4—7, T 1,5 f., Ritual M 2,1 f., T 1,8 f., fernere Anlässe M 3,1 f., b 25ᵇ, wo bezeichnend der Ausruf, das Volk möge sich seine Gräber graben, da es Hungers sterben werde, als es nach 13 Fasttagen noch immer nicht regnete. Zu „Dürre“ מכת בצֹרת MTaʿan 3,1, vgl. MʾAboth 5,8 und Jerem 17,8. Fasten in Ninive jTaʿan 1,1, 63ᵈ₃₅, vgl. 2,1, 65ᵇ₃₀. […]",
+  "note_he": "15) ראה ההערה הבאה, והשווה סוף משנה מכשירין: הגשם נועד רק בחלקו הקטן לשתיית האדם, ובשאר הוא משמש את השדות (לארצות) ואת האילנות (לאילנות). 16) מזכירין גבורות גשמים: משנה ברכות ה, ב (בבלי לג ע״א) ועוד, ושם גם שאלה; זמן ההזכרה והשאלה: משנה תענית א, א ואילך; ירושלמי סג ע״ד ואילך; בבלי ב ע״א ואילך. בבבל היו יבול (או פירות) בשדה זמן רב יותר מבארץ ישראל (פירי בדברא, בבלי ד ע״ב), ולכן הבקשה על הגשם מאוחרת יותר (בבלי י ע״ב); גם עצי הסקה בכמות גדולה הוכנסו לקורת גג רק אז (שם). בארץ ישראל התחילו להסיק כבר ברביעה השנייה, משנה שביעית ט, ז, השווה הערה 3. על הצום ראה משנה א, ד–ז, תוספתא א, ה ואילך; סדר הטקס: משנה ב, א ואילך, תוספתא א, ח ואילך; סיבות נוספות: משנה ג, א ואילך, בבלי כה ע״ב, ושם אופיינית הקריאה שיחפור העם את קברותיו, שכן ימות ברעב, כשעדיין לא ירד גשם אחרי שלוש עשרה תעניות. ל״בצורת״ מכת בצֹרת: משנה תענית ג, א, והשווה משנה אבות ה, ח וירמיה יז, ח. צום בנינוה: ירושלמי תענית א, א, סג ע״ד (שו׳ 35), השווה ב, א, סה ע״ב (שו׳ 30). […]",
+  "unsure": "הציון 15 מודפס פעמיים בגוף הספר, ושתי ההערות צורפו לרשומה אחת כי הערה 15 מפנה להערה 16. ההפניות ״ואילך״ (f.) הורחבו למשניות הסמוכות שהקטע מתאר (תענית א, ב; ב, ב; ג, ב–ג)."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "17"
+  ],
+  "page": 151,
+  "note_page": 533,
+  "topic": "שמחת הגשם",
+  "refs": [
+   "makhshirin/3/5",
+   "makhshirin/3/6"
+  ],
+  "fixed": {},
+  "main": [
+   "makhshirin/3/5",
+   "makhshirin/3/6"
+  ],
+  "de": "Um so mehr wurde die Erhörung des Gebets um Regen und die Wohltat des Regens selbst in überschwenglicher Weise gefeiert und gepriesen¹⁷.",
+  "he": "על אחת כמה וכמה חגגו ושיבחו בהפלגה את ההיענות לתפילת הגשם ואת חסד הגשם עצמו.",
+  "note_de": "[…] Inmitten der Halakha bezeichnend אי אפשר שלא לשמח „unmöglich sich (des Regens) nicht freuen“ MMakhš 3,5. 6.",
+  "note_he": "[…] בתוך דברי ההלכה אופייני הביטוי אי אפשר שלא לשמח, ״אי אפשר שלא לשמוח (בגשם)״, משנה מכשירין ג, ה, ו.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "18"
+  ],
+  "page": 151,
+  "note_page": 533,
+  "topic": "רוב גשמים ומפולת",
+  "refs": [
+   "taanit/3/8",
+   "taanit/3/4"
+  ],
+  "fixed": {},
+  "main": [
+   "taanit/3/8",
+   "taanit/3/4"
+  ],
+  "de": "Die Sache hat auch eine Kehrseite, den allzureichlichen Regen (רוב גשמים), der, in Palästina ungefährlich, in dem niedrig gelegenen und von Wasserarmen durchzogenen Babylonien Häusereinsturz (Bd. I, S. 17 A. 205) verursachen und darum Anlaß zur Bußveranstaltung werden konnte¹⁸.",
+  "he": "לדבר יש גם צד שני, הגשם המרובה מדי (רוב גשמים); בארץ ישראל אין בו סכנה, אבל בבבל, הנמוכה וחצויה זרועות מים, הוא עלול היה לגרום למפולת בתים (כרך א, עמ׳ 17, הערה 205) ולשמש משום כך עילה לסדר תשובה.",
+  "note_de": "MTaʿan 3,8 f., j 66ᵈ, ib. Z. 6 der Regenreichtum (speziell für Jerusalem) dann eine Kalamität, wenn der Ḳidron-Bach so austritt, daß er bis an den Fuß des Ofel-Berges reicht (כדי שיהא אדם עומד בקרן העופל ומשקשק את רגליו בנחל קדרון, in b 22ᵇ u. sinnlos בקרן אפל, l. עופל, ferner שכשך רגליו; ib. die Angabe, daß ein auf einem Kamel sitzender Araber nur mit der Lanzenspitze am Ofelfuße aus den Fluten hervorragte). b ib. ובגולה מתריעין עליה, ib. Bar davon, daß schon beim Tempelbestande auf diese Gefahr der Brüder in Babylonien geachtet wurde. מפולת M 3,4 kann nur Häusereinsturz sein (vgl. Bd. I, S. 57), aber, wie es scheint, nicht durch Wasser, sondern durch Erdbeben.",
+  "note_he": "משנה תענית ג, ח ואילך; ירושלמי סו ע״ד, ושם שו׳ 6: רוב הגשמים (לירושלים במיוחד) הוא פגע כשנחל קדרון עולה על גדותיו עד רגלי הר העופל (כדי שיהא אדם עומד בקרן העופל ומשקשק את רגליו בנחל קדרון; בבבלי כב ע״ב למטה בקרן אפל, חסר מובן, וקרא עופל, ועוד שכשך רגליו; שם מסופר שערבי הרוכב על גמל לא בלט מן המים לרגלי העופל אלא בחוד רומחו). בבלי שם: ובגולה מתריעין עליה, ושם ברייתא שלפיה כבר בזמן שבית המקדש קיים שמו לב לסכנה זו של האחים שבבבל. מפולת שבמשנה ג, ד אינה יכולה להיות אלא מפולת בתים (השווה כרך א, עמ׳ 57), אבל, כנראה, לא מחמת מים אלא מחמת רעידת אדמה.",
+  "unsure": "״3,8 f.״ כולל כנראה גם את משנה ט, שאין בה דבר על רוב גשמים, ולכן לא נרשמה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "21"
+  ],
+  "page": 151,
+  "note_page": 534,
+  "topic": "סחיפת קרקע וחרדלית",
+  "refs": [
+   "ketubot/1/6",
+   "ketubot/7/8",
+   "eduyot/5/2",
+   "mikvaot/5/6"
+  ],
+  "fixed": {},
+  "main": [
+   "ketubot/1/6",
+   "ketubot/7/8",
+   "eduyot/5/2",
+   "mikvaot/5/6"
+  ],
+  "de": "Übermäßiger Regen schwemmt fruchtbaren Boden weg (סחף), kommt von den Bergen als reißender Gießbach (חרדלית = χαράδρα) herunter und zwingt die Menschen, sich auf die Berge oder in Höhlen zu flüchten²¹.",
+  "he": "גשם מופרז סוחף אדמה פורייה (סחף), יורד מן ההרים כנחל שוצף (חרדלית = χαράδρα), ומאלץ את האנשים להימלט אל ההרים או אל מערות.",
+  "note_de": "נסתחפה שדה bildlich gebraucht MKethub 1,6; 7,8 (ed. Lowe und ms. Kfm. נסחפה), vgl. Prov 28,3. סחף […] L 3,497 = bh. סחב. — חרדלית של גשמים MʿEduj 5,2, MMiḳw 5,6, T 4,10, 656₃₃ usw., s. Lwr 2,253. — In Jerusalem flüchtet sich das Volk auf den Tempelberg, Bar b Taʿan 23ᵃ; in Höhlen s. TNidda 8,1, 650₁ vgl. V A. 712. […]",
+  "note_he": "נסתחפה שדה בלשון משל: משנה כתובות א, ו; ז, ח (במהד׳ Lowe ובכ״י קאופמן נסחפה), השווה משלי כח, ג. סחף […] L 3,497 = סחב שבמקרא. — חרדלית של גשמים: משנה עדויות ה, ב; משנה מקוואות ה, ו; תוספתא ד, י (עמ׳ 656, שו׳ 33) ועוד, ראה Lwr 2,253. — בירושלים נמלט העם אל הר הבית, ברייתא בבלי תענית כג ע״א; למערות ראה תוספתא נידה ח, א (עמ׳ 650, שו׳ 1), השווה חלק ה, הערה 712. […]",
+  "unsure": "בעדויות ובמקוואות כתוב ״חרדלית״ סתם; ״של גשמים״ הוא מלשון התוספתא."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "22"
+  ],
+  "page": 151,
+  "note_page": 534,
+  "topic": "גשמי ברכה",
+  "refs": [
+   "berakhot/9/2"
+  ],
+  "fixed": {},
+  "main": [
+   "berakhot/9/2"
+  ],
+  "de": "Der Frühregen ist dann gehörig (כתיקנו), gereicht dann zum Segen (גשמי ברכה), wenn er milde (בנחת), nicht aber stürmisch (בזעף) fällt, denn sonst würde er die Obstfrucht allzufrüh vom Baume reißen, die Saaten überschwemmen und die noch gefüllten Tennen verheeren, doch hielt man in Babylonien den heftigen Regen (מטרא רזיא) für ersprießlich für Bäume, während das Getreide durchaus nur sanften Regen (מטרא ניחא) ertrage, vollends aber sei nützlich der Sprühregen (עורפילא), der selbst den unter der Scholle befindlichen Weinstockkern emporsprießen lasse (נבט)²².",
+  "he": "היורה הוא כראוי (כתיקנו) ומביא ברכה (גשמי ברכה) כשהוא יורד במתינות (בנחת) ולא בסערה (בזעף), שאילו כן היה תולש את הפרי מן העץ לפני זמנו, מציף את הזרעים ומשחית את הגרנות שעודן מלאות; אולם בבבל סברו שהגשם העז (מטרא רזיא) מועיל לאילנות, ואילו התבואה אינה סובלת אלא גשם רך (מטרא ניחא), ומועיל מכול הוא הרסס הדק (עורפילא), המצמיח אף את חרצן הגפן שמתחת לרגב (נבט).",
+  "note_de": "גשמי ברכה z. B. jBerakh 4,3, 8ᵃ₅₈ (s. Margo) = פרנסה b 33ᵃ, Benediktion הטוב והמטיב M 9,2. Bar b Taʿan 23ᵃ גשמי רצון ברכה ונדבה ירדו כתקנן, ib. בזעף, auch 6ᵃ, wo opp. בנחת, vgl. Sifre Dt 42 p. 60ᵃ (b משטיף את האילנות zu berichtigen in גרנות nach Sifre). […]",
+  "note_he": "גשמי ברכה: למשל ירושלמי ברכות ד, ג, ח ע״א (שו׳ 58) (ראה בגיליון) = פרנסה, בבלי לג ע״א; ברכת הטוב והמטיב: משנה ט, ב. ברייתא בבלי תענית כג ע״א: גשמי רצון ברכה ונדבה ירדו כתקנן, ושם בזעף, וגם ו ע״א, בניגוד לבנחת; השווה ספרי דברים מב (עמ׳ ס ע״א) (בבבלי משטיף את האילנות, ויש לתקן גרנות על פי הספרי). […]",
+  "unsure": "הלשונות ״גשמי רצון ברכה ונדבה״, ״בזעף״ ו״כתקנן״, שהוא מביא מן הבבלי, מצויים גם במשנה תענית ג, ח, אך אין הוא מפנה אליה כאן."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "24"
+  ],
+  "page": 152,
+  "note_page": 534,
+  "topic": "צמיחה מן הגשם: בצלים",
+  "refs": [
+   "sheviit/6/3"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/6/3"
+  ],
+  "de": "Die Wirkung des Regens besteht hauptsächlich darin, daß er das Erdreich tränkt (הִשְׁקָה) und sättigt (רִוָּה), nebenbei auch düngt (זבל), gleichsam körperlich einreibt (משך vgl. Bd. I, S. 234) und geschmeidig macht (עדן); das Ergebnis ist das Wachstum der Pflanzen (צמח)²⁴.",
+  "he": "פעולת הגשם היא בעיקרה שהוא משקה את האדמה (הִשְׁקָה) ומרווה אותה (רִוָּה), ואגב כך גם מזבל (זבל), כביכול סך את גופה (משך, השווה כרך א, עמ׳ 234) ועושה אותה רכה וגמישה (עדן); והתוצאה היא צמיחת הצמחים (צמח).",
+  "note_de": "[…] — Vom Regen wachsen (צמח) z. B. die Zwiebel MŠebiʿith 6,3. […]",
+  "note_he": "[…] — מן הגשם צומחים (צמח) למשל הבצלים, משנה שביעית ו, ג. […]",
+  "unsure": "ניקוד המילים בגוף הספר אינו ברור כולו בסריקה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "26"
+  ],
+  "page": 152,
+  "note_page": 534,
+  "topic": "סוף הגשמים וייבוש הקרקע",
+  "refs": [
+   "sheviit/3/8",
+   "sheviit/2/1",
+   "sheviit/9/6",
+   "bikkurim/1/6"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/3/8",
+   "sheviit/2/1",
+   "sheviit/9/6",
+   "bikkurim/1/6"
+  ],
+  "de": "Allmählich hört der Regen auf (פסק), das Wasser fließt nur schwach von den Bergen, bildet Lachen (ביצין) in den Tälern, erhält die Erde noch feucht (להה), bis sie austrocknet (יבש) und dürre wird (חריבה), sodann auch die Grundwasser, Brunnen, Quellen, Flüsse, gänzlich versiegen. Der Boden ist gleichsam gesprungen, und der Regen, den er dann empfängt, ist ihm sozusagen eine Stählung (חסום), wie ein in Feuer versetztes Metallgerät erst durch Wasser gestählt wird²⁶.",
+  "he": "לאט לאט פוסק הגשם (פסק), המים זורמים מן ההרים רק בחולשה, יוצרים שלוליות (ביצין) בעמקים ומחזיקים את האדמה עוד בלחותה (להה), עד שהיא מתייבשת (יבש) ונעשית חרבה (חריבה), ואחר כך גם מי התהום, הבארות, המעיינות והנהרות אוזלים כליל. הקרקע כאילו נבקעה, והגשם שהיא מקבלת אז הוא לה כביכול חיסום (חסום), כשם שכלי מתכת שהוכנס לאש מתחסם רק במים.",
+  "note_de": "משפסקו הגשמים MŠebiʿith 3,8, TNedar 4,7, 280₁. — TMiḳw 1,13, 653₂₁ (l. בוצצין); zu ביצין vgl. mein „Badewesen“ S. 14 A. 4, mehr s. bei VOGELSTEIN S. 12 A. 8. — עד שתכלה הליחה MŠebiʿith 2,1, עד שייבש המתוק ib. 9,6 (vgl. den Ausdruck ממתקין הן בעבים und siehe VOGELSTEIN S. 24 A. 51), השדה כשהיא לחה TBm 7,1, 385₁₇. — יבש המעיין MBikk 1,6, vgl. Bd. I, S. 83. חריבה s. A. 19. […]",
+  "note_he": "משפסקו הגשמים: משנה שביעית ג, ח; תוספתא נדרים ד, ז (עמ׳ 280, שו׳ 1). — תוספתא מקוואות א, יג (עמ׳ 653, שו׳ 21) (קרא בוצצין); על ביצין השווה ספרי „Badewesen“ S. 14 A. 4, ועוד ראה אצל VOGELSTEIN S. 12 A. 8. — עד שתכלה הליחה: משנה שביעית ב, א; עד שייבש המתוק: שם ט, ו (השווה הביטוי ממתקין הן בעבים, וראה VOGELSTEIN S. 24 A. 51); השדה כשהיא לחה: תוספתא בבא מציעא ז, א (עמ׳ 385, שו׳ 17). — יבש המעיין: משנה ביכורים א, ו, השווה כרך א, עמ׳ 83. על חריבה ראה הערה 19. […]",
+  "unsure": "המילה להה נראית כך בדפוס; אפשר שצ״ל לחה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "28"
+  ],
+  "page": 152,
+  "note_page": 535,
+  "topic": "ברקים ורעמים",
+  "refs": [
+   "berakhot/9/2"
+  ],
+  "fixed": {},
+  "main": [
+   "berakhot/9/2"
+  ],
+  "de": "In der trocknen Jahreszeit ist der Regen äußerst selten (vgl. I. Sam. 12,17), aber, wie in positiver Weise berichtet wird, nicht unerhört²⁷, und da nimmt er wohl die Form des Gewitters an, das sich unter Donner und Blitz entlädt²⁸.",
+  "he": "בעונה היבשה הגשם נדיר ביותר (השווה שמואל א יב, יז), אך, כפי שנמסר במפורש, אינו דבר שלא נשמע כמותו, ואז הוא לובש כנראה צורת סערה הפורקת עצמה ברעמים וברקים.",
+  "note_de": "28) Folgt aus der Zusammenstellung גשמים, רעמים, ברקים MBerakh 9,2. Ib. auch זועות, זיקין vgl. mein „Earthquake“ in JE. Nach jBerakh 13ᶜ hat man wegen Erdbeben die Posaune geblasen (מתריעין, d. i. ein Teil der in diesem Zusammenhange oft erwähnten Bußeveranstaltung).",
+  "note_he": "28) עולה מצירוף גשמים, רעמים, ברקים במשנה ברכות ט, ב. שם גם זועות, זיקין, השווה מאמרי „Earthquake“ ב-JE. לפי ירושלמי ברכות יג ע״ג תקעו בשופר בשל רעידת אדמה (מתריעין, והוא חלק מסדר התשובה הנזכר תכופות בהקשר זה).",
+  "unsure": "הערה 27 אינה מביאה משנה והושמטה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "30"
+  ],
+  "page": 153,
+  "note_page": 535,
+  "topic": "סימני השנה; תפילת כוהן גדול",
+  "refs": [
+   "yoma/5/1"
+  ],
+  "fixed": {},
+  "main": [],
+  "de": "Ein klarer Pfingsttag war glückverheißend für das ganze Jahr und besonders für das Gedeihen von Weizen und Flachs (vgl. Bd. I, S. 139); ein warmer Neujahrstag verspricht ein warmes, ein kalter verspricht ein kaltes Jahr³⁰.",
+  "he": "יום חג שבועות בהיר היה סימן טוב לכל השנה, ובמיוחד להצלחת החיטה והפשתן (השווה כרך א, עמ׳ 139); ראש השנה חם מבטיח שנה חמה, וקר מבטיח שנה קרה.",
+  "note_de": "[…] bBb ib. babylonisch Spruch יומא קמא דריש שתא usw., mit Erwähnung des hohepriesterlichen Gebetes am Versöhnungstage, vgl. M und bJoma 52ᵇ, 53ᵇ, bTaʿan 24ᵇ.",
+  "note_he": "[…] בבבלי בבא בתרא שם מאמר בבלי: יומא קמא דריש שתא וכו׳, ובו נזכרת תפילת הכוהן הגדול ביום הכיפורים; השווה משנה ובבלי יומא נב ע״ב, נג ע״ב, בבלי תענית כד ע״ב.",
+  "unsure": "Krauss מפנה למשנה רק לפי דף הבבלי (נב ע״ב); הכוונה למשנה יומא ה, א (״ומתפלל תפלה קצרה בבית החיצון״). אין בקטע פירוש למשנה, ולכן main ריק."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "31"
+  ],
+  "page": 153,
+  "note_page": 535,
+  "topic": "גשם אחרי ניסן",
+  "refs": [
+   "taanit/1/7"
+  ],
+  "fixed": {},
+  "main": [
+   "taanit/1/7"
+  ],
+  "de": "Regen nach Nisan bedeutet Fluch³¹, begreiflich, denn er stört die Ernte.",
+  "he": "גשם אחרי ניסן פירושו קללה, ומובן הדבר, שהרי הוא מפריע לקציר.",
+  "note_de": "MTaʿan 1,7 ed. Lowe יצא ניסן הגשמים סימן קללה (nur das gibt Sinn, nicht b u. j ירדו ג׳ und noch weniger M-Agg. ולא ירדו ג׳).",
+  "note_he": "משנה תענית א, ז, מהד׳ Lowe: יצא ניסן הגשמים סימן קללה (רק נוסח זה נותן מובן, ולא נוסח הבבלי והירושלמי ירדו ג׳, ועוד פחות מזה דפוסי המשנה: ולא ירדו ג׳).",
+  "unsure": "הנוסח שלפנינו הוא ״ולא ירדו גשמים״, הנוסח ש-Krauss דוחה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "32"
+  ],
+  "page": 153,
+  "note_page": 535,
+  "topic": "גשם בחג הסוכות",
+  "refs": [
+   "taanit/1/1",
+   "sukkah/2/9"
+  ],
+  "fixed": {},
+  "main": [
+   "taanit/1/1",
+   "sukkah/2/9"
+  ],
+  "de": "Regen am Laubhüttenfest wurde als Ungnade empfunden³².",
+  "he": "גשם בחג הסוכות נתפס כאות לאי־רצון.",
+  "note_de": "MTaʿan 1,1, vgl. MSukka 2,9.",
+  "note_he": "משנה תענית א, א, השווה משנה סוכה ב, ט.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "36"
+  ],
+  "page": 153,
+  "note_page": 535,
+  "topic": "כיפת הברד ואבן הברד",
+  "refs": [
+   "oholot/8/5",
+   "mikvaot/7/1"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/8/5",
+   "mikvaot/7/1"
+  ],
+  "de": "Im Sommer konnte man Schnee und Eis von den hohen Bergen haben. Man hatte das Eis, wie es scheint, in festgeformten Stücken (גזיזי דברדא, eigentlich Hagelschollen, vgl. jedoch כיפת הברד und אבני ברד = כיפי דברדא Hagelsteine, also natürliche Formen); so spricht man auch von Schneeballen (עגילי שלג)³⁶.",
+  "he": "בקיץ אפשר היה להשיג שלג וקרח מן ההרים הגבוהים. את הקרח החזיקו, כנראה, בחתיכות בעלות צורה קבועה (גזיזי דברדא, במקורו גושי ברד; אך השווה כיפת הברד ואבני ברד = כיפי דברדא, אבני ברד, כלומר צורות טבעיות); וכך מדברים גם על כדורי שלג (עגילי שלג).",
+  "note_de": "bBerakh 18ᵇ, ib. 59ᵃ RN גזיזיה דברדא (Agg. דברזא); גזז viell. ein Schneiden durch Menschenhand. Anders כיפת הברד MʾOhal 8,5, כיפי דברדא bMḳ 25ᵇ. אבני ברד bAz 25ᵃ. אבן הברד MMiḳw 7,1. עגולי שלג TMiḳw 5,8, 657₁₉ (mein „Badewesen“ S. 16).",
+  "note_he": "בבלי ברכות יח ע״ב, שם נט ע״א, הערוך: גזיזיה דברדא (בדפוסים דברזא); גזז אולי חיתוך בידי אדם. שונה מזה כיפת הברד, משנה אהלות ח, ה; כיפי דברדא, בבלי מועד קטן כה ע״ב. אבני ברד, בבלי עבודה זרה כה ע״א. אבן הברד, משנה מקוואות ז, א. עגולי שלג, תוספתא מקוואות ה, ח (עמ׳ 657, שו׳ 19) (ספרי „Badewesen“ S. 16).",
+  "unsure": "בגוף הספר עגילי, בהערה עגולי."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "37"
+  ],
+  "page": 154,
+  "note_page": 536,
+  "topic": "לובן השלג",
+  "refs": [
+   "negaim/1/1",
+   "negaim/1/2"
+  ],
+  "fixed": {},
+  "main": [
+   "negaim/1/1",
+   "negaim/1/2"
+  ],
+  "de": "Die Weiße des Schnees steht an erster Stelle unter den weißen Farben³⁷.",
+  "he": "לובן השלג עומד במקום הראשון בין הצבעים הלבנים.",
+  "note_de": "MNeg 1,1. 2.",
+  "note_he": "משנה נגעים א, א, ב.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "38"
+  ],
+  "page": 154,
+  "note_page": 536,
+  "topic": "כפור וגליד",
+  "refs": [
+   "oholot/8/5"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/8/5"
+  ],
+  "de": "Von Reif (bh. und nh. כפור) und gefrorenem Schnee (גליד) wird wenig gesprochen³⁸.",
+  "he": "על כפור (בלשון המקרא ובלשון חכמים כפור) ועל שלג קפוא (גליד) מדובר מעט.",
+  "note_de": "MʾOhal 8,5, T 14,6, 611₃₇. Bedeutung von גליד nicht sicher.",
+  "note_he": "משנה אהלות ח, ה; תוספתא יד, ו (עמ׳ 611, שו׳ 37). הוראת גליד אינה ודאית.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "45"
+  ],
+  "page": 155,
+  "note_page": 536,
+  "topic": "יום מעונן",
+  "refs": [
+   "negaim/2/2"
+  ],
+  "fixed": {},
+  "main": [
+   "negaim/2/2"
+  ],
+  "de": "Wolken und Wind blieben zuweilen auch nach dem Regen und sie wurden an Nützlichkeit fast dem Regen selbst gleichgeschätzt, noch lieber aber sah man das sofortige Aufstrahlen der Sonne. Manchmal blieb der Tag auch ohne Regen umwölkt (יום מעונן)⁴⁵.",
+  "he": "עננים ורוח נשארו לפעמים גם אחרי הגשם, ותועלתם הוערכה כמעט כתועלת הגשם עצמו, אך עוד יותר שמחו לראות את השמש זורחת מיד. לפעמים נשאר היום מעונן גם בלא גשם (יום מעונן).",
+  "note_de": "[…] יום המעונן MNeg 2,2.",
+  "note_he": "[…] יום המעונן, משנה נגעים ב, ב.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "52"
+  ],
+  "page": 156,
+  "note_page": 537,
+  "topic": "נזקי הרוח",
+  "refs": [
+   "kilayim/7/7",
+   "avot/3/17",
+   "peah/2/7",
+   "peah/5/1"
+  ],
+  "fixed": {},
+  "main": [
+   "kilayim/7/7",
+   "avot/3/17",
+   "peah/2/7",
+   "peah/5/1"
+  ],
+  "de": "Abgesehen von den bereits berührten Gefahren der Seestürme (s. Abschn. VIII) kann der Wind auch landwirtschaftlich von Schaden sein, nicht nur in seiner regenverhindernden Kraft, wie schon angegeben, sondern auch darin, daß er Bäume entwurzelt, Blätter und Früchte abreißt, Getreidehalme knickt, Garben vom Felde wegträgt, ja, im Sturmwinde (עלעול) läuft selbst der Mensch Gefahr, fortgerissen (חטף) zu werden⁵².",
+  "he": "מלבד סכנות הסערות בים, שכבר נזכרו (ראה חלק ח), עלולה הרוח להזיק גם לחקלאות, לא רק בכוחה למנוע את הגשם, כפי שכבר נאמר, אלא גם בכך שהיא עוקרת אילנות, תולשת עלים ופירות, שוברת קני תבואה, נושאת עומרים מן השדה, ואף האדם עצמו עלול ברוח סערה (עלעול) להיחטף (חטף).",
+  "note_de": "[…] Zu עלעול (eigentlich aram., doch [s. Hiob 36,33] auch Sirach 43,17 b). […] Vgl. MKil 7,7 הרוח שעלעלה את הגפנים, ib. על גבי תבואה. […] Bäume werden entwurzelt: MʾAboth 3,17. שברתה הרוח von Getreide MPeʾa 2,7, Sifra zu Lev 19,9 p. 87ᵇ, Sifre Dt 28,2 p. 124ᵃ, opp. immer „vom Vieh geknickt“. MPeʾa 5,1 הרוח שפזר את העמרים.",
+  "note_he": "[…] על עלעול (ארמית במקורה, אך [ראה איוב לו, לג] גם בבן סירא מג, יז ב). […] השווה משנה כלאים ז, ז: הרוח שעלעלה את הגפנים, ושם על גבי תבואה. […] עקירת אילנות: משנה אבות ג, יז. שברתה הרוח, על תבואה: משנה פאה ב, ז; ספרא לוויקרא יט, ט (עמ׳ פז ע״ב); ספרי דברים כח, ב (עמ׳ קכד ע״א), ותמיד בניגוד ל״שברתה בהמה״. משנה פאה ה, א: הרוח שפזר את העמרים.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "53"
+  ],
+  "page": 156,
+  "note_page": 537,
+  "topic": "ברכה על הרוחות",
+  "refs": [
+   "berakhot/9/2"
+  ],
+  "fixed": {},
+  "main": [
+   "berakhot/9/2"
+  ],
+  "de": "Im starken Wind also manifestiert sich, ebenso wie im Donner und Blitz, die Allmacht Gottes, und er ist Gegenstand eines Segensspruches; natürlich wurde der Unterschied zwischen mildem (נחת) und stürmischem (זעף) Winde stark bemerkt⁵³.",
+  "he": "ברוח החזקה מתגלה אפוא, כמו ברעם ובברק, גבורתו הכול־יכולה של האל, ומברכים עליה; וכמובן הבחינו היטב בהבדל שבין רוח נוחה (נחת) לרוח סוערת (זעף).",
+  "note_de": "MBerakh 9,2, j 13ᶜ בזעף opp. בנחת.",
+  "note_he": "משנה ברכות ט, ב; ירושלמי יג ע״ג: בזעף בניגוד לבנחת.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "59"
+  ],
+  "page": 157,
+  "note_page": 537,
+  "topic": "חלוקת הארץ: הר, שפלה ועמק",
+  "refs": [
+   "sheviit/9/2",
+   "ketubot/13/10",
+   "bava-batra/3/2",
+   "bikkurim/1/10",
+   "sheviit/9/5"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/9/2",
+   "ketubot/13/10",
+   "bava-batra/3/2",
+   "bikkurim/1/10"
+  ],
+  "de": "Die Mišna läßt Palästina in die drei Gebiete (ארצות) von Judäa, Galiläa und Peräa (עבר הירדן) zerfallen; Samaria als Gebiet einer feindlichen Bevölkerung wurde nicht im Auge behalten. Jedes dieser Gebiete zerfällt in die aus der Bibel wohlbekannten Landschaften des Gebirgslandes (הר ὀρεινή), des Hügellandes (שפלה πεδίνη) und der Tiefebene (עמק αὐλών). Jede Landschaft zeigt eine andere Vegetation; charakteristisch für das Bergland ist die Esche, für das Hügelland die Sykomore, für die Tiefebene die Dattelpalme, aber nur von letzterer, als einer Kulturpflanze, erfahren wir Näheres, indem die „Dattelpalmen der Tiefebenen“ und besonders die Datteln von Jericho, der Palmenstadt, auch sonst als Eigenart erwähnt werden, wie denn auch andere Obstarten, z. B. der Granatapfel, in den Tiefebenen vorzüglich gediehen (רמוני עמקים)⁵⁹.",
+  "he": "המשנה מחלקת את ארץ ישראל לשלושה אזורים (ארצות): יהודה, הגליל ועבר הירדן (עבר הירדן); את השומרון, כאזור של אוכלוסייה עוינת, לא הביאו בחשבון. כל אחד מן האזורים האלה מתחלק לחבלי הנוף הידועים היטב מן המקרא: ההר (הר ὀρεινή), ארץ הגבעות (שפלה πεδίνη) והעמק (עמק αὐλών). בכל חבל צמחייה אחרת; אופיינית להר המילה, לשפלה השקמה, לעמק הדקל, אך רק על האחרון, בהיותו צמח תרבות, אנו יודעים פרטים: ״תמרי העמקים״, ובמיוחד תמרי יריחו, עיר התמרים, נזכרים גם במקומות אחרים כדבר ייחודי, וכן הצליחו מאוד בעמקים גם מיני פרי אחרים, למשל הרימון (רמוני עמקים).",
+  "note_de": "MŠebiʿith 9,2, T 7,10, 71₁₄, MKethub 13,10, T 13,2, 275₈, MBb 3,2, TSanh 2,3, 416₂₁; die angegebene Teilung nur in T und danach jŠebiʿith 9,38ᵈ₅₅, während M Galiläa in Ober- und Unter-G. teilt, vgl. Josephus, B. J. 3,3, 1, § 35; nach j ib. Z. 68 kann übrigens Judäa zweimal in der angegebenen Weise geteilt werden. MBikk 1,10 תמרות שבעמקים, T 1,5 רימוני עמקים, TDemai 5,9 בתמרים (?) ובעמקים. Datteln in Zoar MŠebiʿith 9,5, dieselben aus Jericho jBikk 1,63ᵈ₇₅, ib. auch „Granaten der Tiefebenen“. […] Daß שפלה Hügellandschaft s. BUHL S. 104, VOGELSTEIN S. 7. Nach einer Ansicht (MBikk 1,10) ist Peräa nicht als „Land, da Honig und Milch fließt“, zu betrachten; vgl. dazu ZDPV 32,152. Zum ganzen s. I. LÖW Botany in JE 3,334ᵃ.",
+  "note_he": "משנה שביעית ט, ב; תוספתא ז, י (עמ׳ 71, שו׳ 14); משנה כתובות יג, י; תוספתא יג, ב (עמ׳ 275, שו׳ 8); משנה בבא בתרא ג, ב; תוספתא סנהדרין ב, ג (עמ׳ 416, שו׳ 21); החלוקה שהובאה מצויה רק בתוספתא, ועל פיה בירושלמי שביעית פ״ט, לח ע״ד (שו׳ 55), ואילו המשנה מחלקת את הגליל לגליל עליון ותחתון, השווה Josephus, B. J. 3,3, 1, § 35; ולפי הירושלמי שם, שו׳ 68, אפשר אגב לחלק את יהודה בדרך האמורה פעמיים. משנה ביכורים א, י: תמרות שבעמקים; תוספתא א, ה: רימוני עמקים; תוספתא דמאי ה, ט: בתמרים (?) ובעמקים. תמרים בצוער: משנה שביעית ט, ה; אותם תמרים מיריחו: ירושלמי ביכורים פ״א, סג ע״ד (שו׳ 75), ושם גם ״רימוני עמקים״. […] ששפלה היא ארץ גבעות ראה BUHL S. 104, VOGELSTEIN S. 7. לפי דעה אחת (משנה ביכורים א, י) אין לראות בעבר הירדן ״ארץ זבת חלב ודבש״; השווה על כך ZDPV 32,152. על העניין כולו ראה I. LÖW Botany ב-JE 3,334ᵃ.",
+  "unsure": "״תמרים בצוער, שביעית ט, ה״: במשנה זו שלפנינו אין תמרים ואין צוער, והמקום הנכון לא נתברר; לכן לא נכללה ב-main. ״Esche״ תורגם מילה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "62"
+  ],
+  "page": 157,
+  "note_page": 538,
+  "topic": "הבשלת הפירות בעמק ובהר",
+  "refs": [
+   "nedarim/8/4"
+  ],
+  "fixed": {},
+  "main": [
+   "nedarim/8/4"
+  ],
+  "de": "In den Tiefebenen reift das Obst (קייץ) früher als in höher gelegenen Gebieten, z. B. in Galiläa⁶²; […]",
+  "he": "בעמקים מבשילים הפירות (קייץ) מוקדם יותר מבאזורים הגבוהים, למשל בגליל; […]",
+  "note_de": "Folgt aus TNedar 4,7, 279₂₅, vgl. M 8,4.",
+  "note_he": "עולה מתוספתא נדרים ד, ז (עמ׳ 279, שו׳ 25), השווה משנה ח, ד.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "68"
+  ],
+  "page": 158,
+  "note_page": 538,
+  "topic": "סלעים בשדה וסיקולם",
+  "refs": [
+   "kilayim/2/10",
+   "kilayim/7/1",
+   "kilayim/2/8",
+   "bava-batra/7/1",
+   "terumot/8/1",
+   "niddah/9/3",
+   "orlah/1/3",
+   "sheviit/3/7",
+   "sheviit/3/3",
+   "sheviit/3/10"
+  ],
+  "fixed": {
+   "terumot/8/1": "terumot/8/11",
+   "niddah/9/3": "niddah/9/5"
+  },
+  "main": [
+   "kilayim/2/10",
+   "kilayim/7/1",
+   "kilayim/2/8",
+   "bava-batra/7/1",
+   "orlah/1/3",
+   "sheviit/3/7"
+  ],
+  "de": "Palästina, insbesondere der judäische Teil, ist auf weiten Strecken von Bergen und Felsen bedeckt, mit welchem Umstande beim Ackerbau sehr gerechnet werden mußte. Oft finden sich mitten im Ackerland große Felsstücke (סלע), an die der Pflug anstößt, und es ist noch gut, wenn der Pflüger mit seinem Pflug sie aus dem Erdreich herausheben (זעזע) und mit vereinten Kräften fortschaffen kann; in andern Fällen „schwimmt“ (צוף) der Felsen frei auf dem Ackerlande und wird gar nicht fortgeschafft, sondern an Ort und Stelle zu einem Steinhaufen (איגור) aufgeschichtet, ja, mancher Landmann mochte sich bewogen fühlen, sein steiniges Feld überhaupt zu einem Steinbruch (מחצב, Bd. I, S. 10 f.) umzugestalten, was aber im Interesse der Kultur des Landes nach Möglichkeit hintangehalten wurde⁶⁸.",
+  "he": "ארץ ישראל, ובמיוחד חלקה היהודאי, מכוסה בשטחים נרחבים הרים וסלעים, ובעבודת האדמה היה צורך להתחשב בכך הרבה. לעיתים קרובות מצויים בלב שדה החריש גושי סלע גדולים (סלע), שהמחרשה נתקלת בהם, וטוב עוד אם יכול החורש להוציאם במחרשתו מן האדמה (זעזע) ולסלקם בכוחות משותפים; במקרים אחרים ״צף״ (צוף) הסלע חופשי על פני השדה, ואין מסלקים אותו כלל, אלא עורמים אותו במקומו לגל אבנים (איגור); ואף היו ודאי איכרים שמצאו לנכון להפוך את שדם הסלעי כולו למחצבה (מחצב, כרך א, עמ׳ 10 ואילך), דבר שלטובת עיבוד הארץ נמנע ככל האפשר.",
+  "note_de": "סלע MKil 2,10; 7,1; auch 2,8, MBb 7,1, MTerum 8,1 (T 1,14, 26₂₄ גב הסלע), MNidda 9,3 (b 61ᵃ), MʿOrla 1,3 סלע … זעזעתו המחרישה. Entfernung durch Menschen MŠebiʿith 3,7, vgl. 3,3; 3,10, T 3,3 S. 64₁₂ סלע שצף usw., ib. איגור Steinhaufe, während ib. Z. 8 von der Anlegung eines Steinbruches und deren Verhinderung die Rede; ib. Z. 13 אבנים תושבות ומחרישה מזיעתן. „In Syrien (sagt Plinius H. N. 17,3) zieht man mit der Pflugschar nur eine schmale Furche, weil Felsen darunter sind, die im Sommer die Saat verbrennen würden.“",
+  "note_he": "סלע: משנה כלאים ב, י; ז, א; וגם ב, ח; משנה בבא בתרא ז, א; משנה תרומות ח, א (תוספתא א, יד, עמ׳ 26, שו׳ 24: גב הסלע); משנה נידה ט, ג (בבלי סא ע״א); משנה ערלה א, ג: סלע … זעזעתו המחרישה. סילוק בידי אדם: משנה שביעית ג, ז, והשווה ג, ג; ג, י; תוספתא ג, ג, עמ׳ 64 (שו׳ 12): סלע שצף וכו׳, ושם איגור, גל אבנים, ואילו שם, שו׳ 8, מדובר בפתיחת מחצבה ובמניעתה; שם שו׳ 13: אבנים תושבות ומחרישה מזיעתן. ״בסוריה (אומר Plinius H. N. 17,3) חורשים בלהב המחרשה רק תלם צר, משום שמתחת יש סלעים, שבקיץ היו שורפים את הזרע.״",
+  "unsure": "במשנה תרומות ח, א אין ״סלע״; הכוונה כנראה לתרומות ח, יא (״על הסלע״), ונשמטה ספרה בדפוס. במשנה נידה ט, ג אין ״סלע״; הוא מצוי בנידה ט, ה (״בודק עד שמגיע לסלע״), המשנה הנידונה בבבלי סא ע״א. שתיהן, וכן שביעית ג, ג, י, מזכירות סלע בלבד ואינן עוסקות בסלעים בשדה חריש."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "69"
+  ],
+  "page": 158,
+  "note_page": 539,
+  "topic": "סלע שנעשה עפר",
+  "refs": [
+   "orlah/1/3"
+  ],
+  "fixed": {},
+  "main": [
+   "orlah/1/3"
+  ],
+  "de": "Ein felsiger Boden (צונמא) wurde nicht für anbaufähig gehalten, es sei denn, daß das Gestein bereits in Staub zerfallen ist, wodann das auf diesem fast jungfräulichen Boden wachsende Getreide sogar fett (שמן) wird, während der aus zerfallenem Ton (חרסית) bestehende Boden nur mageres (קל) Getreide hervorbringt⁶⁹.",
+  "he": "קרקע סלעית (צונמא) לא נחשבה ראויה לעיבוד, אלא אם כן כבר התפורר הסלע לעפר, ואז התבואה הגדלה על קרקע בתולה כמעט זו אף נעשית שמנה (שמן), ואילו קרקע של חרס מפורר (חרסית) מוציאה רק תבואה כחושה (קל).",
+  "note_de": "bPesach 47ᵇ צונמא בר זריעה הוא? Dagegen Num R 16,12 אם של צונמא הם הם שמנים, Tanch Šelach 6, Tanch B. 12 dasselbe. Die Sache ist wohl so zu erklären, daß der zerstaubte Felsen (vgl. MʿOrla 1,3) guten Nährboden abgibt, anders als der aus zerfallenem Ton (חרסית) entstandene. […]",
+  "note_he": "בבלי פסחים מז ע״ב: צונמא בר זריעה הוא? ולעומת זאת במדבר רבה טז, יב: אם של צונמא הם הם שמנים, וכן תנחומא שלח ו, תנחומא בובר יב. כנראה יש לפרש את העניין כך, שסלע שנתפורר (השווה משנה ערלה א, ג) נותן קרקע מזינה וטובה, שלא כקרקע שנוצרה מחרס מפורר (חרסית). […]",
+  "unsure": "המילה צונמא מטושטשת בגוף הספר ונקראה על פי ההערה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "71"
+  ],
+  "page": 158,
+  "note_page": 539,
+  "topic": "שיעור עפר לזריעה",
+  "refs": [
+   "kilayim/7/1",
+   "kiddushin/3/3",
+   "bava-batra/7/1",
+   "bava-batra/7/2",
+   "challah/2/2"
+  ],
+  "fixed": {},
+  "main": [
+   "kilayim/7/1",
+   "kiddushin/3/3",
+   "bava-batra/7/1",
+   "bava-batra/7/2",
+   "challah/2/2"
+  ],
+  "de": "Als Ackerkrume (Humus, עפר) wird als Mindestmaß drei Finger breit Tiefe (2½ cm) angegeben⁷¹.",
+  "he": "לשכבת העפר לעיבוד (הומוס, עפר) ניתן כשיעור מזערי עומק של שלוש אצבעות (2½ ס״מ).",
+  "note_de": "MKil 7,1; עפר s. noch MḲidd 3,3, MBb 7,1. 2. Vgl. עפר הארץ TTerum 2,13, 28₇, wonach man mit importiertem Getreide auch Erde des betreffenden Landes mitführte; s. auch MChalla 2,2.",
+  "note_he": "משנה כלאים ז, א; על עפר ראה עוד משנה קידושין ג, ג; משנה בבא בתרא ז, א, ב. השווה עפר הארץ, תוספתא תרומות ב, יג (עמ׳ 28, שו׳ 7), שלפיה הביאו עם תבואה מיובאת גם מעפר אותה ארץ; ראה גם משנה חלה ב, ב.",
+  "unsure": "השיעור ״2½ ס״מ״ מודפס כך; שלוש אצבעות הן יותר מזה. במשנה כלאים ז, א שלוש אצבעות נאמרו רק על סלע, ובעפר רגיל השיעור שלושה טפחים."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "72"
+  ],
+  "page": 158,
+  "note_page": 539,
+  "topic": "סחיפת עפר",
+  "refs": [
+   "oholot/17/4"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/17/4"
+  ],
+  "de": "Palästina zeichnete sich unter anderm auch darin aus, daß seine Berge reichlich Humus hatten, nur mußte vorgesorgt werden, daß ihn das herabströmende Regenwasser nicht fortschwemme (גרש, שטף)⁷².",
+  "he": "ארץ ישראל הצטיינה בין השאר גם בכך שהיה בהריה הומוס בשפע, אלא שהיה צורך לדאוג שלא יסחפו אותו מי הגשם הזורמים מלמעלה (גרש, שטף).",
+  "note_de": "[…] Sifre Dt 39 p. 78ᵃ der Humus des Berges ist mager (קל), der der Talebene (בקעה) fett (שמן), und das Wasser treibt die Erde nicht in das Tal hinunter (גרש). Ein anderer Ausdruck ist שטף MʾOhal 17,4. […]",
+  "note_he": "[…] ספרי דברים לט (עמ׳ עח ע״א): עפר ההר כחוש (קל), ושל הבקעה שמן (שמן), והמים אינם דוחפים את העפר אל העמק (גרש). ביטוי אחר הוא שטף, משנה אהלות יז, ד. […]",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "73"
+  ],
+  "page": 159,
+  "note_page": 539,
+  "topic": "בית כור עפר ובקעה",
+  "refs": [
+   "kiddushin/3/3",
+   "kiddushin/3/2"
+  ],
+  "fixed": {},
+  "main": [
+   "kiddushin/3/3"
+  ],
+  "de": "Nach dem Vorherrschen der Bodengemengteile spricht man 1. von einem Lehmboden (בית ארצות), der, zwischen Sand- und Tonboden stehend, auch Mittelboden heißt und bei mildem Lehmgehalte für alle Pflanzen sehr günstig ist und besonders guten Weizenboden abgibt; 2. von einem Sandboden (בית החילות), der etwa zu Roggen und Gerste geeignet ist (nicht aber dessen Unterart, der Flugsand (חולסית), der in der Nähe des Meeres vorzukommen pflegt); 3. von dem Humusboden (בית העפר), der, mit den andern beiden Gattungen gemengt, den Nachteil hat, leicht fortgeschwemmt werden zu können⁷³.",
+  "he": "לפי המרכיב השולט בקרקע מדברים: 1. על קרקע טין (בית ארצות), העומדת בין קרקע חול לקרקע חרסית ומכונה גם קרקע בינונית, וכשתכולת הטין בה מתונה היא נוחה מאוד לכל הצמחים ומשמשת במיוחד קרקע חיטה טובה; 2. על קרקע חול (בית החילות), המתאימה למשל לשיפון ולשעורה (אך לא תת־הסוג שלה, החול הנודד (חולסית), המצוי בדרך כלל בקרבת הים); 3. על קרקע הומוס (בית העפר), שבהיותה מעורבת בשני הסוגים האחרים חסרונה בכך שהיא נסחפת בקלות.",
+  "note_de": "[…] Schwierig ist בית כור עפר, das nicht in בקעה sein kann (MḲidd 3,3, nach den Kommentaren בקעה שאינה שלו, aber das liegt im Worte nicht, vgl. Mišna vorher). Vgl. Maim. הל׳ אשות 7,3.",
+  "note_he": "[…] קשה בית כור עפר, שאינו יכול להיות בבקעה (משנה קידושין ג, ג; לדעת המפרשים בקעה שאינה שלו, אבל אין זה במשמע המילה, השווה את המשנה הקודמת). השווה הרמב״ם, הל׳ אשות ז, ג.",
+  "unsure": "״המשנה הקודמת״ היא קידושין ג, ב (״הראה על השלחן״); ההפניה המספרית נוספה כאן."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "74"
+  ],
+  "page": 159,
+  "note_page": 539,
+  "topic": "אפר (אחו)",
+  "refs": [
+   "beitzah/5/7",
+   "sheviit/9/1"
+  ],
+  "fixed": {},
+  "main": [
+   "beitzah/5/7",
+   "sheviit/9/1"
+  ],
+  "de": "Einige Kräuter (דשאין) wachsen frei auf der Wiese (אפר)⁷⁴.",
+  "he": "כמה עשבים (דשאין) גדלים חופשי באחו (אפר).",
+  "note_de": "וכל הגדילין באפר TKil 3,14, 78₄ j 5,8, 30ᵃ₅₇ s. I. LÖW, Pfl. S. 47. Zu אפר = Wiese s. MBeza 5,7 (o. S. 140) und L 1,148. והגרגר של אפר MŠebiʿith 9,1.",
+  "note_he": "וכל הגדילין באפר: תוספתא כלאים ג, יד (עמ׳ 78, שו׳ 4); ירושלמי ה, ח, ל ע״א (שו׳ 57), ראה I. LÖW, Pfl. S. 47. על אפר = אחו ראה משנה ביצה ה, ז (לעיל עמ׳ 140) ו-L 1,148. והגרגר של אפר: משנה שביעית ט, א.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "75"
+  ],
+  "page": 159,
+  "note_page": 539,
+  "topic": "עידית, בינונית וזיבורית",
+  "refs": [
+   "gittin/5/1",
+   "sheviit/5/4"
+  ],
+  "fixed": {},
+  "main": [
+   "gittin/5/1",
+   "sheviit/5/4"
+  ],
+  "de": "Der Güte nach unterschied man vorzügliche (עידית), mittelgute (בינונית) und schlechte (זיבורית) Felder, ohne daß wir wüßten, auf welcher Beschaffenheit des Bodens diese Einteilung beruhte⁷⁵.",
+  "he": "לפי הטיב הבחינו בין שדות משובחים (עידית), בינוניים (בינונית) וגרועים (זיבורית), ואין אנו יודעים על איזו תכונה של הקרקע נשענה חלוקה זו.",
+  "note_de": "MGitt 5,1, TKethub 12,2. 3, 274₇ f., TBm 1,18, 373₄, vgl. MŠebiʿith 5,4 פואה של עידית. Nach bGitt 50ᵃ שפאי עידית pflegte man die an einen Fluß sich lehnende Ecke eines guten Feldes der Viehweide zu überlassen, s. Tosafoth z. St. und K 8,128 unter שף 11. […]",
+  "note_he": "משנה גיטין ה, א; תוספתא כתובות יב, ב, ג (עמ׳ 274, שו׳ 7 ואילך); תוספתא בבא מציעא א, יח (עמ׳ 373, שו׳ 4); השווה משנה שביעית ה, ד: פואה של עידית. לפי בבלי גיטין נ ע״א, שפאי עידית, נהגו להניח למרעה את פינת השדה הטוב הנשענת על נהר, ראה תוספות על אתר ו-K 8,128 ערך שף 11. […]",
+  "unsure": "״TBm״ נדפס פעמיים בטעות."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "76"
+  ],
+  "page": 159,
+  "note_page": 540,
+  "topic": "כוח הקרקע",
+  "refs": [
+   "orlah/1/5"
+  ],
+  "fixed": {},
+  "main": [
+   "orlah/1/5"
+  ],
+  "de": "In Ansehung der Bäume spricht man vom Boden mit guter und schlechter Ertragsfähigkeit (bh. und nh. כֹּחַ)⁷⁶.",
+  "he": "לעניין האילנות מדברים על קרקע שכוח היבול שלה טוב או רע (בלשון המקרא ובלשון חכמים כֹּחַ).",
+  "note_de": "MʿOrla 1,5 מקום שכחו יפה opp. שכחו רע. Zu כח in diesem Sinne vgl. Gen 4,12. Hiob 31,39.",
+  "note_he": "משנה ערלה א, ה: מקום שכחו יפה בניגוד לשכחו רע. על כח במובן זה השווה בראשית ד, יב; איוב לא, לט.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "77"
+  ],
+  "page": 159,
+  "note_page": 540,
+  "topic": "נקעים וסלעים בשדה",
+  "refs": [
+   "kilayim/2/10",
+   "bava-batra/7/1",
+   "arakhin/7/2",
+   "kilayim/5/4"
+  ],
+  "fixed": {
+   "arakhin/7/2": "arakhin/7/1"
+  },
+  "main": [
+   "kilayim/2/10",
+   "bava-batra/7/1",
+   "arakhin/7/1",
+   "kilayim/5/4"
+  ],
+  "de": "Die Felder waren manchmal unterbrochen, teils durch Spalten (נקעים) und Tiefen (pers. נגאני), die Wasser enthielten, teils durch Felsen (סלעים) und Erdzüge, die „Rückgrat“ (שדרי) genannt wurden⁷⁷.",
+  "he": "השדות היו לעיתים קטועים, מקצתם בבקיעים (נקעים) ובשקעים (פרסית נגאני) שהיו בהם מים, ומקצתם בסלעים (סלעים) וברכסי אדמה שכונו ״שדרה״ (שדרי).",
+  "note_de": "bBb 103ᵃ נגאני דארעא (s. L 3,330, LAA und Erklärung bei K 5,304, vgl. auch RŠ zu MKil 2,10) opp. שדרי (s. L 4,513). […] Beides offenbar unterschieden von נקעים einerseits und סלעים anderseits in MBb 7,1 und MʿArakh 7,2 (Sifra zu Lev 27,18 p. 114ᵃ). Spalten waren für Weinstöcke (MKil 5,4) und Ölbäume (jSabb 7,10ᵃ₃) ganz gut geeignet.",
+  "note_he": "בבלי בבא בתרא קג ע״א: נגאני דארעא (ראה L 3,330, נוסחאות והסבר אצל K 5,304, והשווה גם ר״ש משאנץ למשנה כלאים ב, י) בניגוד לשדרי (ראה L 4,513). […] שניהם נבדלים כנראה מנקעים מצד אחד ומסלעים מצד אחר שבמשנה בבא בתרא ז, א ובמשנה ערכין ז, ב (ספרא לוויקרא כז, יח, עמ׳ קיד ע״א). בקיעים היו מתאימים בהחלט לגפנים (משנה כלאים ה, ד) ולזיתים (ירושלמי שבת פ״ז, י ע״א, שו׳ 3).",
+  "unsure": "נקעים וסלעים הם בערכין ז, א, לא ז, ב."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "78"
+  ],
+  "page": 159,
+  "note_page": 540,
+  "topic": "מקום הטינא ומקום הגריד",
+  "refs": [
+   "oholot/17/1"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/17/1"
+  ],
+  "de": "Manche Stellen enthielten Lehm (מקום הטינא), die man, wie bereits bemerkt, für gut anbaufähig hielt, vorausgesetzt, daß sie nicht allzu feucht (מתונא) waren; andere Stellen waren trocken (מקום הגריד), wovon man das absichtlich feucht gemachte Feld (שדה מטוננת) unterschied⁷⁸.",
+  "he": "בכמה מקומות היה טין (מקום הטינא), וכפי שכבר הוער נחשבו ראויים היטב לעיבוד, ובלבד שלא היו לחים יתר על המידה (מתונא); מקומות אחרים היו יבשים (מקום הגריד), ומהם הבחינו את השדה שהורטב בכוונה (שדה מטוננת).",
+  "note_de": "מקום הטינא opp. מקום הגריד TKil 1,16, 74₂₄ j 2,27ᵈ₂₃, jChalla 1,57ᶜ₂₉, TMenach 10,31, 529₁₄, TʾOhal 17,3, 615₁₂ (lies mit RŠ zu MʾOhal 17,1: במקום הגריד אבל לא במקום הטינא), Bar bPesach 55ᵃ, […]",
+  "note_he": "מקום הטינא בניגוד למקום הגריד: תוספתא כלאים א, טז (עמ׳ 74, שו׳ 24); ירושלמי פ״ב, כז ע״ד (שו׳ 23); ירושלמי חלה פ״א, נז ע״ג (שו׳ 29); תוספתא מנחות י, לא (עמ׳ 529, שו׳ 14); תוספתא אהלות יז, ג (עמ׳ 615, שו׳ 12) (קרא כר״ש משאנץ למשנה אהלות יז, א: במקום הגריד אבל לא במקום הטינא); ברייתא בבלי פסחים נה ע״א; […]",
+  "unsure": "ההפניה למשנה אהלות יז, א היא לפירוש ר״ש משאנץ, המביא את התוספתא; לשון טינא וגריד אינה במשנה עצמה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "79"
+  ],
+  "page": 159,
+  "note_page": 540,
+  "topic": "עפר תיחוח",
+  "refs": [
+   "oholot/18/8"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/18/8"
+  ],
+  "de": "Nicht nur der Weinkern, sondern auch Getreide wuchs selbst unter einer steinigen Scholle (קלא, רגב), wenn nur lockere Erde (עפר תיחוח) darunter war⁷⁹, […]",
+  "he": "לא רק חרצן הגפן, אלא גם תבואה צמחה אפילו מתחת לרגב אבני (קלא, רגב), ובלבד שהיה תחתיו עפר רופף (עפר תיחוח), […]",
+  "note_de": "[…] Unter צונמא, wenn was darunter wachsen soll, muß עפר תיחוח (vgl. MʾOhal 18,8, T 16,5, 614₁₃, LA des RN תיהה s. L 4,636) sein (bPesach 47ᵇ); רגב und קלא wird bereits Erde und Stein zusammen enthalten.",
+  "note_he": "[…] מתחת לצונמא, אם צריך לצמוח תחתיו דבר, צריך שיהיה עפר תיחוח (השווה משנה אהלות יח, ח; תוספתא טז, ה (עמ׳ 614, שו׳ 13); גרסת הערוך תיהה, ראה L 4,636) (בבלי פסחים מז ע״ב); רגב וקלא כוללים כנראה כבר עפר ואבן יחד.",
+  "unsure": "צורת המילים תיחוח ותיהה (גרסת הערוך) מטושטשת בסריקה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "80"
+  ],
+  "page": 159,
+  "note_page": 540,
+  "topic": "גרגר של צרורות ואבני השדה",
+  "refs": [
+   "sheviit/4/1",
+   "sheviit/3/7",
+   "bava-batra/4/8"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/4/1",
+   "sheviit/3/7",
+   "bava-batra/4/8"
+  ],
+  "de": "[…] anders als unter Kieselsteinen, wovon es auf manchen Feldern ganze Haufen gab (גרגיר של צרורות), mit denen der Landmann in Talebenen höchstens nur soviel anzufangen wußte, daß er auf ihnen das ausgejätete Unkraut aufhäufte, während er auf Bergen und Geröllfeldern, wo es kahle Stellen zu diesem Zwecke genug gab, damit nicht anders verfahren konnte, als mit sonstigem unnützen Gestein, das er hinauswarf⁸⁰.",
+  "he": "[…] שלא כמתחת לחצץ, שבכמה שדות היו ממנו ערימות שלמות (גרגיר של צרורות), ובבקעות לא ידע האיכר מה לעשות בהן אלא לכל היותר לצבור עליהן את העשבים השוטים שניכש, ואילו בהרים ובשדות טרשים, שבהם היו די מקומות חשופים לצורך זה, לא יכול היה לנהוג בהן אלא כבשאר אבנים שאין בהן תועלת, שהיה משליך החוצה.",
+  "note_de": "MŠebiʿith 4,1 עצים ואבנים ועשבים; ib. 3,7 גרגר של צרורות, hieher gehört, wie der Komm. פני משה anmerkt, die Stelle 34ᵈ₁₈ אסור ללקט צרורות usw., deren Sinn im Texte wiedergegeben wurde. T 3,9, 64₂₄ צרורות וחרסין. Der angegebene Zweck der Steine könnte vielleicht zur Erklärung von MBb 4,8 האבנים שהם לצרכה dienen, doch wird b 69ᵃ o. dies dahin erklärt, daß die Steine entweder zur Beschwerung der Schwaden (S. 188) oder zur Einfriedigung des Feldes dienen. Anders VOGELSTEIN S. 6.",
+  "note_he": "משנה שביעית ד, א: עצים ואבנים ועשבים; שם ג, ז: גרגר של צרורות, ולכאן שייך, כפי שמעיר הפירוש פני משה, המקום בירושלמי לד ע״ד (שו׳ 18): אסור ללקט צרורות וכו׳, שתוכנו נמסר בגוף הספר. תוספתא ג, ט (עמ׳ 64, שו׳ 24): צרורות וחרסין. התועלת שצוינה לאבנים יכולה אולי לשמש לפירוש משנה בבא בתרא ד, ח: האבנים שהם לצרכה, אלא שבבבלי סט ע״א למעלה מפרשים שהאבנים משמשות להכביד על עומרי הקציר (עמ׳ 188) או לגידור השדה. אחרת VOGELSTEIN S. 6.",
+  "unsure": "״Schwaden״ (שורות התבואה הקצורה) תורגם לפי ההקשר ״עומרי הקציר״."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "81"
+  ],
+  "page": 159,
+  "note_page": 540,
+  "topic": "טרשים וסלעים",
+  "refs": [
+   "bava-batra/7/1"
+  ],
+  "fixed": {},
+  "main": [
+   "bava-batra/7/1"
+  ],
+  "de": "Geröllfelder (טרשים) gehören zum landschaftlichen Bilde Palästinas, indem sie weite Flächen einnehmen und unfruchtbar machen, da sie nicht anbaufähig (בני זריעה) sind⁸¹.",
+  "he": "שדות טרשים (טרשים) שייכים לנוף ארץ ישראל; הם תופסים שטחים נרחבים ועושים אותם שוממים, מפני שאינם ראויים לזריעה (בני זריעה).",
+  "note_de": "In bBb 103ᵃ טרשים für סלעים in Mišna daselbst 7,1, sie sind aber nicht dasselbe, s. jKil 1,9, 27ᵇ₅₉ „wer da anbaut (זרע) auf dem Meere, auf dem Felsen (פטורה l. פיטרה = πέτρα), auf Felsen (סלעים, etwa als glatte Felsen zu unterscheiden), auf Geröll (טרשים)“, so ist das kein Anbau. bʿArakh 14ᵇ טרשים sind nicht anbaufähig. […] Wir können also die nächste Umgebung von Jerusalem als das Terrain ansehen, welches mit טרשים bezeichnet wird, und demnach ט׳ für Geröllfelder halten, wie man sie um Jerusalem herum sieht. Opp. ist מענה = Furche, also Ackerfeld, Pirḳe RE c. 1. […]",
+  "note_he": "בבבלי בבא בתרא קג ע״א טרשים במקום סלעים שבמשנה שם ז, א, אך אין הם דבר אחד, ראה ירושלמי כלאים א, ט, כז ע״ב (שו׳ 59): ״הזורע (זרע) על הים, על הסלע (פטורה, קרא פיטרה = πέτρα), על סלעים (סלעים, אולי יש להבחינם כסלעים חלקים), על טרשים (טרשים)״, אין זו זריעה. בבלי ערכין יד ע״ב: טרשים אינם ראויים לזריעה. […] אפשר אפוא לראות בסביבתה הקרובה של ירושלים את השטח המכונה טרשים, ולפיכך לפרש ט׳ כשדות אבנים מידרדרות, כפי שהם נראים סביב ירושלים. ההיפך הוא מענה = תלם, כלומר שדה חריש, פרקי דר׳ אליעזר פ״א. […]",
+  "unsure": "הציטוט מן הירושלמי תורגם מגרמנית, חוץ מן המילים העבריות שהוא מביא. בגוף הספר נראה הצירוף טרשים כ״רטשים״ מחמת הסריקה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "82"
+  ],
+  "page": 159,
+  "note_page": 541,
+  "topic": "שדה אדומה ולבנה",
+  "refs": [
+   "oholot/17/4"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/17/4"
+  ],
+  "de": "Wenn davon gesprochen wird, daß durch Regenguß (S. 150) ein rotes Feld weiß, ein weißes rot gemacht wird, so sind das bloß Bezeichnungen von Lehm- bezw. Sandböden und keine besonderen Bodengattungen⁸².",
+  "he": "כשנאמר שעל ידי שטף גשם (עמ׳ 150) נעשה שדה אדום ללבן ולבן לאדום, אין אלה אלא כינויים לקרקע טין ולקרקע חול, ולא סוגי קרקע מיוחדים.",
+  "note_de": "MʾOhal 17,4. Gegen VOGELSTEIN S. 6 A. 8. Nun liest man freilich jSabb 8,4, 11ᵇ₅₉ חרסית sei = חיורה weiße Erde, und K 3,496 beruft sich darauf, aber nach חוור = bleichen (Bd. I, S. 156) ist dort wahrscheinlich Walkererde gemeint. […]",
+  "note_he": "משנה אהלות יז, ד. בניגוד ל-VOGELSTEIN S. 6 A. 8. אמנם בירושלמי שבת ח, ד, יא ע״ב (שו׳ 59) נאמר שחרסית היא חיורה, אדמה לבנה, ו-K 3,496 נסמך על כך, אבל לפי חוור = הלבנה (כרך א, עמ׳ 156) הכוונה שם כנראה לאדמת כובסים. […]",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "85"
+  ],
+  "page": 160,
+  "note_page": 541,
+  "topic": "תלם של פשתן לבדיקה",
+  "refs": [
+   "kilayim/2/7"
+  ],
+  "fixed": {},
+  "main": [
+   "kilayim/2/7"
+  ],
+  "de": "[…] gedeiht der Flachs gut darauf, so ist es guter Getreideboden, und man pflegte daraufhin das Feld zu erproben, indem man ein Stück mit Flachs besäte⁸⁵.",
+  "he": "[…] אם הפשתן מצליח בה, הרי זו קרקע תבואה טובה, ונהגו לבדוק את השדה לשם כך בזריעת חלקה ממנו בפשתן.",
+  "note_de": "MKil 2,7, T 2,4, 75₁₃, s. VOGELSTEIN S. 6 A. 14.",
+  "note_he": "משנה כלאים ב, ז; תוספתא ב, ד (עמ׳ 75, שו׳ 13), ראה VOGELSTEIN S. 6 A. 14.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "86"
+  ],
+  "page": 160,
+  "note_page": 541,
+  "topic": "הבשלה בהר ובבקעה",
+  "refs": [
+   "nedarim/8/4"
+  ],
+  "fixed": {},
+  "main": [
+   "nedarim/8/4"
+  ],
+  "de": "Das Feld galt auch dann für wertvoller, wenn es, nach Süden gelegen (שדות מודרמות), gute Sonne hatte. Im Orte Baal-Šališa, so heißt es, reifte (התבכר) das Getreide zu allererst, auf den Bergen natürlich später als in den Talebenen⁸⁶.",
+  "he": "השדה נחשב ליקר יותר גם כשפנה לדרום (שדות מודרמות) וקיבל שמש טובה. במקום בעל שלישה, כך נאמר, הבשילה (התבכר) התבואה לפני כל המקומות; ובהרים כמובן מאוחר יותר מבבקעות.",
+  "note_de": "[…] Zu בעל שלישה (II. Kön 4,42 unweit Gilgal) s. TSanh 2,9, 417₁₇ b 12ᵃ. Allgemein אם היה בהר בהר ואם היה בבקעה בבקעה MNedar 8,4.",
+  "note_he": "[…] על בעל שלישה (מלכים ב ד, מב, לא הרחק מגלגל) ראה תוספתא סנהדרין ב, ט (עמ׳ 417, שו׳ 17), בבלי יב ע״א. באופן כללי: אם היה בהר בהר ואם היה בבקעה בבקעה, משנה נדרים ח, ד.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "87"
+  ],
+  "page": 160,
+  "note_page": 541,
+  "topic": "שעורי אדום",
+  "refs": [
+   "ketubot/5/8"
+  ],
+  "fixed": {},
+  "main": [
+   "ketubot/5/8"
+  ],
+  "de": "In der Landschaft Edom wuchs derart schlechte Gerste, daß sie an Wert zweifach dem Weizen nachstand⁸⁷, wahrscheinlich infolge der allzu starken Sonne.",
+  "he": "בחבל אדום גדלה שעורה כה גרועה, שערכה היה נמוך כפליים מערך החיטה, כנראה מחמת השמש החזקה מדי.",
+  "note_de": "MKethub 5,8 und b 64ᵇ, j 30ᵇ₅₈. TTerum 5,7, 33₆ וסורי אדומיות lies ושעורין א׳.",
+  "note_he": "משנה כתובות ה, ח ובבלי סד ע״ב; ירושלמי ל ע״ב (שו׳ 58). תוספתא תרומות ה, ז (עמ׳ 33, שו׳ 6): וסורי אדומיות, קרא ושעורין א׳.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "89"
+  ],
+  "page": 160,
+  "note_page": 541,
+  "topic": "תוצרת הגליל ויהודה",
+  "refs": [
+   "maasrot/2/3",
+   "bava-kamma/10/9"
+  ],
+  "fixed": {},
+  "main": [
+   "maasrot/2/3",
+   "bava-kamma/10/9"
+  ],
+  "de": "Am meisten wird die Fruchtbarkeit der Gegend des Genesaretsees gepriesen, doch auch die ganz Galiläas, dessen Erzeugnisse nach Judäa ausgeführt wurden, wie umgekehrt auch Judäa manches in Überfluß hatte. Das Ašer genannte Gebiet ist ungefähr mit Galiläa gleich; es war reich an Öl, während Zebulon sich ob seines Landes zu beklagen hatte⁸⁹.",
+  "he": "יותר מכול משבחים את פוריות אזור ים כינרת, אך גם את זו של הגליל כולו, שתוצרתו הובאה ליהודה, כשם שלהפך היו גם ביהודה דברים אחדים בשפע. האזור הקרוי אשר זהה בערך לגליל; הוא היה עשיר בשמן, ואילו זבולון היה לו להתלונן על ארצו.",
+  "note_de": "[…] MMaʿas 2,3 המעלה פירות מן הגליל ליהודה, doch muß nach MBḳ 10,9 (b 118ᵇ) bemerkt werden, daß sich Judäa in Schafwolle, Galiläa in Flachs (S. 139), die Ebene Šaron in Kälbern (vgl. A. 64) auszeichnete. […]",
+  "note_he": "[…] משנה מעשרות ב, ג: המעלה פירות מן הגליל ליהודה; אך יש להעיר על פי משנה בבא קמא י, ט (בבלי קיח ע״ב) שיהודה הצטיינה בצמר כבשים, הגליל בפשתן (עמ׳ 139), ומישור השרון בעגלים (השווה הערה 64). […]",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "91"
+  ],
+  "page": 160,
+  "note_page": 542,
+  "topic": "אוג, חומץ וכוסבר ביהודה",
+  "refs": [
+   "demai/1/1"
+  ],
+  "fixed": {},
+  "main": [
+   "demai/1/1"
+  ],
+  "de": "Gewisse Bodenerzeugnisse waren in Judäa geachtet, in Galiläa gering geschätzt; bei andern verhält es sich umgekehrt⁹¹.",
+  "he": "יבולים מסוימים היו חשובים ביהודה ומזולזלים בגליל, ובאחרים הדבר להפך.",
+  "note_de": "MDemai 1,1 וביהודה האוג והחומץ והכוסבר, s. j 21ᵈ₅ in Beantwortung der Frage, worin denn Judäa sich von Galiläa unterscheide, die zu diesem Zwecke angeführten Sprüche aus dem Volksmunde. „Weinessig“ wird daselbst weiter ausgeführt; […]",
+  "note_he": "משנה דמאי א, א: וביהודה האוג והחומץ והכוסבר; ראה ירושלמי כא ע״ד (שו׳ 5), את פתגמי העם המובאים שם בתשובה לשאלה במה נבדלת יהודה מן הגליל. עניין ״חומץ יין״ מורחב שם; […]",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "94"
+  ],
+  "page": 160,
+  "note_page": 542,
+  "topic": "רימוני בדן, חצירי גבע ואגוזי פרך",
+  "refs": [
+   "kelim/17/5",
+   "orlah/3/7"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/17/5",
+   "orlah/3/7"
+  ],
+  "de": "[…] von den Granaten in Bidân, dem Lauch (חציר) in Gebaʿ, den Nüssen und Mandeln in Perekh⁹⁴, […]",
+  "he": "[…] על הרימונים בבידאן, על הכרישה (חציר) בגבע, על האגוזים והשקדים בפרך, […]",
+  "note_de": "MKelim 17,5, TBm 6,10, 585₂₂; s. I. LÖW, Pfl. S. 226 f. — אגוזי פרך MʿOrla 3,7; j 63ᵇ₄ שקידי פרך. Alles auch Bar bBeza 3ᵇ.",
+  "note_he": "משנה כלים יז, ה; תוספתא [כלים] בבא מציעא ו, י (עמ׳ 585, שו׳ 22); ראה I. LÖW, Pfl. S. 226 f. — אגוזי פרך: משנה ערלה ג, ז; ירושלמי סג ע״ב (שו׳ 4): שקידי פרך. הכול גם בברייתא בבלי ביצה ג ע״ב.",
+  "unsure": "המשפט מונה מקומות שהצטיינו בפירות מסוימים; הובא רק החלק של הערה 94. ״בידאן״ = בדן / בדאן שבמשנה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VI",
+  "notes": [
+   "97"
+  ],
+  "page": 161,
+  "note_page": 542,
+  "topic": "האיכר ועונות עבודתו",
+  "refs": [
+   "oholot/16/1",
+   "sheviit/2/1",
+   "sheviit/1/1",
+   "nedarim/8/3",
+   "nedarim/8/4",
+   "nedarim/8/5"
+  ],
+  "fixed": {},
+  "main": [
+   "oholot/16/1",
+   "sheviit/2/1",
+   "sheviit/1/1",
+   "nedarim/8/3",
+   "nedarim/8/4",
+   "nedarim/8/5"
+  ],
+  "de": "162. Der Landmann (bh. und nh. אִכָּר) wird durch jahrelange Erfahrung derart geübt (אכר אומן), daß er sich in der Natur des Bodens (ישוב, S. 160) aufs trefflichste auskennt. Ein jeder Landmann arbeitet nach eigner Theorie (תורה), kennt den Turnus der Sämereien, achtet auf die Regen- und Sonnenzeit, weiß, wann der Weizen, wann die Gerste, wann Öl und Wein zur Einsammlung reif sind, er pflügt, säet, erntet, drischt zur gegebenen Zeit und worfelt bei günstigem Winde⁹⁷.",
+  "he": "162. האיכר (בלשון המקרא ובלשון חכמים אִכָּר) נעשה מתוך ניסיון של שנים כה מיומן (אכר אומן), עד שהוא בקי להפליא בטבע הקרקע (ישוב, עמ׳ 160). כל איכר עובד לפי שיטה משלו (תורה), מכיר את מחזור הזרעונים, שם לב לעונת הגשמים ולעונת השמש, יודע מתי החיטה, מתי השעורה ומתי השמן והיין בשלים לאסיף, חורש, זורע, קוצר ודש בזמן הנכון, וזורה ברוח נוחה.",
+  "note_de": "[…] Nh. MʾOhal 16,1, א׳ אומן TBm 11,9, 395₂₁, […] Ein jeder hat seine eigene „Lehre“ (תורה MŠebiʿith 2,1; RŠ verweist auf eine weitere Ausführung in jMḳ 1 ?), vgl. יורנו Jes 28,26; ähnlich Sirach 38,26. כל זמן שהוא יפה לפרי MŠebiʿith 1,1. […] Mehrere Einzelheiten MNedar 8,3. 4. 5. bBerakh 35ᵇ אדם חורש בשעת חרישה וזורע בשעת זריעה וקוצר בשעת קצירה ודש בשעת דישה וזורה בשעת הרוח. […]",
+  "note_he": "[…] בלשון חכמים: משנה אהלות טז, א; א׳ אומן: תוספתא בבא מציעא יא, ט (עמ׳ 395, שו׳ 21) […] לכל אחד ״תורה״ משלו (תורה, משנה שביעית ב, א; ר״ש משאנץ מפנה לדיון נרחב יותר בירושלמי מועד קטן פ״א ?), השווה יורנו, ישעיהו כח, כו; ובדומה לזה בן סירא לח, כו. כל זמן שהוא יפה לפרי: משנה שביעית א, א. […] פרטים אחדים: משנה נדרים ח, ג, ד, ה. בבלי ברכות לה ע״ב: אדם חורש בשעת חרישה וזורע בשעת זריעה וקוצר בשעת קצירה ודש בשעת דישה וזורה בשעת הרוח. […]",
+  "unsure": "סימן השאלה אחרי ״jMḳ 1״ הוא של Krauss."
+ }
+]

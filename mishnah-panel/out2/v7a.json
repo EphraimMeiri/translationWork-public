@@ -1,0 +1,1180 @@
+[
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "2"
+  ],
+  "page": 249,
+  "note_page": 620,
+  "topic": "אהבת המלאכה",
+  "refs": [
+   "avot/1/10"
+  ],
+  "fixed": {},
+  "main": [
+   "avot/1/10"
+  ],
+  "de": "Gleich eindringlich mahnt ein alter Rabbi: „Liebe die Arbeit (מלאכה) und hasse die Meisterschaft (רבנות) und strebe nicht nach Herrschaft (רשות).“",
+  "he": "באותה נמרצות מזהיר חכם קדום: ״אהב את העבודה (מלאכה) ושנא את האדנות (רבנות) ואל תשאף לשלטון (רשות)״.",
+  "note_de": "MʾAboth 1,10. Zu רבנות s. L 4,417, doch ist es nicht ausgeschlossen, daß in der Arbeit, die von einem Meister (רב) geleitet wird, רבנות Meisterschaft bedeutet.",
+  "note_he": "משנה אבות א, י. על רבנות ראו L 4,417, אך אין להוציא מכלל אפשרות שבעבודה המתנהלת בידי אומן ראשי (רב), פירוש רבנות הוא מעמד האומן הראשי.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "4"
+  ],
+  "page": 249,
+  "note_page": 620,
+  "topic": "אכילת פועלים",
+  "refs": [
+   "bava-metzia/7/1",
+   "bava-metzia/7/8"
+  ],
+  "fixed": {},
+  "main": [
+   "bava-metzia/7/8"
+  ],
+  "de": "Umgekehrt erblickt man den Wert der Arbeit darin, daß der auf dem Felde beschäftigte Arbeiter ruhig von den Feldfrüchten des Arbeitgebers essen darf (S. 205), ohne einen Raub zu begehen; durfte doch selbst dem Dreschtiere kein Maulkorb angelegt werden (S. 191).",
+  "he": "ולהפך, את ערכה של העבודה רואים בכך שהפועל העובד בשדה רשאי לאכול במנוחה מפירות השדה של המעביד (עמ׳ 205) בלי שיעבור על גזל; הרי אפילו לבהמת הדיש אסור היה לשים מחסום (עמ׳ 191).",
+  "note_de": "MBm 7,1, b 91b mehrereres. M ib. 7,8 הלכות מדינה opp. מן התורה.",
+  "note_he": "משנה בבא מציעא ז, א; בבלי צא ע״ב, כמה דברים. משנה שם ז, ח: הלכות מדינה, בניגוד ל־מן התורה.",
+  "unsure": "משנה ז, א עוסקת בשעות העבודה ובמזונות שבעל הבית נותן לפועלים; אכילת הפועל מפירות השדה מפורשת במשניות ז, ב ואילך. ייתכן שכיוון לתחילת הפרק כולו."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "6"
+  ],
+  "page": 249,
+  "note_page": 620,
+  "topic": "פרנסה מן העבודה",
+  "refs": [
+   "kiddushin/4/14"
+  ],
+  "fixed": {},
+  "main": [
+   "kiddushin/4/14"
+  ],
+  "de": "Namentlich wurde gefordert, daß der Lebensunterhalt (פרנסה, מזונות) nur durch Arbeit gewonnen werde, daß also weder die Gelehrsamkeit die Quelle des Broterwerbes sei, noch die Armenkasse in Anspruch genommen werde (vgl. Bd. I, S. 246).",
+  "he": "במיוחד נדרש שהמחיה (פרנסה, מזונות) תושג בעבודה בלבד, כלומר שלא תהיה התורה מקור הפרנסה ושלא ייזקקו לקופת הצדקה (השוו כרך א, עמ׳ 246).",
+  "note_de": "MḲidd 4 E., j E., b 82ab, T 5,15, 343 13 das Wild ernährt sich ohne Plage (שלא בצער), und das sollte auch dem Menschen vergönnt sein, doch hat es sich der Mensch durch seine Schuld verwirkt.",
+  "note_he": "משנה קידושין סוף פרק ד, ירושלמי סוף הפרק, בבלי פב ע״א–ע״ב, תוספתא ה, טו, עמ׳ 343 שו׳ 13: חיות הבר מתפרנסות בלא צער (שלא בצער), וכך ראוי היה שיינתן גם לאדם, אלא שהאדם הפסיד זאת באשמתו.",
+  "unsure": "בהערה נדפס Menach, טעות דפוס במקום Mensch (אדם)."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "12"
+  ],
+  "page": 250,
+  "note_page": 620,
+  "topic": "מעשה ידיים",
+  "refs": [
+   "sukkah/5/4"
+  ],
+  "fixed": {},
+  "main": [],
+  "de": "Die so sehr verherrlichte Arbeit wird zuweilen näher als Handwerk bezeichnet, z. B. in dem Satze, der Segen ruhe nur auf dem Handwerke (מעשה ידים).",
+  "he": "העבודה, שכה הפליגו בשבחה, מוגדרת לעתים ביתר דיוק כמלאכת יד, למשל במאמר שהברכה שורה רק על מעשה ידי אדם (מעשה ידים).",
+  "note_de": "„Händewerk“ ist hier Landwirschaft, die von Gewerbe nicht unterschieden wird. […] Vgl. אנשי מעשה MSukka 5,4 und A. 4.",
+  "note_he": "״מעשה ידיים״ כאן הוא חקלאות, שאינה מובחנת ממלאכה. […] השוו אנשי מעשה, משנה סוכה ה, ד, והערה 4.",
+  "unsure": "המשנה מובאת להשוואה בלבד, בשל הצירוף ״אנשי מעשה״; הקטע אינו מפרש אותה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "14"
+  ],
+  "page": 250,
+  "note_page": 621,
+  "topic": "תורה ודרך ארץ",
+  "refs": [
+   "avot/3/17",
+   "avot/4/10"
+  ],
+  "fixed": {},
+  "main": [
+   "avot/3/17",
+   "avot/4/10"
+  ],
+  "de": "Die Arbeit bildet die praktische Seite im menschlichen Leben und heißt gegenüber dem Thorastudium, als der theoretischen Seite, „der Erdenlauf“ (דרך ארץ). Die unbegrenzte Hingabe der Wortführer unserer Zeit an das Thorastudium hinderte sie nicht, der broterwerbenden Arbeit einen großen Wert zuzuschreiben.",
+  "he": "העבודה היא הצד המעשי שבחיי האדם, ולעומת תלמוד תורה, שהוא הצד העיוני, היא נקראת ״מהלך העולם״ (דרך ארץ). מסירותם הבלתי מוגבלת של ראשי המדברים בתקופתנו לתלמוד תורה לא מנעה מהם לייחס ערך רב לעבודה המפרנסת.",
+  "note_de": "MʾAboth 3,17 אם אין דרך ארץ אין תורה. Doch ib. 4,10 הוה ממעט בעסק.",
+  "note_he": "משנה אבות ג, יז: אם אין דרך ארץ אין תורה. אולם שם ד, י: הוה ממעט בעסק.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "22"
+  ],
+  "page": 251,
+  "note_page": 621,
+  "topic": "בעלי אומניות ומביאי ביכורים",
+  "refs": [
+   "bikkurim/3/3"
+  ],
+  "fixed": {},
+  "main": [
+   "bikkurim/3/3"
+  ],
+  "de": "Den mit den Erstlingsopfern im festlichen Zuge nach Jerusalem Pilgernden gingen die Statthalter, Fürsten und Tempelbeamten entgegen, und selbst die Gewerbetreibenden (בעלי אומניות), die doch ihre Zeit so sehr brauchten, machten Pause und standen vor ihnen auf. Dagegen brauchten sie inmitten der Arbeit vor den Gelehrten nicht aufzustehen, wozu sonst ein jeder verhalten war, denn eine Störung (בִּטּוּל) in der Arbeit konnte und durfte von ihnen nicht gefordert werden.",
+  "he": "לקראת עולי הרגל שעלו לירושלים עם הביכורים בתהלוכה חגיגית יצאו הנציבים, השרים ופקידי המקדש, ואפילו בעלי המלאכה (בעלי אומניות), שזמנם היה כה יקר להם, הפסיקו ממלאכתם ועמדו מפניהם. לעומת זאת לא היו חייבים לעמוד בשעת מלאכתם מפני תלמידי חכמים, דבר שכל אדם אחר נתחייב בו, שכן לא היה אפשר ולא היה מותר לדרוש מהם ביטול (בִּטּוּל) מלאכה.",
+  "note_de": "MBikk 3,3 s. bḲidd 33a, wonach קימה und הידור nur gefordert werden ohne ביטול und חסרון כיס, ferner ib. אין בעלי אומניות רשאין לעמוד מפני תלמידי חכמים בשעה שעוסקין במלאכתם, wo רשאין gegen Tosafoth wörtlich zu nehmen ist.",
+  "note_he": "משנה ביכורים ג, ג; ראו בבלי קידושין לג ע״א, ולפיו קימה והידור נדרשים רק כשאין בהם ביטול וחסרון כיס, ועוד שם: אין בעלי אומניות רשאין לעמוד מפני תלמידי חכמים בשעה שעוסקין במלאכתם, ואת רשאין יש להבין שם כפשוטו, שלא כתוספות.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "23"
+  ],
+  "page": 251,
+  "note_page": 621,
+  "topic": "קריאת שמע ותפילה של אומנים",
+  "refs": [
+   "berakhot/2/4"
+  ],
+  "fixed": {},
+  "main": [
+   "berakhot/2/4"
+  ],
+  "de": "So wurde auf Arbeiter und Gewerbetreibende auch in der Erfüllung sonstiger religiöser Pflichten, z. B. wenn sie ihre Arbeit zur anberaumten Gebetstunde unterbrechen sollen, Rücksicht genommen; dies jedoch nur, wenn die Arbeit tatsächlich im Gange ist, nicht aber, wenn die Arbeit ruht (בטל), eine Bemerkung, die uns nebenbei verrät, daß man begreiflicherweise nicht den ganzen Tag fortarbeitete, sondern Pausen eintreten ließ (vgl. S. 103).",
+  "he": "כך התחשבו בפועלים ובבעלי מלאכה גם בקיום חובות דתיות אחרות, למשל כשעליהם להפסיק ממלאכתם בשעה הקבועה לתפילה; אולם זאת רק כשהמלאכה נעשית בפועל, ולא כשהיא מופסקת (בטל), הערה המגלה לנו אגב אורחא שמטבע הדברים לא עבדו ברצף כל היום, אלא עשו הפסקות (השוו עמ׳ 103).",
+  "note_de": "MBerakh 2,4, Bar b 16a Details.",
+  "note_he": "משנה ברכות ב, ד; ברייתא בבבלי טז ע״א, פרטים.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "28"
+  ],
+  "page": 253,
+  "note_page": 621,
+  "topic": "אומנות נקייה וקלה",
+  "refs": [
+   "kiddushin/4/14",
+   "ketubot/7/10"
+  ],
+  "fixed": {},
+  "main": [
+   "kiddushin/4/14",
+   "ketubot/7/10"
+  ],
+  "de": "Ein reinliches und leichtes Gewerbe (אומנות נקיה וקלה), als dessen Typen die Kunststickerei und die Perlenbohrerei gelten können und das demzufolge auch den Lebensunterhalt schön und leicht macht, ist einem schmutzigen und schweren Gewerbe vorzuziehen. Als verächtliches Gewerbe galt dasjenige des Esel- und Kameltreibers, des Töpfers, des Schiffers, des Hirten und des Krämers, weil es sich auf Raub (d. i. auf Betrug) richtet; schlimmer daran sind der Bader oder der Chirurg, der Badediener und der Gerber, die ein schmutziges Gewerbe betreiben; dem armen Gerber, wie auch dem Erzbergarbeiter und dem Hundekotsammler haftet noch außerdem auch körperlich der Geruch seines Gewerbes an, so daß ihn selbst die eigne Frau für abstoßend hält (vgl. S. 31). Die Welt braucht sowohl den Gerber als den Parfümhändler (Bd. I, S. 242); wohl dem, dessen Los es ist, Parfümhändler zu sein, und wehe dem, dessen Los es ist, Gerber zu sein! Eine Schlußbetrachtung, die in unsren Quellen zu erwarten war, meint jedoch, das beste Handwerk sei die Thora.",
+  "he": "אומנות נקייה וקלה (אומנות נקיה וקלה), שכדוגמאות לה אפשר לראות את הרקמה האמנותית ואת קידוח הפנינים, ואשר ממילא עושה גם את הפרנסה נאה וקלה, עדיפה על אומנות מלוכלכת וקשה. אומנות בזויה נחשבה זו של החמר והגמל, היוצר, הספן, הרועה והחנווני, משום שהיא מכוונת לגזל (כלומר לרמאות); גרוע מהם מצבם של הספר או המנתח, הבלן והבורסקי, העוסקים באומנות מלוכלכת; בבורסקי המסכן, וכמוהו גם בכורה המתכת ובמלקט צואת הכלבים, דבק נוסף על כך ריח אומנותו אף בגופו, עד שאפילו אשתו שלו מוצאת אותו מאוס (השוו עמ׳ 31). העולם זקוק הן לבורסקי הן לבשם (כרך א, עמ׳ 242); אשרי מי שבחלקו נפל להיות בשם, ואוי למי שבחלקו נפל להיות בורסקי! ואולם דברי הסיכום, כפי שהיה אפשר לצפות במקורותינו, אומרים שהאומנות הטובה ביותר היא התורה.",
+  "note_de": "אומנות נקיה וקלה MḲidd 4 E. (b 82a); in j 66d 5 אומנות קטנה. […] In dem Satze, das beste Gewerbe sei die Thora, das von Delitzsch aus jḲidd 66d (nicht 66b) zitiert wird, erblickt Delitzsch mit Unrecht einen pharisäischen Gelehrtenstolz, s. auch in Riehms Wb s. v. Handwerke, und gleichwohl ist die Quelle Sirach 38,24 (auch hebr., s. ed. Smend p. 36). In T 5,14, 343 8 zu כל שעיסקן עם הנשים noch סדרין und חייטין; in j 66c 28 קרר und קדר. MKethub 7,10 מקמץ, צורף נחשת und בורסי, vgl. bChag 4a 7b.",
+  "note_he": "אומנות נקיה וקלה: משנה קידושין סוף פרק ד (בבלי פב ע״א); בירושלמי סו ע״ד שו׳ 5: אומנות קטנה. […] במאמר שהאומנות הטובה ביותר היא התורה, המובא אצל Delitzsch מתוך ירושלמי קידושין סו ע״ד (ולא סו ע״ב), רואה Delitzsch שלא בצדק גאוות למדנים פרושית, ראו גם Riehms Wb, ערך Handwerke; ואף על פי כן המקור הוא בן סירא לח, כד (גם בעברית, ראו מהדורת Smend עמ׳ 36). בתוספתא ה, יד, עמ׳ 343 שו׳ 8, נוספו על כל שעיסקן עם הנשים גם סדרין וחייטין; בירושלמי סו ע״ג שו׳ 28 קרר וקדר. משנה כתובות ז, י: מקמץ, צורף נחשת ובורסי, השוו בבלי חגיגה ד ע״א, ז ע״ב.",
+  "unsure": "״היוצר״ אינו נזכר בנוסח משנת קידושין שבידינו (שם: חמר, גמל, ספר, ספן, רועה, חנווני); השוו קדר בירושלמי שבהערה. במשנת כתובות שלפנינו: ״המצרף נחשת״."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "36",
+   "38"
+  ],
+  "page": 254,
+  "note_page": 622,
+  "topic": "חכמים בעלי מלאכה",
+  "refs": [
+   "shekalim/5/1",
+   "beitzah/3/8"
+  ],
+  "fixed": {},
+  "main": [
+   "shekalim/5/1",
+   "beitzah/3/8"
+  ],
+  "de": "In der Tat finden wir die namhaftesten Gelehrten gerade in höchst untergeordneten Berufen und nur selten in höheren Gewerben. Hillel war Holzhauer, Jochanan ben Zakkai Geschäftsmann, Abba Chilkija Taglöhner, Nechunja Zisternengräber, Hyrkanos Ackerbauer, Josua ben Chananja Schmied, Abba Saul Totengräber, früher Weinhändler […].",
+  "he": "אכן אנו מוצאים את גדולי החכמים דווקא במקצועות נחותים ביותר, ורק לעתים רחוקות באומנויות נכבדות יותר. הלל היה חוטב עצים, יוחנן בן זכאי איש עסקים, אבא חלקיה שכיר יום, נחוניה חופר בורות, הורקנוס עובד אדמה, יהושע בן חנניה נפח, אבא שאול קברן, ולפני כן סוחר יין […].",
+  "note_de": "36: So ist es auch ein „Frommer“ (חסיד), der für die Reisenden Zisternen, Gruben und Höhlen grub, jDemai 1,3, 22a 32, jŠeḳal 5,2, 48d 36, bBḳ 50a, bJebam 121b. Vgl. נחוניה חופר שיחין MŠeḳal 5,1 (nach Graetz in MGWJ 34,204 hatte er für Bäder im Heiligtum zu sorgen, vgl. שיח Bd. I, S. 213). — 38: Den Abba Saul ben Batnith, der Weinhändler war (MBeza 3,8), hält man allgemein für eine andre Person (vgl. Bacher, Tann. 1² 50 A. 2, JE 11,78), doch läßt sich das bestreiten.",
+  "note_he": "36: כך גם ״חסיד״ (חסיד) הוא שחפר בורות, שיחין ומערות לעוברי דרכים, ירושלמי דמאי א, ג, כב ע״א שו׳ 32; ירושלמי שקלים ה, ב, מח ע״ד שו׳ 36; בבלי בבא קמא נ ע״א; בבלי יבמות קכא ע״ב. השוו נחוניה חופר שיחין, משנה שקלים ה, א (לדעת Graetz, MGWJ 34,204, היה ממונה על המרחצאות במקדש, השוו שיח, כרך א, עמ׳ 213). — 38: את אבא שאול בן בטנית, שהיה סוחר יין (משנה ביצה ג, ח), מקובל לראות כאדם אחר (השוו Bacher, Tann. 1² 50 הערה 2, JE 11,78), אך אפשר לחלוק על כך.",
+  "unsure": "המשנה בביצה אומרת רק ש״היה ממלא מדותיו״ מערב יום טוב ונותנן ללקוחות, ואינה מזכירה יין במפורש. המשפט בגוף הספר נמשך ברשימת חכמים נוספים, וקוצר כאן."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "47"
+  ],
+  "page": 254,
+  "note_page": 623,
+  "topic": "לימוד אומנות מאב לבן",
+  "refs": [
+   "kiddushin/4/14"
+  ],
+  "fixed": {},
+  "main": [
+   "kiddushin/4/14"
+  ],
+  "de": "Wir hatten bereits die Angabe, daß der Vater dem Sohn ein Handwerk, wohl sein Handwerk, beibrachte (לִמֵּד), und sahen auch, daß den Söhnen der Beruf der Eltern zuweilen mißliebig war; daraus folgt, daß die Beschäftigung des Vaters sich gewöhnlich auf den Sohn übertrug. Dasselbe folgt aus der Redensart: Zimmermann (נגר) und Zimmermannssohn (vgl. biblisch Prophet und Prophetensohn). So sehen wir gerade in jenem sprichwörtlichen Beruf Jesus und seinen Vater als Zimmerleute; Mutter und Tochter sind Hebammen (S. 5), der Arzt überträgt seine Kunst auf seinen Sohn.",
+  "he": "כבר מצאנו שהאב לימד את בנו (לִמֵּד) אומנות, ומסתבר שאת אומנותו שלו, וראינו גם שמקצוע ההורים היה לפעמים שנוא על הבנים; מכאן שעיסוקו של האב עבר בדרך כלל אל הבן. כך עולה גם מן הביטוי: נגר (נגר) ובן נגר (השוו במקרא נביא ובן נביא). וכך אנו רואים דווקא במקצוע זה שהיה למשל את ישו ואת אביו נגרים; אם ובת הן מיילדות (עמ׳ 5), והרופא מנחיל את אומנותו לבנו.",
+  "note_de": "Mišna und bḲidd 82ab. jGitt 5,8, 47b 45 באילין דיהבון בניהון לאומנותא. Zu נגר ובר נגר s. L 3,338; vgl. dazu נפחא בר נפחא A. 37. רופא folgt aus jRh 1,57b 29.",
+  "note_he": "משנה ובבלי קידושין פב ע״א–ע״ב. ירושלמי גיטין ה, ח, מז ע״ב שו׳ 45: באילין דיהבון בניהון לאומנותא. על נגר ובר נגר ראו L 3,338; השוו נפחא בר נפחא, הערה 37. רופא: עולה מירושלמי ראש השנה א, נז ע״ב שו׳ 29.",
+  "unsure": "המשנה מצוינת בלי מספר (״Mišna״); לפי הדף שבבבלי הכוונה למשנה קידושין ד, יד."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "48"
+  ],
+  "page": 254,
+  "note_page": 623,
+  "topic": "משפחות אומנים במקדש",
+  "refs": [
+   "yoma/3/11",
+   "shekalim/5/1"
+  ],
+  "fixed": {},
+  "main": [
+   "yoma/3/11",
+   "shekalim/5/1"
+  ],
+  "de": "In Jerusalem gab es ganze Geschlechter, in denen sich dieselbe Kunstfertigkeit erblich fortsetzte, z. B. die Bereitung des Räucherwerks (Bd. I, S. 241).",
+  "he": "בירושלים היו משפחות שלמות שבהן עברה אותה מיומנות בירושה, למשל הכנת הקטורת (כרך א, עמ׳ 241).",
+  "note_de": "MJoma 3,11, T 2,6, 184 12, MŠeḳal 5,1, T 2,6, 175 25, jJoma 41a b 38a. Erwähnt sei auch בן קטין bTamid 28b, bZebach 28b der Verfertiger eines Maschinenwerkes des Wasserbeckens im Heiligtum (K 2, 170b). Gewisse Kunstfertigkeiten blieben auch in Griechenland in manchen Familien erblich, s. Büchsenschütz a. a. O. S. 330.",
+  "note_he": "משנה יומא ג, יא; תוספתא ב, ו, עמ׳ 184 שו׳ 12; משנה שקלים ה, א; תוספתא ב, ו, עמ׳ 175 שו׳ 25; ירושלמי יומא מא ע״א; בבלי לח ע״א. ראוי להזכיר גם את בן קטין, בבלי תמיד כח ע״ב, בבלי זבחים כח ע״ב, עושה המנגנון של הכיור במקדש (K 2, 170b). מיומנויות מסוימות עברו בירושה במשפחות אחדות גם ביוון, ראו Büchsenschütz, שם, עמ׳ 330.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "54"
+  ],
+  "page": 255,
+  "note_page": 624,
+  "topic": "רב ותלמיד באומנות",
+  "refs": [
+   "bava-metzia/2/11"
+  ],
+  "fixed": {},
+  "main": [],
+  "de": "War ein andrer Beruf zu erwählen, was wieder vom Vater ausging, oder in den zahlreichen vom Leben gezeitigten Fällen, in denen, wie angedeutet wurde, der Vater bestimmend nicht eingreifen konnte, ging der angehende Gewerksmann zu einem fremden Mann in die Lehre, zu einem Meister (רב), dessen Schüler (תלמיד) er nun wurde.",
+  "he": "כשהיה צורך לבחור מקצוע אחר, בחירה שגם היא באה מן האב, או במקרים הרבים שהחיים מזמנים, שבהם, כפי שנרמז, לא היה האב יכול להתערב ולהכריע, הלך האומן לעתיד ללמוד אצל אדם זר, אצל רב־אומן (רב), ונעשה מעתה תלמידו (תלמיד).",
+  "note_de": "MBm 2 E. (b 33a) רבו שלמדו חכמה auszuschließen רבו שלמדו אומנות, wie richtig in TBm 2,30, 375 22, wogegen b allerlei hineinträgt. Vgl. THoraj 2,5, 476 6. Nebst למד, אלף und גמר auch der Ausdruck אִמֵּן את יד bSabb 103a, jTerum 1,40bc.",
+  "note_he": "משנה בבא מציעא סוף פרק ב (בבלי לג ע״א): רבו שלמדו חכמה בא להוציא את רבו שלמדו אומנות, כמפורש כראוי בתוספתא בבא מציעא ב, ל, עמ׳ 375 שו׳ 22, ואילו הבבלי מכניס בה עניינים שונים. השוו תוספתא הוריות ב, ה, עמ׳ 476 שו׳ 6. מלבד למד, אלף וגמר מצוי גם הביטוי אִמֵּן את יד, בבלי שבת קג ע״א, ירושלמי תרומות א, מ ע״ב–ע״ג.",
+  "unsure": "המשפט בגוף הספר עוסק בלימוד אומנות; המשנה עצמה עוסקת ברב שלימד חכמה, והקשר ביניהם הוא רק מה שההערה אומרת. ביאור המשנה נמצא אפוא בהערה. המשפט מתחיל בעמ׳ 255 ומסתיים בעמ׳ 256."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "63"
+  ],
+  "page": 257,
+  "note_page": 624,
+  "topic": "כלי אומנות",
+  "refs": [
+   "moed-katan/2/4"
+  ],
+  "fixed": {},
+  "main": [
+   "moed-katan/2/4"
+  ],
+  "de": "„Der Handwerker mit seinem Werkzeug“ (אומן וכלי אומנותו) ist eine stehende Redensart. Gewiß erschienen die Handwerker auf der Straße vielfach in ihrer vollen Ausrüstung, schon darum, weil zur Ausführung der bestellten Arbeit im Hause des Auftraggebers die Werkzeuge in einem Bündel (חבילה) hingetragen werden mußten […].",
+  "he": "״האומן וכלי מלאכתו״ (אומן וכלי אומנותו) הוא ביטוי קבוע. ודאי הופיעו האומנים ברחוב לא פעם במלוא ציודם, ולו רק משום שלביצוע העבודה שהוזמנה בביתו של המזמין היה צריך לשאת לשם את הכלים בצרור (חבילה) […].",
+  "note_de": "כלי אומנותו bKethub 24b. אומן וכלי אומנותו בידו ʾAboth RN α c. 22 β c. 31 p. 67. MMḳ 2 E. (b 13a) אין מביאין כלים מבית האומן.",
+  "note_he": "כלי אומנותו: בבלי כתובות כד ע״ב. אומן וכלי אומנותו בידו: אבות דרבי נתן נו״א פרק כב, נו״ב פרק לא, עמ׳ 67. משנה מועד קטן סוף פרק ב (בבלי יג ע״א): אין מביאין כלים מבית האומן.",
+  "unsure": "הלשון המצוטטת נמצאת במשנה ב, ד. במשנה הכוונה לכלים שנמצאים בבית האומן ואין מביאים אותם במועד, ולא בהכרח לכלי מלאכתו של האומן."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "65"
+  ],
+  "page": 257,
+  "note_page": 624,
+  "topic": "מעשה אומן ומעשה הדיוט",
+  "refs": [
+   "moed-katan/1/10"
+  ],
+  "fixed": {},
+  "main": [
+   "moed-katan/1/10"
+  ],
+  "de": "Die Technik der Arbeit richtete sich natürlich nach der Art der Arbeit; im allgemeinen hatte jeder Künstler seinen eignen künstlerischen „Weg“ (דרך אומנות), der sich von dem Verfahren des Laien (הדיוט) merklich abhob.",
+  "he": "דרך ביצועה של העבודה נקבעה כמובן לפי סוג העבודה; ככלל הייתה לכל אומן ״דרך״ אומנותית משלו (דרך אומנות), שנבדלה בבירור מדרך עבודתו של ההדיוט (הדיוט).",
+  "note_de": "MMḳ 1,10 (b 11a). Vgl. אומנות opp. מיני מדינה bPesach 42b.",
+  "note_he": "משנה מועד קטן א, י (בבלי יא ע״א). השוו אומנות בניגוד ל־מיני מדינה, בבלי פסחים מב ע״ב.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "74"
+  ],
+  "page": 258,
+  "note_page": 625,
+  "topic": "חמור של נפחים, אימום",
+  "refs": [
+   "kelim/24/3"
+  ],
+  "fixed": {
+   "kelim/24/3": "kelim/14/3"
+  },
+  "main": [
+   "kelim/14/3"
+  ],
+  "de": "Die meisten Arbeiter haben einen Arbeitsstuhl, der מטה „Bank“ heißt — bei den in Tarsiermanier arbeitenden Webern war eine zerlegbare Bank im Gebrauche (vgl. Bd. I, S. 66) — und dem bei dem Zimmermann ein „Bock“ (w. u.) entspricht. Schuhwaren (das. S. 177) und Mützen werden über eine Form oder einen Leisten (אִמּוּם arab. […]) geschlagen […].",
+  "he": "לרוב הפועלים יש מושב עבודה הנקרא מטה, ״ספסל״ — אצל האורגים בשיטת הטרסיים היה בשימוש ספסל מתפרק (השוו כרך א, עמ׳ 66) — ואצל הנגר מקביל לו ״חמור״ (ראו להלן). מנעלים (שם, עמ׳ 177) וכובעים נמתחים על תבנית או אימום (אִמּוּם […]) […].",
+  "note_de": "Zu מטה im Texte vgl. חמור של נפחין MKel 24,3 nach RN 3,433 (ebenso RŠ, ohne RN zu nennen, anders Maim. arab. אלקרב, ein Gestell, auf dem man die gebogenen Ränder der Erzgeschirre hämmert. Vgl. Bl. 2,191). אמום Stellen bei RN 1,119 = דפוס, arab. קאלב (Tanchum Jeruš. bei Bacher S. 90 קלב), forma, Leisten […].",
+  "note_he": "על מטה שבפנים השוו חמור של נפחין, משנה כלים כד, ג, לפי הערוך 3,433 (וכן ר״ש משאנץ, בלי להזכיר את הערוך; ואחרת הרמב״ם, בערבית אלקרב: כן שעליו מרקעים בפטיש את השוליים הכפופים של כלי מתכת. השוו Blümner 2,191). אמום: מקומות בערוך 1,119 = דפוס, בערבית קאלב (תנחום הירושלמי אצל Bacher עמ׳ 90: קלב), forma, אימום […].",
+  "unsure": "נדפס MKel 24,3, אך ״חמור של נפחין״ הוא במשנה כלים יד, ג. המשפט מתחיל בעמ׳ 258 ונמשך בעמ׳ 259."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "76"
+  ],
+  "page": 259,
+  "note_page": 625,
+  "topic": "עורות בעל הבית",
+  "refs": [
+   "kelim/26/8"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/26/8"
+  ],
+  "de": "In jeder Bauernwirtschaft mußten durch Schlachten und Verenden von Haustieren oder durch Erjagen von Feldtieren recht viel Häute sich vorfinden (עורות בעל הבית); sie waren auch ohne jede Bearbeitung zu Decken, Eßtischen und Lagern geeignet.",
+  "he": "בכל משק איכרים הצטברו בהכרח עורות רבים, משחיטה ומנבלות של בהמות הבית או מציד של חיות השדה (עורות בעל הבית); הם היו ראויים, גם בלא כל עיבוד, לשמש כיסויים, שולחנות אכילה ומצעים.",
+  "note_de": "MKel 26,8 עורות בעל הבית s. RŠ und Maim. Daß dort Leder des Diebes und des Räubers erwähnt wird, zeigt, daß das Fell etwas Geachtetes war.",
+  "note_he": "משנה כלים כו, ח: עורות בעל הבית, ראו ר״ש משאנץ והרמב״ם. העובדה שנזכרים שם עורות של גנב ושל גזלן מלמדת שהעור היה דבר בעל ערך.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "77",
+   "78"
+  ],
+  "page": 259,
+  "note_page": 625,
+  "topic": "עבדן, בורסי",
+  "refs": [
+   "kelim/26/5",
+   "kelim/15/1",
+   "shabbat/1/8",
+   "shabbat/7/2"
+  ],
+  "fixed": {},
+  "main": [
+   "shabbat/1/8",
+   "kelim/15/1",
+   "shabbat/7/2"
+  ],
+  "de": "Aber in der vorgeschrittenen jüdischen Gesellschaft blieb es nicht bei der häuslichen Verwendung, sondern die meisten Felle kamen in die Hand des Gerbers (עובדן von עבד = arbeiten als Terminus der Lederbearbeitung, vgl. θεραπεύειν soviel wie βύρσας ἐργάζεσθαι, μαλάττειν), der mit einem griechischen Ausdrucke בורסי = βυρσεύς hieß. Gewöhnlich ließ der Landwirt bei ihm die Felle in eigner Regie ausarbeiten, und nur weniges übernahm der Gerber selbst zum Wiederverkauf.",
+  "he": "אולם בחברה היהודית המפותחת לא הסתפקו בשימוש ביתי, אלא רוב העורות הגיעו לידי הבורסקי (עובדן, מן עבד = לעבוד, כמונח לעיבוד עור, השוו θεραπεύειν שפירושו כ־βύρσας ἐργάζεσθαι, μαλάττειν), שנקרא בשם יווני בורסי = βυρσεύς. בדרך כלל נתן בעל המשק לעבד אצלו את העורות על חשבונו שלו, ורק מעט קיבל הבורסקי לעצמו כדי למכור.",
+  "note_de": "77: עובדן Nominalform פועלן […] MKel 26,5; 15,1; MSabb 1,8; 7,2; Bar b 49b עורות בין עבודין בין שאין עבודין, vgl. ib. 79a. Aus MSabb 1,8 אין נותנין כו׳ (vgl. כובס ib.) geht hervor, daß der Landwirt die Felle in eigner Regie ausarbeiten ließ, doch arbeitete der Gerber gewiß auch in selbständiger Unternehmung zum Weiterverkauf; b 49b wird er אומן genannt. בורסי Lwr 2,146. Mussafia: Was in Mišna עבדן, ist in Gemara בורסי coriarius. — 78: Siehe vorige A. Verkauf folgt aus ʾAboth RN α c. 11 חנותו של בורסי […].",
+  "note_he": "77: עובדן, צורת השם פועלן […] משנה כלים כו, ה; טו, א; משנה שבת א, ח; ז, ב; ברייתא בבבלי מט ע״ב: עורות בין עבודין בין שאין עבודין, השוו שם עט ע״א. ממשנה שבת א, ח, אין נותנין כו׳ (השוו כובס שם), עולה שבעל המשק נתן לעבד את העורות על חשבונו שלו, אך ודאי עבד הבורסקי גם כעסק עצמאי, לשם מכירה; בבבלי מט ע״ב הוא נקרא אומן. בורסי: Lwr 2,146. מוספיא: מה שבמשנה הוא עבדן, בגמרא הוא בורסי, coriarius. — 78: ראו ההערה הקודמת. המכירה עולה מאבות דרבי נתן נו״א פרק יא: חנותו של בורסי […].",
+  "unsure": "במשנה כלים כו, ה המילה עבדן אינה נמצאת (היא במשנה ח שם), ונזכרים בה רק סוגי עורות; לכן לא נכללה ב־main. במשנה שבת ז, ב הלשון היא ״והמעבד את עורו״."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "80"
+  ],
+  "page": 260,
+  "note_page": 626,
+  "topic": "הפשטת העור",
+  "refs": [
+   "shabbat/7/2"
+  ],
+  "fixed": {},
+  "main": [
+   "shabbat/7/2"
+  ],
+  "de": "Das Abdecken (הפשיט, etwa δέψειν depsere) wird übrigens, da es auch unter den Arbeiten der Stiftshütte figurierte (s. oben), zum Range einer selbständigen Arbeit (אב מלאכה) erhoben.",
+  "he": "הפשטת העור (הפשיט, בערך δέψειν, depsere) הועלתה אגב, מאחר שנמנתה גם עם מלאכות המשכן (ראו לעיל), לדרגת מלאכה בפני עצמה (אב מלאכה).",
+  "note_de": "MSabb 7,2 והמפשיטו. Zu הפשט, הפשטה s. L 1,488.",
+  "note_he": "משנה שבת ז, ב: והמפשיטו. על הפשט, הפשטה ראו L 1,488.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "81"
+  ],
+  "page": 260,
+  "note_page": 626,
+  "topic": "הרחקת הבורסקי מן העיר",
+  "refs": [
+   "bava-batra/2/9"
+  ],
+  "fixed": {},
+  "main": [
+   "bava-batra/2/9"
+  ],
+  "de": "Da auch die Gerberei ein verachtetes Gewerbe war (S. 253), so mußte die Gerberwerkstätte (בורסקי = βυρσική) 50 Ellen von der Stadt (vgl. S. 139) entfernt sein.",
+  "he": "מאחר שגם עיבוד העורות היה אומנות בזויה (עמ׳ 253), היה על בית המלאכה לעיבוד עורות (בורסקי = βυρσική) להיות מרוחק 50 אמה מן העיר (השוו עמ׳ 139).",
+  "note_de": "בורסקי *βυρσική (sc. τέχνη) […] (manchmal = *βυρσικός Gerber). MBb 2,9 מרחיקין את הנבילות . . . מן העיר. j 13c 20 עד מקום שעושה גלד (Subjekt der Mensch, wie im Satze עד מקום שעומד ומריח); Mišna ib. ואת הבורסקי, ib. die Gerberwerkstätte nur im Osten der Stadt anzulegen, nach einer Ansicht überall, nur nicht im Westen der Stadt. Cant R zu 1,4. Der βυρσεύς mußte auch in Athen mit Käse- und Honigverkäufern außerhalb der Stadt (A. 34) hausen […].",
+  "note_he": "בורסקי *βυρσική (כלומר τέχνη) […] (לפעמים = *βυρσικός, בורסקי [האדם]). משנה בבא בתרא ב, ט: מרחיקין את הנבילות . . . מן העיר. ירושלמי יג ע״ג שו׳ 20: עד מקום שעושה גלד (הנושא הוא האדם, כמו במשפט עד מקום שעומד ומריח); משנה שם: ואת הבורסקי; שם: אין לעשות את בית המלאכה לעיבוד עורות אלא במזרח העיר, ולדעה אחת בכל רוח, ובלבד שלא במערב העיר. שיר השירים רבה א, ד. גם באתונה היה על ה־βυρσεύς לשבת עם מוכרי הגבינה והדבש מחוץ לעיר (הערה 34) […].",
+  "unsure": "המילה האחרונה בציטוט ״עד מקום שעומד ומריח״ מטושטשת מעט בסריקה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "82"
+  ],
+  "page": 260,
+  "note_page": 626,
+  "topic": "מים בעיבוד עורות",
+  "refs": [
+   "ketubot/7/10",
+   "shabbat/1/2",
+   "moed-katan/2/3"
+  ],
+  "fixed": {},
+  "main": [
+   "ketubot/7/10",
+   "shabbat/1/2"
+  ],
+  "de": "Vielleicht liegt es daran, daß wir vernehmen, das Haus des Gerbers Simon in Joppe sei am Meere gelegen gewesen, doch mag diese Lage auch darin ihren Grund haben, daß zum Betriebe einer Gerberei eben Wasser nötig ist, indem die Häute eine Wasserspülung (שטף המים) erfordern, und so kommt es, daß nächst Joppe wir wiederum aus einer Seestadt, aus Sidon, eine alte positive Nachricht von einer Gerberei haben. Die Bearbeitung im Wasser bewirkt es ferner, daß die Gerberei im Punkte der Unreinheit mit dem Walkersumpf und dem Bade zusammengestellt wird.",
+  "he": "אולי זו הסיבה למה שאנו שומעים, שביתו של שמעון הבורסקי ביפו עמד על שפת הים; אך ייתכן שטעמו של מיקום זה גם בכך שלהפעלת בורסקי דרושים מים, שכן העורות טעונים שטיפה במים (שטף המים), וכך יוצא שאחרי יפו יש לנו ידיעה קדומה ומפורשת על בורסקי שוב מעיר חוף, מצידון. העיבוד במים גורם גם לכך שהבורסקי נמנה לעניין הטומאה יחד עם בריכת הכובסים ועם המרחץ.",
+  "note_de": "In Sidon TʾOhal 18,2, MKethub 7,10. שטף המים TBḳ 11,16, 371 8 und so lies mit Raši auch Bar bBḳ 119b. Unrein MSabb 1,2, Sifre Dt 258 p. 120b, bBerakh 22b. 25b. ביב Abzugskanal ʾAboth RN α c. 19. Wasser in der Gerbergrube zeigt שלה Ḳohel R 10,8 bei גריבה s. A. 99; vgl. שולה מן המשרה MMḳ 2,3.",
+  "note_he": "בצידון: תוספתא אהלות יח, ב; משנה כתובות ז, י. שטף המים: תוספתא בבא קמא יא, טז, עמ׳ 371 שו׳ 8, וכך יש לקרוא עם רש״י גם בברייתא בבבלי בבא קמא קיט ע״ב. טמא: משנה שבת א, ב; ספרי דברים רנח, עמ׳ 120b; בבלי ברכות כב ע״ב, כה ע״ב. ביב = תעלת ניקוז, אבות דרבי נתן נו״א פרק יט. על מים בבור העיבוד מעיד שלה, קהלת רבה י, ח, אצל גריבה, ראו הערה 99; השוו שולה מן המשרה, משנה מועד קטן ב, ג.",
+  "unsure": "במשנה שבת א, ב המרחץ והבורסקי נזכרים יחד, אך לעניין כניסה סמוך למנחה, ולא נאמר שם דבר על טומאה. במשנה מועד קטן ב, ג מדובר בפשתן ולא בעורות."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "85"
+  ],
+  "page": 260,
+  "note_page": 627,
+  "topic": "דריסת העור",
+  "refs": [
+   "beitzah/1/5",
+   "chullin/9/2"
+  ],
+  "fixed": {},
+  "main": [
+   "beitzah/1/5",
+   "chullin/9/2"
+  ],
+  "de": "Die rohe, feuchte Haut (בִּשּׁוּלָה) wird im primitiven Verfahren seitens des Landwirtes einem gründlichen Zertreten (דרס) dadurch ausgesetzt, daß er sie auf der Straße so ausbreitet, daß die Tritte der Menschen darüber gehen.",
+  "he": "את העור הגולמי והלח (בִּשּׁוּלָה) מעמיד בעל המשק, בתהליך הפרימיטיבי, לדריסה יסודית (דרס), בכך שהוא פורש אותו ברחוב כך שרגלי האנשים דורכות עליו.",
+  "note_de": "Folgt aus דורסן MBeza 1,5 (Bertin. בית הדריסה?), was in Raši b 10a als דורסין erklärt wird, wo doch דורסן sicherlich ein Nomen wie עובדן A. 77, vgl. auch Raši bNidda 55a. Der Begriff דרס darauftreten erfährt nähere Erklärung durch הִלֵּךְ in MChull 9,2 וכולן שעבדן או שהילך בהן כדי עבודה (ed. Lowe שיעבירם l. שֶׁיְּעַבְּדֵם), b 122b כמה כדי עבוד mit der Festsetzung ארבעת מלין […].",
+  "note_he": "עולה מן דורסן, משנה ביצה א, ה (ברטנורא: בית הדריסה?), שרש״י בבבלי י ע״א מפרשו כ־דורסין, אף שדורסן הוא בוודאי שם עצם כמו עובדן, הערה 77; השוו גם רש״י נידה נה ע״א. המושג דרס, לדרוך על, מתבאר ביתר פירוט מתוך הִלֵּךְ במשנה חולין ט, ב: וכולן שעבדן או שהילך בהן כדי עבודה (במהדורת Lowe שיעבירם, ויש לקרוא שֶׁיְּעַבְּדֵם), בבלי קכב ע״ב: כמה כדי עבוד, עם הקביעה ארבעת מלין […].",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "86"
+  ],
+  "page": 260,
+  "note_page": 627,
+  "topic": "חביטת השלח",
+  "refs": [
+   "makhshirin/5/6"
+  ],
+  "fixed": {},
+  "main": [
+   "makhshirin/5/6"
+  ],
+  "de": "Diese, bei Griechen und Römern nicht nachweisbare, recht mangelhafte Methode mußte wohl alsbald dem Klopfen (חבט) mit Stöcken weichen, wie wir es auch bei den klassischen Völkern finden.",
+  "he": "שיטה זו, הלקויה למדי ושאין לה עדות אצל היוונים והרומאים, נאלצה מן הסתם לפנות מהר את מקומה לחביטה (חבט) במקלות, כפי שאנו מוצאים גם אצל העמים הקלאסיים.",
+  "note_de": "MMakhš 5,6 החובט על השלח. TKel bb 1,14, 591 25 דפין שחובטין עליו את השלח[י]ן. Daß Felle mit Stöcken geschlagen wurden, erwähnt Blümner 1,266 skeptisch.",
+  "note_he": "משנה מכשירין ה, ו: החובט על השלח. תוספתא כלים בבא בתרא א, יד, עמ׳ 591 שו׳ 25: דפין שחובטין עליו את השלח[י]ן. על חביטת עורות במקלות מזכיר Blümner 1,266 בספקנות.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "87"
+  ],
+  "page": 260,
+  "note_page": 627,
+  "topic": "עריבת העבדנין",
+  "refs": [
+   "kelim/15/1"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/15/1"
+  ],
+  "de": "In der Hand des Gerbers entspricht dem das vorhin erwähnte Spülen im Wasser (שטף), immer zu dem Zwecke, die Lösung der Lederhaut („Blöße“) von der Oberhaut und das Entfernen der Haare vorzubereiten. Gründlicher geschieht die Weichung in Weichkasten oder Mulden (עריבת העבדנין).",
+  "he": "בידי הבורסקי מקבילה לכך השטיפה במים (שטף) שנזכרה לעיל, ותמיד במטרה להכין את הפרדת עור הבשר (״Blöße״) מן העור העליון ואת הסרת השערות. השרייה יסודית יותר נעשית בתיבות שרייה או בעריבות (עריבת העבדנין).",
+  "note_de": "MKel 15,1, Sifra zu Lev 11,32 p. 52d, Bar bPesach 45b, T 2(3),2, 158 9.",
+  "note_he": "משנה כלים טו, א; ספרא לוויקרא יא, לב, עמ׳ 52d; ברייתא בבבלי פסחים מה ע״ב; תוספתא ב(ג), ב, עמ׳ 158 שו׳ 9.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "88"
+  ],
+  "page": 261,
+  "note_page": 627,
+  "topic": "מקמץ",
+  "refs": [
+   "ketubot/7/10"
+  ],
+  "fixed": {},
+  "main": [
+   "ketubot/7/10"
+  ],
+  "de": "Das „Abpälen“ (d. i. Enthaaren גלש […]), das in unsren Quellen nicht erwähnt wird, folgt dennoch aus dem Umstande, daß Schweine- und Hundekot als Dinge bezeichnet werden, in welche gegebenenfalls Häute gelegt werden, was nur den Sinn haben kann, daß sie Mittel des Abpälens sind; die Griechen benutzten den Harn dazu. Mit dem Sammeln des erforderlichen Schweine- und Hundekotes und wohl auch mit der Ausführung der Schabarbeit beschäftigte sich der für überaus verächtlich gehaltene מקמץ genannte Arbeiter (S. 253), aus dessen Namen wir auch die uns fehlende Benennung dieser Tätigkeit (קִמֵּץ = קִמֵּט = abschaben, vgl. כווץ w. u.) abstrahieren können.",
+  "he": "״הגרידה״ (כלומר הסרת השער, גלש […]), שאינה נזכרת במקורותינו, עולה בכל זאת מן העובדה שצואת חזירים וכלבים מוזכרת כדבר שלפעמים מניחים בו עורות, ואין לכך מובן אלא שהיא אמצעי להסרת השער; היוונים השתמשו לכך בשתן. באיסוף צואת החזירים והכלבים הדרושה, ומן הסתם גם בביצוע עבודת הגרידה, עסק הפועל הנקרא מקמץ, שנחשב בזוי ביותר (עמ׳ 253), ומשמו אנו יכולים להסיק גם את שמה של פעולה זו, החסר לנו (קִמֵּץ = קִמֵּט = לגרד, השוו כווץ להלן).",
+  "note_de": "מקמץ s. A. 28 MKethub 7,10, b 77b, j 31d, T 7,11, 269 27 איזה הוא המקמץ זה הבורסי ויש אומ׳ המקמץ את הצו(ע)[א]ה; bChag 4a s. Raši […]. קמט (besonders von Erscheinungen der Körperhaut s. L 4,325) = קמץ.",
+  "note_he": "מקמץ: ראו הערה 28, משנה כתובות ז, י; בבלי עז ע״ב; ירושלמי לא ע״ד; תוספתא ז, יא, עמ׳ 269 שו׳ 27: איזה הוא המקמץ זה הבורסי ויש אומ׳ המקמץ את הצו(ע)[א]ה; בבלי חגיגה ד ע״א, ראו רש״י […]. קמט (בייחוד על תופעות בעור הגוף, ראו L 4,325) = קמץ.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "89c"
+  ],
+  "page": 261,
+  "note_page": 627,
+  "topic": "עור של גדי מפני הדליקה",
+  "refs": [
+   "shabbat/16/5"
+  ],
+  "fixed": {},
+  "main": [
+   "shabbat/16/5"
+  ],
+  "de": "Das noch unberührte, nasse Fell eines Zickleins wurde über Kasten, Kisten, Schränke und andre Holzmöbel gebreitet (פרס), weil es ein etwaiges Feuer von ihnen abhielt.",
+  "he": "את עור הגדי שעדיין לא עובד ועודנו לח פרסו (פרס) על שידות, תיבות, ארונות ורהיטי עץ אחרים, משום שהוא מנע מהם אש אם פרצה.",
+  "note_de": "MSabb 16,5 עור של גדי.",
+  "note_he": "משנה שבת טז, ה: עור של גדי.",
+  "unsure": "במשנה לא נאמר שהעור לח ושלא עובד; זו תוספת של קראוס."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "90"
+  ],
+  "page": 261,
+  "note_page": 627,
+  "topic": "עיבוד ומליחה",
+  "refs": [
+   "shabbat/7/2"
+  ],
+  "fixed": {},
+  "main": [
+   "shabbat/7/2"
+  ],
+  "de": "Nun erst beginnt das eigentliche Gerben (עִבֵּד), das im wesentlichen eine Loh- oder Rotgerberei ist, da der Gerbstoff zumeist eine Beize aus Galläpfelstaub oder aus Mehl ist; doch kennt man auch die Salzbeize, wohl mit Alaun vermengt, also die Weißgerberei, während von der Sämisch- oder Ölgerberei in dem ölreichen Palästina auffallenderweise nichts verlautet.",
+  "he": "רק עתה מתחיל העיבוד ממש (עִבֵּד), שהוא בעיקרו עיבוד בקליפות עץ, כלומר עיבוד אדום, שכן חומר העיבוד הוא על פי רוב משרה של אבקת עפצים או של קמח; אך מוכרת גם משרת המלח, מן הסתם מעורבת באלום, כלומר עיבוד לבן, ואילו על עיבוד בשמן אין שומעים דבר, למרבה הפלא, בארץ ישראל העשירה בשמן.",
+  "note_de": "עבד A. 85. עפץ und קמח s. A. 91. עפץ L 3,675. Zur Salzbeize vgl. MSabb 7,2 המולחו והמעבד את עורו, b 75b Frage היינו מולח והיינו מעבד, worauf עייל שרטוט; nach j 10c 63 ist עבד nicht geradezu = שרטט, sondern es wird nur dessen Äquivalent in den Arbeiten der Stiftshütte gesucht. Ohne die Gemara möchte man aber in עבד der Mišna die Arbeit des Gerbers, nicht die des Libellarius erblicken.",
+  "note_he": "עבד: הערה 85. עפץ וקמח: ראו הערה 91. עפץ: L 3,675. על משרת המלח השוו משנה שבת ז, ב: המולחו והמעבד את עורו; בבלי עה ע״ב שואל: היינו מולח והיינו מעבד, ועל כך עייל שרטוט; לפי ירושלמי י ע״ג שו׳ 63 אין עבד שווה ממש ל־שרטט, אלא רק מחפשים את מקבילו במלאכות המשכן. אולם אלמלא הגמרא היה אדם רואה ב־עבד שבמשנה את מלאכת הבורסקי, ולא את מלאכת הלבלר.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "91"
+  ],
+  "page": 262,
+  "note_page": 627,
+  "topic": "מצה, חיפה, דיפתרא",
+  "refs": [
+   "kelim/17/15",
+   "demai/1/3"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/17/15",
+   "demai/1/3"
+  ],
+  "de": "Man nennt drei Häute: 1. die „ungesäuerte“, d. i. ungegerbte Haut (מצה s. oben), die weder „gesalzen“ (מליח), noch „gemehlt“ (קמיח), d. i. weder in Salz, noch in Mehl gebeizt wurde; 2. die „gebeizte“ Haut (חִפָּה), die die Salzbeize, nicht aber die Mehl- und Galläpfelbeize (עפיץ mit Galläpfelstaub gebeizt) erfahren hat; 3. die Diphthera (דפתרא = διφθέρα), nach den Rabbinen diejenige zubereitete Tierhaut, die in Salz und Mehl, nicht aber in Galläpfelstaub gebeizt wurde.",
+  "he": "מונים שלושה עורות: 1. העור ״שלא החמיץ״, כלומר שלא עובד (מצה, ראו לעיל), שאינו ״מלוח״ (מליח) ואינו ״מקומח״ (קמיח), כלומר לא הושרה לא במלח ולא בקמח; 2. העור ״המושרה״ (חִפָּה), שעבר משרת מלח, אך לא משרת קמח ועפצים (עפיץ, מושרה באבקת עפצים); 3. הדיפתרא (דפתרא = διφθέρα), לדברי חז״ל עור בהמה מעובד שהושרה במלח ובקמח אך לא באבקת עפצים.",
+  "note_de": "Die wichtige Angabe שלשה עורות הן bSabb 79a, bGitt 22b: מצה וחפה ודפתרא, nebst der von ʿUlla (oder von den Redaktoren) herrührenden Erklärung, findet sich im wesentlichen bereits Sifra 53b und 68c עור המצה und עור האיפה (wo איפה natürlich = חיפה, wie in Jalḳut, RAbD z. St. und RŠ zu MKel 17,15); doch fehlt דפתרא […]. MDemai 1,3 קמח לעורות, T 1,25 p. 46 28 ferner שנתן שם עורות und מותר ליתן לתוכן עורות אחרים; vgl. Bar bPesach 45b, T 2,2, 158 9.",
+  "note_he": "הידיעה החשובה שלשה עורות הן, בבלי שבת עט ע״א, בבלי גיטין כב ע״ב: מצה וחפה ודפתרא, עם הפירוש שמקורו בעולא (או בעורכים), מצויה בעיקרה כבר בספרא 53b ו־68c: עור המצה ועור האיפה (ושם איפה היא כמובן = חיפה, כמו בילקוט, בראב״ד על אתר ובר״ש משאנץ למשנה כלים יז, טו); אך דפתרא חסר שם […]. משנה דמאי א, ג: קמח לעורות; תוספתא א, כה, עמ׳ 46 שו׳ 28, גם שנתן שם עורות וכן מותר ליתן לתוכן עורות אחרים; השוו ברייתא בבבלי פסחים מה ע״ב, תוספתא ב, ב, עמ׳ 158 שו׳ 9.",
+  "unsure": "משנה כלים יז, טו מצוינת רק כמקום פירושו של ר״ש משאנץ; במשנה עצמה כתוב ״כיס מעור המצה״."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "96"
+  ],
+  "page": 262,
+  "note_page": 628,
+  "topic": "חיתוך העור באזמל",
+  "refs": [
+   "shabbat/7/2",
+   "kelim/26/9",
+   "kelim/27/4",
+   "kelim/27/5",
+   "avodah-zarah/2/3",
+   "avodah-zarah/5/9",
+   "shabbat/5/2"
+  ],
+  "fixed": {},
+  "main": [
+   "shabbat/7/2",
+   "kelim/26/9"
+  ],
+  "de": "Die durch die Beize und auch durch die natürliche Vertrocknung zusammengeschrumpfte Haut (כווץ, חלם) wird entweder in einem Rahmen faltenlos ausgespannt (מתח) oder mit schweren Walzen geglättet, bestrichen (מחק, שוף) und getrocknet (נגב), worauf der Gerber mittels Schneidemessers (אזמל = σμίλη, auch κολαπτήρ, scalprum, vgl. Bd. I, S. 177) die Haut in richtige Form schneidet (חִתֵּךְ), indem er Fetzen und Lappen (תלושין, קצועין, κοσκυλμάτια, λάθαργοι, πεττύκια) davon abnimmt (קִצֵּעַ, מִעֵט) und auch etwaige Risse und Löcher (ברזי), die beim Ausweiden des Tieres in der Haut entstanden sein mögen, entfernt. Das Ausschneiden wird in der Mišna zu den Hauptarbeiten gezählt und schien auch den Griechen so wichtig, daß sie den Gerber eigentlich den Lederschneider (βυρσοτόμος, vgl. σκυτοτόμος) nannten.",
+  "he": "את העור שהתכווץ (כווץ, חלם) בגלל המשרה וגם מן ההתייבשות הטבעית מותחים (מתח) בתוך מסגרת בלי קמטים, או מחליקים אותו במעגילות כבדות, מושחים אותו (מחק, שוף) ומנגבים אותו (נגב), ואז חותך (חִתֵּךְ) הבורסקי את העור לצורתו הנכונה בסכין חיתוך (אזמל = σμίλη, גם κολαπτήρ, scalprum, השוו כרך א, עמ׳ 177), כשהוא מוריד (קִצֵּעַ, מִעֵט) ממנו קרעים וקצוות (תלושין, קצועין, κοσκυλμάτια, λάθαργοι, πεττύκια) ומסלק גם סדקים וחורים (ברזי) שאולי נוצרו בעור בשעת הוצאת הקרביים. החיתוך נמנה במשנה עם אבות המלאכות, וגם ליוונים נראה חשוב כל כך, עד שקראו לבורסקי בעצם חותך העור (βυρσοτόμος, השוו σκυτοτόμος).",
+  "note_de": "חתך MSabb 7,2, j 10c 51 קריעה בבגדים וחיתוך בעורות usw. אזמל MKel 26,9 wohl erst bei Sandalen, doch schon für das Leder anzunehmen […]. מעט MKel 26,9; קצע TKel bb 4,10, 594 23; הקצועין והתלושין TBḳ 11,16, 371 7 […]. Vgl. קצע auch MKel 27,4. 5. […] Vgl. עורות לבובין MAz 2,3 und 5,9, T 4,7, 466 24, b 32a. Anders זכרים . . . לבובין MSabb 5,2, j 7b 45 עור מבורסינון.",
+  "note_he": "חתך: משנה שבת ז, ב; ירושלמי י ע״ג שו׳ 51: קריעה בבגדים וחיתוך בעורות וכו׳. אזמל: משנה כלים כו, ט, מן הסתם רק אצל סנדלים, אך יש להניח שכבר לעיבוד העור […]. מעט: משנה כלים כו, ט; קצע: תוספתא כלים בבא בתרא ד, י, עמ׳ 594 שו׳ 23; הקצועין והתלושין: תוספתא בבא קמא יא, טז, עמ׳ 371 שו׳ 7 […]. השוו קצע גם במשנה כלים כז, ד–ה. […] השוו עורות לבובין, משנה עבודה זרה ב, ג; ה, ט; תוספתא ד, ז, עמ׳ 466 שו׳ 24; בבלי לב ע״א. אחרת זכרים . . . לבובין, משנה שבת ה, ב; ירושלמי ז ע״ב שו׳ 45: עור מבורסינון.",
+  "unsure": "משניות כלים כז, עבודה זרה ושבת ה, ב מובאות להשוואה בלבד."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "100"
+  ],
+  "page": 262,
+  "note_page": 629,
+  "topic": "סיכת עור בשמן",
+  "refs": [
+   "sheviit/8/9"
+  ],
+  "fixed": {},
+  "main": [
+   "sheviit/8/9"
+  ],
+  "de": "Das fertige Leder wurde mit Öl bestrichen (סיכה, סוך).",
+  "he": "את העור המוגמר סכו בשמן (סיכה, סוך).",
+  "note_de": "MŠebiʿith 8,9 עור שסכו בשמן. TKel bb 4,10, 594 24 מחוסרין סיכה.",
+  "note_he": "משנה שביעית ח, ט: עור שסכו בשמן. תוספתא כלים בבא בתרא ד, י, עמ׳ 594 שו׳ 24: מחוסרין סיכה.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "101"
+  ],
+  "page": 263,
+  "note_page": 629,
+  "topic": "צביעת עורות",
+  "refs": [
+   "negaim/11/3"
+  ],
+  "fixed": {},
+  "main": [
+   "negaim/11/3"
+  ],
+  "de": "Schon die Lohstoffe färben, u. z. schwarz, wie wohl das meiste Leder beschaffen war; aber es konnte im Stadium der Glättung die Haut direkt beliebig gefärbt werden (צבע vgl. Bd. I, S. 144), besonders mit Vitriol (חרת), das schwarz färbte (das. S. 147), mit andren Mitteln rot (bh. אִדֵּם nh. שרבט = rot färben), grün oder weiß.",
+  "he": "כבר חומרי העיבוד עצמם צובעים, ובשחור, וכך היה מן הסתם רוב העור; אך בשלב ההחלקה היה אפשר לצבוע את העור במישרין בכל צבע שירצו (צבע, השוו כרך א, עמ׳ 144), בייחוד בוויטריול (חרת), שצבע בשחור (שם, עמ׳ 147), ובחומרים אחרים באדום (בלשון המקרא אִדֵּם, בלשון חכמים שרבט = לצבוע באדום), בירוק או בלבן.",
+  "note_de": "In der Bibel עורות אלים מאדמים Exod 25,5, vgl. bMenach 35a bei Phylakterien. MNeg 11,3 העורות והבגדים הצבועים (nicht בידי שמים, obzwar auch das vorkommt, s. RŠ).",
+  "note_he": "במקרא: עורות אלים מאדמים, שמות כה, ה, השוו בבלי מנחות לה ע״א לעניין תפילין. משנה נגעים יא, ג: העורות והבגדים הצבועים (לא בידי שמים, אף שגם זה מצוי, ראו ר״ש משאנץ).",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "103"
+  ],
+  "page": 263,
+  "note_page": 629,
+  "topic": "דיפתרא",
+  "refs": [
+   "gittin/2/4",
+   "sotah/2/4"
+  ],
+  "fixed": {},
+  "main": [
+   "gittin/2/4",
+   "sotah/2/4"
+  ],
+  "de": "Abgesehen von der Diphthera (o.), die nach Angabe der Rabbinen mit Salz und Mehl gebeizt wurde, die aber zu Urkunden nicht gern verwendet wurde, weil sie, vermutlich auf dem Wege des Abschabens, gefälscht werden konnte, wurden die enthaarten Felle nur mit Kalk gebeizt, aber nicht in Lohstoffen gegerbt, so daß sie steif blieben.",
+  "he": "מלבד הדיפתרא (לעיל), שלדברי חז״ל הושרתה במלח ובקמח, אך לא נטו להשתמש בה לשטרות משום שהיה אפשר לזייפה, כנראה בדרך של גרידה, הושרו העורות שהוסר שערם בסיד בלבד ולא עובדו בחומרי עיבוד, וכך נשארו קשיחים.",
+  "note_de": "Der סופר selbst bearbeitete die Haut zu גויל bGitt 60a. אין כותבין . . . על הדיפתרה מפני שהיא יכול להזדייף MGitt 2,4; MSota 2,4, Sifre Num 16 p. 6a.",
+  "note_he": "הסופר (סופר) עצמו עיבד את העור לגויל (גויל), בבלי גיטין ס ע״א. אין כותבין . . . על הדיפתרה מפני שהיא יכול להזדייף, משנה גיטין ב, ד; משנה סוטה ב, ד; ספרי במדבר טז, עמ׳ 6a.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "104",
+   "105"
+  ],
+  "page": 263,
+  "note_page": 629,
+  "topic": "גויל ועור לכתיבה",
+  "refs": [
+   "bava-batra/1/1",
+   "shabbat/8/3",
+   "mikvaot/10/2",
+   "kelim/23/1"
+  ],
+  "fixed": {},
+  "main": [
+   "shabbat/8/3"
+  ],
+  "de": "Wenn sie durch Glätten auf beiden Seiten zum Schreiben eingerichtet waren, hießen sie bei den Juden gĕvil (גויל = גביל), auch [Schreib]leder (עור) schlechthin, weil es das gewöhnliche Material war, auf welches namentlich auch die umfangreichen Bibelrollen geschrieben wurden.",
+  "he": "כשהוכנו [העורות] לכתיבה בהחלקה משני צדיהם, נקראו אצל היהודים גויל (גויל = גביל), וגם עור [לכתיבה] (עור) סתם, משום שזה היה החומר הרגיל, שעליו נכתבו בייחוד גם מגילות המקרא הגדולות.",
+  "note_de": "104: Zur Etymologie von גויל = גביל […]; in MBb 1,1 גויל bekanntlich ein Stein. Stein war eben das älteste Schreibmaterial, und man übertrug dessen Ausdrücke auch auf das Leder […]. — 105: MSabb 8,3 עור כדי לעשות קמיע opp. קלף zur Aufnahme des „kleinen“ Abschnittes שמע […]; nämlich nicht Umhüllung der Amulette (L. Löw S. 118), sondern der Schreibstoff ist gemeint; Umhüllung kommt allerdings vor, s. Raši zu bGitt 22a חפה; TKel bm 1,12, 579 17 כרך. Zu קמיע vgl. noch MSabb 8,3, MMiḳw 10,2, MKel 23,1, TKel bb 2,6, 592 13 und oben Bd. I, S. 204.",
+  "note_he": "104: על האטימולוגיה של גויל = גביל […]; במשנה בבא בתרא א, א גויל הוא, כידוע, אבן. האבן הייתה חומר הכתיבה הקדום ביותר, ומונחיה הועברו גם אל העור […]. — 105: משנה שבת ח, ג: עור כדי לעשות קמיע, בניגוד ל־קלף, שיש בו כדי להכיל את הפרשה ה״קטנה״, שמע […]; כלומר, אין הכוונה לעטיפת הקמעות (L. Löw עמ׳ 118) אלא לחומר הכתיבה; עטיפה אמנם מצויה, ראו רש״י לבבלי גיטין כב ע״א, חפה; תוספתא כלים בבא מציעא א, יב, עמ׳ 579 שו׳ 17: כרך. על קמיע השוו עוד משנה שבת ח, ג; משנה מקוואות י, ב; משנה כלים כג, א; תוספתא כלים בבא בתרא ב, ו, עמ׳ 592 שו׳ 13, ולעיל כרך א, עמ׳ 204.",
+  "unsure": "במשנת בבא בתרא גויל הוא אבן בניין, והיא מובאת רק לשם הסבר המילה; משניות מקוואות וכלים מובאות רק להשוואה למילה קמיע."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "107"
+  ],
+  "page": 264,
+  "note_page": 629,
+  "topic": "עורות לכתיבה",
+  "refs": [
+   "shabbat/7/3"
+  ],
+  "fixed": {
+   "shabbat/7/3": "shabbat/7/2"
+  },
+  "main": [],
+  "de": "Zu Schreibmaterial nahm man Häute von rituell reinen Haustieren, in Babylonien besonders Kalbshaut, und von rituell reinen Feldtieren, z. B. von Hirsch und Reh, achtete aber nicht darauf, ob die Tiere geschlachtet oder verendet waren.",
+  "he": "לחומר כתיבה השתמשו בעורות של בהמות טהורות, ובבבל בייחוד בעור עגל, ושל חיות טהורות, למשל אייל וצבי, אך לא הקפידו אם נשחטו או נתנבלו.",
+  "note_de": "צבי dient als Beispiel MSabb 7,3. Wildhaut in der Praxis jMeg 4,74d 60, bKethub 103a, bBm 85b. […] TBb 4,7, 403 16 ספר של צבאים opp. של גויל.",
+  "note_he": "צבי משמש דוגמה במשנה שבת ז, ג. עור חיה הלכה למעשה: ירושלמי מגילה ד, עד ע״ד שו׳ 60; בבלי כתובות קג ע״א; בבלי בבא מציעא פה ע״ב. […] תוספתא בבא בתרא ד, ז, עמ׳ 403 שו׳ 16: ספר של צבאים, בניגוד ל־של גויל.",
+  "unsure": "נדפס MSabb 7,3, אך שם אין צבי; הצבי נזכר במשנה שבת ז, ב (״הצד צבי, השוחטו, והמפשיטו״). המשנה הנכונה מובאת כדוגמה בלבד, ולא נתפרשה בקטע."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "108"
+  ],
+  "page": 264,
+  "note_page": 630,
+  "topic": "עורות למנעלים",
+  "refs": [
+   "kelim/24/12"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/24/12"
+  ],
+  "de": "Das gewöhnliche Leder zu Schuhwaren wird von den Fellen der Haustiere genommen worden sein.",
+  "he": "העור הרגיל למנעלים נלקח מן הסתם מעורות של בהמות הבית.",
+  "note_de": "Sifra 53b עורות רצועות וסנדלים, ib. עורות אוהלים. Vgl. MKel 24,12.",
+  "note_he": "ספרא 53b: עורות רצועות וסנדלים, שם: עורות אוהלים. השוו משנה כלים כד, יב.",
+  "unsure": "המשנה מזכירה עור של רצועות ושל סנדלים, אך אינה אומרת מאיזו בהמה הוא."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "109"
+  ],
+  "page": 264,
+  "note_page": 630,
+  "topic": "עורות הים",
+  "refs": [
+   "negaim/11/1",
+   "kelim/15/1",
+   "kelim/17/13",
+   "kelim/17/14",
+   "kelim/10/1",
+   "kelim/24/11"
+  ],
+  "fixed": {},
+  "main": [
+   "negaim/11/1",
+   "kelim/17/13",
+   "kelim/10/1",
+   "kelim/24/11"
+  ],
+  "de": "Zu andern Utensilien aber kommen eine Menge andrer Häute in Betracht: von Seetieren, von Amphibien, von Vögeln, von Schlangen, und es werden diese Häute kasuistisch auch als Schreibmaterial in Erwägung gezogen.",
+  "he": "אולם לכלים אחרים באים בחשבון עורות רבים אחרים: של חיות ים, של דו־חיים, של עופות, של נחשים, ועורות אלה נידונים בדיון ההלכתי גם כחומר כתיבה.",
+  "note_de": "עורות הים MNeg 11,1; MKel 15,1; 17,13. 14, T bm 7,4; Fische MKel 10,1; 24,11; vgl. כלי הים Mekh RSbJ p. 142. […] עור עוף jSabb 14,14c 13 (מזוזה wohl darum, weil Vogelhaut nicht auf mehr langt), b 108a תפלין. TKel bb 4,14, 594 35 כל החוצלים . . . ובין של צפור.",
+  "note_he": "עורות הים: משנה נגעים יא, א; משנה כלים טו, א; יז, יג–יד; תוספתא [כלים] בבא מציעא ז, ד; דגים: משנה כלים י, א; כד, יא; השוו כלי הים, מכילתא דרשב״י עמ׳ 142. […] עור עוף: ירושלמי שבת יד, יד ע״ג שו׳ 13 (מזוזה, מן הסתם משום שעור העוף אינו מספיק ליותר מכך); בבלי קח ע״א: תפלין. תוספתא כלים בבא בתרא ד, יד, עמ׳ 594 שו׳ 35: כל החוצלים . . . ובין של צפור.",
+  "unsure": "במשנה כלים טו, א נזכרים כלי עור סתם, בלי עור של חיות ים; במשנה יז, יד מדובר בנבראי היום החמישי (כנף העוז וביצת הנעמית) ולא בעור."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "110"
+  ],
+  "page": 264,
+  "note_page": 630,
+  "topic": "שימושי העור",
+  "refs": [
+   "kelim/24/12"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/24/12"
+  ],
+  "de": "Für die Anwendung der Felle lassen sich aus den Quellen selbst drei Rubriken aufstellen: sie dienten a) zum Ausbreiten (שטיח), b) zum Bund und zu Hüllen von Geräten (מכריך), c) zu Riemen (רצועות) und Sandalen (סנדלים), wozu noch d) die Erzeugung von Ledergefäßen kommt. Wir ersehen daraus eine starke Verwendung des Leders im Hausrat.",
+  "he": "לשימוש בעורות אפשר לקבוע מתוך המקורות עצמם שלושה סוגים: הם שימשו א) לשטיחה (שטיח), ב) לכריכה ולעטיפה של כלים (מכריך), ג) לרצועות (רצועות) ולסנדלים (סנדלים), ונוסף על אלה ד) עשיית כלי קיבול מעור. מכאן אנו למדים על שימוש רב בעור בכלי הבית.",
+  "note_de": "Vgl. A. 96 und 89b. Übersicht in MKel 24,12.",
+  "note_he": "השוו הערות 96 ו־89b. סקירה במשנה כלים כד, יב.",
+  "unsure": "במשנה שלפנינו: ״לתכריך הכלים״."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "113"
+  ],
+  "page": 264,
+  "note_page": 630,
+  "topic": "חמת ושטיח",
+  "refs": [
+   "kelim/28/5"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/28/5"
+  ],
+  "de": "Aus der Lederplatte entstand ein Schlauch und wiederum aus dem Schlauch, wenn er aufgetrennt wurde, eine Lederplatte. Man konnte nämlich durch entsprechende Veränderung (שִׁנָּה) aus jedem plattgestreckten Zeuge (פשוט) ein zur Aufnahme (קבול) von trocknen oder flüssigen Dingen dienendes Gerät beschaffen.",
+  "he": "מיריעת העור נוצרה חמת, ומן החמת, כשפורקו תפריה, נוצרה שוב יריעת עור. שכן היה אפשר, בשינוי מתאים (שִׁנָּה), לעשות מכל דבר שטוח (פשוט) כלי המשמש לקיבול (קבול) דברים יבשים או נוזלים.",
+  "note_de": "MKel 28,5; vgl. TKel bb 6,1, 596 3 und bChull 123a בשטיח (RN 8,63) und Tosafoth z. St.",
+  "note_he": "משנה כלים כח, ה; השוו תוספתא כלים בבא בתרא ו, א, עמ׳ 596 שו׳ 3, ובבלי חולין קכג ע״א: בשטיח (הערוך 8,63), ותוספות על אתר.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "114"
+  ],
+  "page": 264,
+  "note_page": 630,
+  "topic": "סוגי עורות ומשמשיהם",
+  "refs": [
+   "kelim/26/5"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/26/5"
+  ],
+  "de": "2—11 סקורטיא = scortea Lederschurz, קטביליא = καταβολή Unterlage, Polster, עור החמור und עור החמר die Lederdecke des Esels und seines Treibers, Lederschurz des Flachsarbeiters und des Krämplers, Leder, auf das die gekrämpelte Wolle und das Spinngarn der Frauen fällt, Achselschurz des Lastträgers, Arbeitsschurz des Chirurgen. 12—15. Das Wiegenleder des Kindes, das Brustleder des Kindes, Kissen- und Polsterleder (עור הכר ועור הכסת). 16. Ledermatte (מחצלת).",
+  "he": "2–11. סקורטיא = scortea, סינר עור; קטביליא = καταβολή, מצע, כר; עור החמור ועור החמר, כיסוי העור של החמור ושל החמר; סינר העור של עובד הפשתן ושל הסורק; עור שעליו נופלים הצמר הסרוק והמטווה של הנשים; עור הכתף של הסבל; סינר העבודה של המנתח. 12–15. עור העריסה של התינוק, עור החזה של התינוק, עורות הכר והכסת (עור הכר ועור הכסת). 16. מחצלת עור (מחצלת).",
+  "note_de": "סקורטיא (Lwr 2,410) in bNedar 55b als כיתונא דצלא erklärt. קטבוליא (Lwr 2,523) bSabb 79a […]. MKel 26,5 ed. Lowe, RŠ und TKel bb 4,8, 594 12 עור החמור und עור החמר, in Agg. und RN nur עור החמור bezw. עור החמר. Ib. עור הכתן (T korr. הפתן) Lederschurz des Flachsarbeiters nach RN, Maim. und RŠ (anders Rieger, Techn. S. 10). Ib. עור הכר und עור הכסת s. I* 111 f., daselbst auch תוברות Quasten?, die man auf ledernen Kissen, Polstern, Säcken und Packsäcken hat. Ib. עור העריסה s. I* A. 134. Ib. fortfahrend עור הלב של קטן nach RŠ Brustwehr des Kindes gegen den Anfall der Katze (warum dann מתני הקטנים?), richtiger Maim. Schutz gegen Verunreinigung des Kindes wie das vorangehende „Bettleder“; T 594 13 עור הלוף של קטן „Wickelleder“ dürfte richtiger sein. T ib. ועור שהבנות טוות עליו. T Z. 24 מחצלת.",
+  "note_he": "סקורטיא (Lwr 2,410) מתפרש בבבלי נדרים נה ע״ב כ־כיתונא דצלא. קטבוליא (Lwr 2,523), בבלי שבת עט ע״א […]. משנה כלים כו, ה: במהדורת Lowe, בר״ש משאנץ ובתוספתא כלים בבא בתרא ד, ח, עמ׳ 594 שו׳ 12, עור החמור וכן עור החמר; בדפוסים ובערוך רק עור החמור או עור החמר. שם: עור הכתן (בתוספתא בשיבוש הפתן), סינר העור של עובד הפשתן לפי הערוך, הרמב״ם ור״ש משאנץ (ואחרת Rieger, Techn. עמ׳ 10). שם: עור הכר ועור הכסת, ראו I* עמ׳ 111 ואילך, ושם גם תוברות, גדילים?, שיש על כרים, כסתות, שקים ומרצופים של עור. שם: עור העריסה, ראו I* הערה 134. בהמשך שם: עור הלב של קטן, לפי ר״ש משאנץ מגן חזה לתינוק מפני התנפלות החתול (ואם כן מדוע מתני הקטנים?), ונכון יותר הרמב״ם: הגנה מפני טינוף התינוק, כמו ״עור המיטה״ שלפניו; הנוסח בתוספתא עמ׳ 594 שו׳ 13, עור הלוף של קטן, ״עור חיתול״, נראה נכון יותר. בתוספתא שם: ועור שהבנות טוות עליו. בתוספתא שו׳ 24: מחצלת.",
+  "unsure": "T korr. הפתן פורש כ״בשיבוש״ (korrupt); אפשר גם ״בתיקון״. ״Bettleder״ מתייחס כנראה לעור העריסה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "115"
+  ],
+  "page": 264,
+  "note_page": 630,
+  "topic": "עב כסות ותכריך ארגמן",
+  "refs": [
+   "kelim/26/6",
+   "kelim/28/8"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/26/6",
+   "kelim/28/8"
+  ],
+  "de": "Als Band-, Wickel- oder Packzeug (תכריך), Futteral (תיק = θήκη), Hülle (עב, עוב) oder Decke (חִפּוּי) hat das Leder mannigfache Verwendung. 17—22. Es kommen vor die Hüllen von Gewand (עב כסות) und Purpur (עב ארגמן) und ebenso die Bunde von Gewand und Purpur (תכריך ארגמן), bei denen man die Innenseite (תוך), Öffnung und äußere Fläche (פשוט) unterschied. Der Purpur wird immer besonders aufgeführt, weil er als kostbarer Stoff nur um so mehr der Schutzhülle bedurfte, und vielleicht sind es Stoffe ähnlicher Art, zu denen speziell die weichen Hüllen (עבים רכים) verwendet wurden.",
+  "he": "לעור שימושים רבים כחומר קשירה, כריכה או אריזה (תכריך), כנרתיק (תיק = θήκη), כעטיפה (עב, עוב) או ככיסוי (חִפּוּי). 17–22. נזכרות עטיפות של בגד (עב כסות) ושל ארגמן (עב ארגמן), וכן צרורות של בגד ושל ארגמן (תכריך ארגמן), שבהם הבחינו בין הצד הפנימי (תוך), הפתח והשטח החיצון (פשוט). הארגמן נמנה תמיד בפני עצמו, משום שכחומר יקר נזקק ביותר לעטיפה מגינה, ואולי בדים מסוג דומה הם שהעטיפות הרכות (עבים רכים) שימשו להם במיוחד.",
+  "note_de": "MKel 26,6 עב כסות, nach Maim. ein Kasten oder Kisten zur Aufbewahrung von Kleidern, nach RN 6,153 ein Filz (לבד), aus dem das Kleid gemacht wird, עב ארגמן wäre dann gefärbter Filz, doch merkt schon RŠ, daß nach TKel bb 4,9, 594 16 עור שעשאו לתכריך nur von einer Hülle die Rede sein könne (עב = עובא = חובא). Die Kontroverse der Šammaiten und Hilleliten ist überhaupt nur nach T zu verstehen: Der erste Tanna meint, jedes Lederpackzeug, wenn noch so klein, sei als wichtig und wertvoll anzusehen; darauf REl. b. RJose: dies gelte nur von der Hülle (עב) und dem Bund (תכריך) des kostbaren Purpurs, und ebenso Hilleliten: winzige Hüllen und Bunde vom Kleiderzeug (כסות) haben keine Bedeutung. MKel 28,8 העבים הרכים, vgl. jSabb 2,3, 4d unten.",
+  "note_he": "משנה כלים כו, ו: עב כסות, לפי הרמב״ם תיבה או ארגזים לשמירת בגדים, לפי הערוך 6,153 לבד (לבד) שממנו עושים את הבגד, ולפי זה עב ארגמן הוא לבד צבוע; אך כבר ר״ש משאנץ מעיר שלפי תוספתא כלים בבא בתרא ד, ט, עמ׳ 594 שו׳ 16, עור שעשאו לתכריך, אין מדובר אלא בעטיפה (עב = עובא = חובא). את מחלוקת בית שמאי ובית הלל אין להבין כלל אלא על פי התוספתא: התנא הראשון סבור שכל עטיפת עור, ותהא קטנה ככל שתהא, נחשבת חשובה ויקרת ערך; ועל כך אומר ר׳ אלעזר ב״ר יוסי: זה חל רק על העטיפה (עב) ועל הצרור (תכריך) של הארגמן היקר, וכן בית הלל: עטיפות וצרורות זעירים של בגדים (כסות) אין להם חשיבות. משנה כלים כח, ח: העבים הרכים, השוו ירושלמי שבת ב, ג, ד ע״ד למטה.",
+  "unsure": "במשנה כלים כח, ח שלפנינו: ״העבים והרכים״. המשפט מתחיל בעמ׳ 264 ונמשך בעמ׳ 265."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "117"
+  ],
+  "page": 265,
+  "note_page": 630,
+  "topic": "תיבות ושידות מעור",
+  "refs": [
+   "kelim/26/7"
+  ],
+  "fixed": {},
+  "main": [],
+  "de": "Schutzbehältnisse waren auch Kasten, Kisten und Truhen aus Leder.",
+  "he": "כלי קיבול מגינים היו גם תיבות, ארגזים ושידות מעור.",
+  "note_de": "T ib. Zu אצבע ib. (wofür RŠ MKel 26,7 עוצבא) s. A. 96.",
+  "note_he": "תוספתא שם. על אצבע שם (ובמקומו אצל ר״ש משאנץ למשנה כלים כו, ז: עוצבא) ראו הערה 96.",
+  "unsure": "ההערה נוגעת רק לנוסח המילה ״העצבה״ שבמשנה; הקטע עצמו אינו מפרש את המשנה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "118"
+  ],
+  "page": 265,
+  "note_page": 630,
+  "topic": "חיפוי עור לכלים",
+  "refs": [
+   "kelim/26/6"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/26/6"
+  ],
+  "de": "Andrer Art waren die aus Leder verfertigten Decken (חפוי) von Geräten, z. B. von Gewichten, die vor Abreibung geschützt werden sollten, ebenso hatten auch Flaschen- und Becherkasten (Bd. I, S. 74) ihre Schutzdecken, wahrscheinlich um sie auf die Reise mitnehmen zu können. Lederne Ränzel kommen schon in alter Zeit vor (ἀσκοπήρα Judith 10,6); auch die Rabbinen kennen den Ränzel (פורה = πήρα) als Träger von Marktwaren.",
+  "he": "סוג אחר היו הכיסויים העשויים עור (חפוי) של כלים, למשל של משקולות שביקשו להגן עליהן מפני שחיקה; וכן היו גם לתיבות בקבוקים וגביעים (כרך א, עמ׳ 74) כיסויי מגן, כנראה כדי שיהיה אפשר לקחתן לדרך. תרמילי עור נזכרים כבר בימי קדם (ἀσκοπήρα, יהודית י, ו); גם חז״ל מכירים את התרמיל (פורה = πήρα) לנשיאת סחורה מן השוק.",
+  "note_de": "Zu חפוי MKel 26,6 vgl. קסיא של שולחנות I* A. 37. TKel bb 4,11, 594 25 חפוי Decke von Flaschen- und Becherbehältern. Ib. 12 als חפוי bezeichnet auch das vor dem Gesichte des Esels hängende Leder.",
+  "note_he": "על חפוי, משנה כלים כו, ו, השוו קסיא של שולחנות, I* הערה 37. תוספתא כלים בבא בתרא ד, יא, עמ׳ 594 שו׳ 25: חפוי, כיסוי של כלי קיבול לבקבוקים ולגביעים. שם, יב, נקרא חפוי גם העור התלוי לפני פני החמור.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "119"
+  ],
+  "page": 265,
+  "note_page": 631,
+  "topic": "מטפחת עור",
+  "refs": [
+   "kelim/26/9",
+   "kelim/28/5",
+   "chagigah/2/7"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/26/9",
+   "kelim/28/5"
+  ],
+  "de": "Ganz allgemein ist auch die lederne Warendecke (מטפחת).",
+  "he": "נפוצה מאוד גם מטפחת העור לכיסוי סחורה (מטפחת).",
+  "note_de": "MKel 26,9 מטפחת aus Leder (was auch aus opp. כסת folgt, vgl. ib. 28,5, MChag 2,7).",
+  "note_he": "משנה כלים כו, ט: מטפחת מעור (וכך עולה גם מן הניגוד ל־כסת, השוו שם כח, ה; משנה חגיגה ב, ז).",
+  "unsure": "במשנה חגיגה ב, ז מדובר במטפחתו של אדם לעניין טהרה, ולא נאמר ממה היא עשויה."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "121"
+  ],
+  "page": 265,
+  "note_page": 631,
+  "topic": "רצועות",
+  "refs": [
+   "kelim/27/1",
+   "negaim/11/1"
+  ],
+  "fixed": {
+   "negaim/11/1": "negaim/11/11"
+  },
+  "main": [
+   "negaim/11/11"
+  ],
+  "de": "Sehr wichtig ist auch die Riemenfabrikation, die in der Hand des Riemers (רוצען lorarius) ein eigenes Gewerbe darstellte. 35—42. Er verfertigte Riemen (רציעות loramenta) zu Schuhen und Sandalen, zu Phylakterien, zur ledernen Geißel, zu Fesseln und zu sonstigen Zuchtmitteln (S. 95), Stränge für die Tiere (S. 124) und zu Wagen (S. 123), Bänder und Schleifen für Frauen (S. 46), Lederschnüre (שנצות) und Schleuder (S. 143).",
+  "he": "חשובה מאוד גם עשיית הרצועות, שבידי הרצען (רוצען lorarius) הייתה אומנות בפני עצמה. 35–42. הוא עשה רצועות (רציעות loramenta) למנעלים ולסנדלים, לתפילין, לשוט העור, לכבלים ולשאר אמצעי ענישה (עמ׳ 95), חבלי משיכה לבהמות (עמ׳ 124) ולעגלות (עמ׳ 123), סרטים ולולאות לנשים (עמ׳ 46), שרוכי עור (שנצות) וקלע (עמ׳ 143).",
+  "note_de": "Tätigkeitswort רצע gehört zu רצועה Strafriemen, also mit dem Riemen züchtigen […]; Verfertigung תפר (nicht ארג) MKel 27,1. Anders bh רצע, welches zu מרצע Pfriemen gehört […]. רצועות מנעל וסנדל MNeg 11,1, vgl. A. 108; zu Phylakterien bMenach 35b, ib. גרדומי רצועות. […] משיחות der Schleuder TKel bb 4,14, 594 32.",
+  "note_he": "הפועל רצע שייך ל־רצועה, רצועת המלקות, כלומר להלקות ברצועה […]; העשייה היא תפר (ולא ארג), משנה כלים כז, א. אחרת רצע שבלשון המקרא, השייך ל־מרצע […]. רצועות מנעל וסנדל: משנה נגעים יא, א, השוו הערה 108; לתפילין: בבלי מנחות לה ע״ב, ושם גרדומי רצועות. […] משיחות של הקלע: תוספתא כלים בבא בתרא ד, יד, עמ׳ 594 שו׳ 32.",
+  "unsure": "נדפס MNeg 11,1, אך הלשון ״רצועות מנעל וסנדל״ היא במשנה נגעים יא, יא. במשנה כלים כז, א המילה תפר אינה נמצאת; נאמר שם רק שהשק, ולא העור, מטמא משום אריג. בפנים נדפס, כפי שנראה, רציעות."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "123"
+  ],
+  "page": 265,
+  "note_page": 631,
+  "topic": "קולן, דבק",
+  "refs": [
+   "pesachim/3/7"
+  ],
+  "fixed": {
+   "pesachim/3/7": "pesachim/3/1"
+  },
+  "main": [
+   "pesachim/3/1"
+  ],
+  "de": "Ein wesentlicher Behelf seiner Arbeit (doch auch des Zimmermannes § 195) war der Leim (קולן של רצענים = κόλλα, gluten, glutinum), den er aus Häuten von Rindern, aus Lederabfällen, aus altem Leder auskochte und auch aus Fischen gewann (ἰχθυόκολλα).",
+  "he": "אמצעי עזר חיוני לעבודתו [של הרצען] (וגם לעבודת הנגר, § 195) היה הדבק (קולן של רצענים = κόλλα, gluten, glutinum), שהיה מפיק בבישול מעורות בקר, מפסולת עור ומעור ישן, וגם מדגים (ἰχθυόκολλα).",
+  "note_de": "MPesach 3,7 קולן של סופרים (vgl. j 29d 49 אמבטיות של בצק in ק״ע jedoch אבטיות); b 42b קולן של רצענים.",
+  "note_he": "משנה פסחים ג, ז: קולן של סופרים (השוו ירושלמי כט ע״ד שו׳ 49: אמבטיות של בצק, אך בקרבן העדה: אבטיות); בבלי מב ע״ב: קולן של רצענים.",
+  "unsure": "נדפס MPesach 3,7, אך ״קולן של סופרים״ הוא במשנה פסחים ג, א. במשנה מדובר בקולן של סופרים, העשוי ממין דגן, ולא בדבק מעורות. את הקיצור ק״ע פתחנו ״קרבן העדה״. המשפט מתחיל בעמ׳ 265 ונמשך בעמ׳ 266."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "124"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "נאדות, זקקין",
+  "refs": [
+   "terumot/10/8",
+   "mikvaot/9/5"
+  ],
+  "fixed": {},
+  "main": [
+   "terumot/10/8",
+   "mikvaot/9/5"
+  ],
+  "de": "Schläuche (נאד, חמת, נבל, גרב, רוקבא, זיקקא), mit deren Verfertigung und demzufolge auch mit deren Vertrieb sich besondre Arbeiter, die „Schläucher“ (זקקין) beschäftigten.",
+  "he": "נאדות (נאד, חמת, נבל, גרב, רוקבא, זיקקא), שבעשייתם, וממילא גם במכירתם, עסקו פועלים מיוחדים, ״עושי הנאדות״ (זקקין).",
+  "note_de": "MTerum 10,8 גרב für Fische […]. זקקין ed. Lowe זיקקים MMiḳw 9,5 nach Hai Schlauchträger, besser Maim. Verfertiger und Händler von Schläuchen.",
+  "note_he": "משנה תרומות י, ח: גרב לדגים […]. זקקין, במהדורת Lowe זיקקים, משנה מקוואות ט, ה: לפי רב האי נושאי נאדות, ונכון יותר הרמב״ם: עושי נאדות וסוחרים בהם.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "125"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "תורמל",
+  "refs": [
+   "kelim/19/5",
+   "yevamot/16/7",
+   "mikvaot/10/3",
+   "kelim/16/4"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/16/4",
+   "yevamot/16/7",
+   "mikvaot/10/3"
+  ],
+  "de": "Die Hirten- und Wandertasche (תורמיל) war ein wichtiger Gegenstand. Die Enden wurden eingesäumt (חסם) und miteinander vernäht (תפר), die überschüssigen Lederstreifen und Lappen abgezwickt (קנב), Täschchen (קיחות, manchmal כיס) ihr angenäht und Henkel (אזנים) ihr aufgesetzt. Bänder (ציצית) von derselben Materie hängen von ihr herunter, die beim Zubinden in Schlingen oder Schleifen (טבעות) von derselben Materie eingeführt werden; in der Öffnung durchziehen sie Lederschnüre (שנצות).",
+  "he": "תרמיל הרועים והדרך (תורמיל) היה חפץ חשוב. את השוליים אימרו (חסם) ותפרו זה לזה (תפר), את רצועות העור והקצוות העודפים קיצצו (קנב), תפרו לו כיסים קטנים (קיחות, לפעמים כיס) וקבעו בו אוזניים (אזנים). סרטים (ציצית) מאותו חומר תלויים ממנו, ובשעת הקשירה מכניסים אותם ללולאות או לטבעות (טבעות) מאותו חומר; ובפתח עוברים בו שרוכי עור (שנצות).",
+  "note_de": "Gewöhnlich zusammen mit dem Hirtenstab (מקל). Trg I Sam 17,40 für ילקוט (s. Hai zu MKel 19,5), bBeza 25b, bSabb 31a, MJebam E., TBeza 3,17, 206 23, TBm 8,17, 389 2, jŠebuʿoth 8,38c 67. „Henkel“ (אזנים) hat auch חמת MMiḳw 10,3, vgl. אודני דגרבא jMš 4,54b 67; sonst MKel 16,4.",
+  "note_he": "בדרך כלל יחד עם מקל הרועים (מקל). תרגום שמואל א יז, מ במקום ילקוט (ראו רב האי למשנה כלים יט, ה); בבלי ביצה כה ע״ב; בבלי שבת לא ע״א; משנה יבמות, סוף המסכת; תוספתא ביצה ג, יז, עמ׳ 206 שו׳ 23; תוספתא בבא מציעא ח, יז, עמ׳ 389 שו׳ 2; ירושלמי שבועות ח, לח ע״ג שו׳ 67. ״אוזניים״ (אזנים) יש גם לחמת, משנה מקוואות י, ג, השוו אודני דגרבא, ירושלמי מעשר שני ד, נד ע״ב שו׳ 67; ומלבד זאת משנה כלים טז, ד.",
+  "unsure": "משנה כלים יט, ה עוסקת במיטה ובמזרן ואין בה ילקוט או תורמל; היא מצוינת רק כמקום פירושו של רב האי, וייתכן שהמספר משובש (תורמל נזכר ביט, ח). הציצית והטבעות אמורות במשנה כלים טז, ד בסקרטיא ולא בתורמל."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "126"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "גנוגנית העני",
+  "refs": [
+   "kelim/16/7"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/16/7"
+  ],
+  "de": "Es gab deren von verschiedener Größe und Ausführung; die der Armen hießen גנונת Ränzel.",
+  "he": "היו כאלה [תרמילים] בגדלים ובעיבודים שונים; אלה של העניים נקראו גנונת, תרמיל קטן.",
+  "note_de": "MKel 16,7 גנונת Maim. (der darum an Schutzzelt, parasol, denkt, von גנן ausgehend, was J 257 annimmt; aber der Zusammenhang verlangt mit RŠ die Bedeutung תורמיל), Agg., RN, Lowe גנוגנת.",
+  "note_he": "משנה כלים טז, ז: גנונת לפי הרמב״ם (שלכן מפרש סוכך מגן, שמשייה, מן גנן, וכך מקבל J 257; אך ההקשר מחייב, עם ר״ש משאנץ, את המשמעות תורמיל); בדפוסים, בערוך ובמהדורת Lowe: גנוגנת.",
+  "unsure": "במשנה שלפנינו: ״וגנוגנית העני״."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "127"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "חמת שנעשתה תורמל",
+  "refs": [
+   "kelim/28/5"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/28/5"
+  ],
+  "de": "Aus dem Schlauch (חמת) konnte man eine Hirtentasche machen (vgl. o. S. 264).",
+  "he": "מן הנאד (חמת) היה אפשר לעשות תרמיל רועים (השוו לעיל עמ׳ 264).",
+  "note_de": "MKel 28,5.",
+  "note_he": "משנה כלים כח, ה.",
+  "unsure": ""
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "128"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "ביצים של חמת",
+  "refs": [
+   "kelim/19/8"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/19/8"
+  ],
+  "de": "Der aus einer ganzen Tierhaut gemachte Schlauch hat eo ipso Seitentaschen an den Hoden (בצים) des Tieres.",
+  "he": "לנאד העשוי מעור שלם של בהמה יש ממילא כיסי צד במקום האשכים (בצים) של הבהמה.",
+  "note_de": "MKel 19,8 (bei תיבה entspricht מגורות ib. vorher).",
+  "note_he": "משנה כלים יט, ח (בתיבה מקבילות לכך מגורות, שם קודם לכן).",
+  "unsure": "ה״מגורות״ של התיבה נזכרות במשנה כלים יט, ז."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "129"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "כרים וכסתות, קטבליא",
+  "refs": [
+   "kelim/20/1",
+   "kelim/24/11"
+  ],
+  "fixed": {},
+  "main": [],
+  "de": "Die Art und Weise der Verfertigung auch der übrigen Ledergeräte ist dem mehr oder weniger ähnlich, so z. B. die der Kissen und Polster, und einige Bestandteile, z. B. die Henkel, kommen auch bei flachen Waren (z. B. bei קטביליא No. 3) vor.",
+  "he": "אופן עשייתם של שאר כלי העור דומה לזה פחות או יותר, כגון של כרים וכסתות, וחלקים אחדים, כגון האוזניים, מצויים גם בכלים שטוחים (כגון בקטביליא, מס׳ 3).",
+  "note_de": "MKel 20,1; 24,11; vgl. A. 125.",
+  "note_he": "משנה כלים כ, א; כד, יא; השוו הערה 125.",
+  "unsure": "משניות כ, א ו־כד, יא מונות כלי עור וטומאתם אך אינן מתארות את עשייתם; אופן העשייה (כולל קטבוליא, כר וכסת) מפורש במשנה כלים טז, ד, הנזכרת בהערה 125."
+ },
+ {
+  "book": "krauss2",
+  "part": "VII",
+  "notes": [
+   "130"
+  ],
+  "page": 266,
+  "note_page": 631,
+  "topic": "שקים, מרצופין, רבצל",
+  "refs": [
+   "kelim/20/1"
+  ],
+  "fixed": {},
+  "main": [
+   "kelim/20/1"
+  ],
+  "de": "Vorratsäcke (שקין), Packsäcke (מרציפין S. 125), Futtersäcke (קרסטל S. 126), Reisetasche (כריסית), Rucksack (רבצל), Bindsack (מזרה) usw.; Ampullen oder deren Überzüge usw.",
+  "he": "שקי אגירה (שקין), שקי משא (מרציפין, עמ׳ 125), שקי מספוא (קרסטל, עמ׳ 126), תיק נסיעה (כריסית), תרמיל גב (רבצל), שק נקשר (מזרה) וכו׳; צפחות או כיסוייהן וכו׳.",
+  "note_de": "Sämtlich in MKel 20,1, vgl. T bb 4,13, 594 30 מרצופין. Zu כריסית s. I. Löw in Lwr 2,297 (von כרס Magen, Beutel, in ed. Lowe jedoch כריתית). Für מזרה (von זרר vgl. מזרן) hat Maim. unrichtig מזודה, das er mit זוודין zusammenstellt.",
+  "note_he": "כולם במשנה כלים כ, א; השוו תוספתא [כלים] בבא בתרא ד, יג, עמ׳ 594 שו׳ 30: מרצופין. על כריסית ראו I. Löw ב־Lwr 2,297 (מן כרס, קיבה, כיס; אך במהדורת Lowe: כריתית). במקום מזרה (מן זרר, השוו מזרן) גורס הרמב״ם, שלא כראוי, מזודה, וקושר זאת עם זוודין.",
+  "unsure": "במשנה שלפנינו: מרצופין, הקלוסטר, הכריתית, הרבצל והמזודה."
+ }
+]

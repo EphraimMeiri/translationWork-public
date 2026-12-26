@@ -1,0 +1,102 @@
+# Zuckermandel II: the author's corrections entered in the translation
+
+Source list: vol. II pp. 505-508, "Zu Bd. II" (= end of he/v2-483.md). Form of the marks as in vol. I: [תיקון המחבר; בגוף הספר נדפס …], [תוספת המחבר].
+
+Total 96: entered 82, no change needed 14, not found 0.
+
+- עמ׳ 1 הערה | entered | placed after the sentence on Tosefta, Mechilta and Sifra
+- עמ׳ 4 שו׳ 9 מלמטה | entered | line 9 from the bottom is in note 2a; placed at the end of its sentence
+- עמ׳ 19 הערה, שו׳ 2 מלמטה | entered
+- עמ׳ 23 שו׳ 3 | entered | the Hebrew already had the corrected order without a mark; mark added
+- עמ׳ 24 הערה 28 שו׳ 4 | entered
+- עמ׳ 25 הערה 31 שו׳ 8 מלמטה | entered | the Hebrew already read ״לאחר״ without a mark; the book prints ״לאתר״; mark added
+- עמ׳ 30 שו׳ 16 | entered
+- עמ׳ 34 הערה, שו׳ 2 | entered
+- עמ׳ 34 שו׳ 8 מלמטה | entered
+- עמ׳ 35 הערה, שו׳ 2 | entered
+- עמ׳ 40 שו׳ 5 מלמטה | entered
+- עמ׳ 42 שו׳ 9 | entered
+- עמ׳ 45 הערה 6 שו׳ 1 | entered | the list prints נזקין להפקיר; entered as להפקיר נזקיו, after p. 55 note 18a
+- עמ׳ 46 שו׳ 11 מלמטה | no change needed | Mechilta: spelling only
+- עמ׳ 47 שו׳ 10 | entered
+- עמ׳ 47 הערה 10 שו׳ 3 | entered
+- עמ׳ 54 שו׳ 5 מלמטה | entered
+- עמ׳ 54 [צ״ל 55] שו׳ 8 מלמטה | entered | the list says p. 54; the line is on p. 55 ("mit J. 5₆")
+- עמ׳ 55 הערה 18, שו׳ 2 | entered
+- עמ׳ 59 שו׳ 2 מלמטה | entered | digit worn, 3₁ or 8₁; 3₁ by the sense (M. B.K. 3, 1)
+- עמ׳ 72 הערה, שו׳ 1 | entered | the star note; the new sentence replaces the whole note (both old sentences are in the mark); the small digit after B.K. is worn, read 3₁
+- עמ׳ 78 שו׳ 8 | entered
+- עמ׳ 78 שו׳ 8 | entered
+- עמ׳ 80 שו׳ 14 | no change needed | "die Controverse": Hebrew already המחלוקת
+- עמ׳ 94 הערה 5 שו׳ 6 מלמטה | entered
+- עמ׳ 90 הערה 1 | entered
+- עמ׳ 117 הערה 1 שו׳ 2 מלמטה | entered
+- עמ׳ 123 שו׳ 12 מלמטה | entered
+- עמ׳ 123 שו׳ 1 מלמטה | entered
+- עמ׳ 124 הערה 3 שו׳ 4 | entered | there is no note 3 on p. 124; it is note 3b, and its line 4 has "in unsere M."
+- עמ׳ 127 שו׳ 18 | no change needed | Hebrew already says חייבת להיות מובנת (verstanden werden)
+- עמ׳ 133 שו׳ 4 | entered
+- עמ׳ 134 הערה 6א שו׳ 9 | entered
+- עמ׳ 143 שו׳ 3 מלמטה | entered
+- עמ׳ 161 שו׳ 18 | entered | words adapted (Miteigentümer)
+- עמ׳ 165 שו׳ 1 | no change needed | Entnahme, singular: Hebrew already בנטילת
+- עמ׳ 169 הערה 8א שו׳ 4 מלמטה | no change needed | Potestativbedingung: Hebrew already תנאי פוטסטטיבי
+- עמ׳ 176 [הערה] 11א שו׳ 2 | entered
+- עמ׳ 176 הערה 13 שו׳ 2 מלמטה | no change needed | article only (die / der)
+- עמ׳ 176 הערה 13, השורה האחרונה | entered
+- עמ׳ 178 שו׳ 7 | entered | printed digit blurred, 3 or 8; the translation had 8
+- עמ׳ 178 הערה 16 | entered
+- עמ׳ 179 שו׳ 1 מלמטה | entered
+- עמ׳ 181 הערה 19 שו׳ 4 | entered
+- עמ׳ 186 הערה 22 שו׳ 8 מלמטה | no change needed | impleta: the text already has it (the book prints impleto, 6th line from the top)
+- עמ׳ 196 שו׳ 2 | entered
+- עמ׳ 198 הערה 14 | entered | the list prints אונקלם with final mem, like the book throughout; so entered (our Hebrew list has אונקלס)
+- עמ׳ 200 הערה 20 שו׳ 1 | entered
+- עמ׳ 207 שו׳ 2 | entered | verb adapted to the singular
+- עמ׳ 209 הערה, שו׳ 1 מלמטה | entered
+- עמ׳ 218 הערה, השורה האחרונה | entered
+- עמ׳ 219 הערה 2 שו׳ 3 | entered
+- עמ׳ 220 הערה 3 שו׳ 2 | entered | the question mark of the book kept
+- עמ׳ 225 הערה 1 | no change needed | 3₅: Hebrew already has ג, ה (the book prints 35)
+- עמ׳ 229 הערה 7 שו׳ 2 | entered | sentence retranslated (noch)
+- עמ׳ 229 הערה 7, השורה האחרונה | entered | tendirte: נטה לניגוד
+- עמ׳ 230 הערה 9 שו׳ 4 | entered
+- עמ׳ 233 הערה 12א שו׳ 1 | entered
+- עמ׳ 234 הערה 2 | entered | last sentence struck out (quoted in the mark), the author's sentence put in its place
+- עמ׳ 252 הערה 1, השורה האחרונה | entered
+- עמ׳ 254 הערה 6 | entered | the Hebrew already read נעולין without a mark; the book prints כעולין; mark added
+- עמ׳ 266 הערה 1 | entered | the note is the one marked 1 on p. 266 (label 40h-N1); placed at its end
+- עמ׳ 267 הערה 2 שו׳ 10 מלמטה | entered
+- עמ׳ 270 הערה, שו׳ 4 | entered
+- עמ׳ 278 שו׳ 7 | no change needed | comma for full stop: Hebrew already has ר׳ ינאי, ר׳ יוחנן ור׳ שמעון בן לקיש
+- עמ׳ 281 שו׳ 10 | entered | the book has no chapter and section here
+- עמ׳ 283 שו׳ 7 מלמטה | entered
+- עמ׳ 286 הערה 6, השורה האחרונה | entered | "Sie" = the passage
+- עמ׳ 287 הערה 7 שו׳ 7 | entered | words adapted
+- עמ׳ 291 שו׳ 11 | no change needed | diesen: Hebrew already takes the objection as the object
+- עמ׳ 294 שו׳ 2 | entered | line 2 counted from the first line of text; if the title counts as line 1, the words belong after the first ״אסמכתא״ ("Das Wort אסמכתא")
+- עמ׳ 297 הערה, שו׳ 4 | entered
+- עמ׳ 300 הערה, שו׳ 13 מלמטה | no change needed | Vorgänger: Hebrew already קודמיו
+- עמ׳ 303 [צ״ל 305] שו׳ 13 | entered | the list says p. 303; FDP is on p. 305, line 13
+- עמ׳ 306 [צ״ל 309] הערה 22 שו׳ 5 | entered | the list says p. 306; note 22 is on p. 309 and its line 5 has § 19. The sense is not clear to me: § 17 now stands twice in the sentence, and the end of the note still opposes § 17 and § 19
+- עמ׳ 313 הערה 26 שו׳ 6 | entered
+- עמ׳ 313 הערה 26 שו׳ 10 | entered
+- עמ׳ 320 שו׳ 2 מלמטה | no change needed | eingehalten: Hebrew already לא נשמר המועד
+- עמ׳ 323 הערה 8 שו׳ 4 מלמטה | entered
+- עמ׳ 323 הערה 9 שו׳ 2 | entered
+- עמ׳ 337 הערה 6א שו׳ 2 מלמטה | entered | small digit worn, 7₈ or 7₃; 7₈ confirmed by p. 386, which cites the same Mishnah as 7₈
+- עמ׳ 364 הערה 8 שו׳ 3 מלמטה | entered
+- עמ׳ 366 הערה 13 שו׳ 1 | entered
+- עמ׳ 386 הערה 9 | entered | small digit worn, 7₇ or 7₁; 7₇ taken because p. 503 cites Keth. 7₇
+- עמ׳ 422 שו׳ 16 | entered | placed after "emendirt er nicht", inside the parenthesis
+- עמ׳ 429 שו׳ 11 | entered
+- עמ׳ 435 [צ״ל 431] שו׳ 15 | entered | the list says p. 435, where nothing fits; p. 431 line 15 has "§§ 8—10 in M.". But p. 503 cites M. 2₇₋₁₀
+- עמ׳ 442 שו׳ 22 | entered
+- עמ׳ 444 שו׳ 8 מלמטה | entered | the page has only "im folgenden § der T.", without the 7 the list mentions
+- עמ׳ 459 שו׳ 12/13 | entered | sentence recast (dass die Bedingung … nicht aufgehoben sei)
+- עמ׳ 459 שו׳ 5 מלמטה | no change needed | order of the clauses: Hebrew already ואילו אם נעשה הדבר, התנאי בטל
+- עמ׳ 463 שו׳ 1 | entered | the translator's [התנאי] dropped
+- עמ׳ 464 שו׳ 6 | entered | the Hebrew text; the mark notes the deleted full stop
+- עמ׳ 464 שו׳ 5 מלמטה | entered | first small digit of the correction worn, read 564₃₈
+- עמ׳ 488 שו׳ 16 | entered | the list says line 16, where the words do not occur; placed after "unmittelbar, ohne Pause (s. I S. 190f.)", lines 23-24
+- עמ׳ 492 שו׳ 25 | no change needed | hierüber: Hebrew already על כך

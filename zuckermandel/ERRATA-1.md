@@ -1,0 +1,168 @@
+# Zuckermandel I: the author's corrections entered in the translation
+
+Source lists: vol. I pp. 482-484 (= end of he/v1-445.md) and vol. II p. 505, "zu Bd. I". Form of the marks: [תיקון המחבר; בגוף הספר נדפס …], [תוספת המחבר]; items from vol. II carry "בסוף כרך ב".
+
+Total 157: entered 125, no change needed 17, already entered 13, not found 2.
+
+## Vol. I, pp. 482-484 (132 items)
+
+- עמ׳ 2, שורה אחרונה | entered
+- עמ׳ 3, הערה 4, שורה אחרונה | entered
+- עמ׳ 10, הערה 7, שו׳ 17 | entered | the book prints 7c (the list says 7e)
+- עמ׳ 12, שורה אחרונה | entered
+- עמ׳ 13, שו׳ 1 | entered | Micah 12, 13 as in the list, with [כך] (the verse is 2, 13)
+- עמ׳ 16, שו׳ 19 | entered
+- עמ׳ 17, הערה, שו׳ 17 מלמטה | entered
+- עמ׳ 19, שו׳ 13 מלמטה | entered
+- עמ׳ 21, שו׳ 12 מלמטה | entered
+- עמ׳ 22, שו׳ 4 מלמטה | entered
+- עמ׳ 22, הערה 8, שו׳ 3 | entered
+- עמ׳ 24, הערה 4 | entered
+- עמ׳ 34, הערה 3, סוף | no change needed | versa / vesa: spelling only
+- עמ׳ 36, הערה 32 [כך במקור] | entered | "Anm. 32 v. u." is evidently a misprint; the reading stands in the second line from the bottom of note 4
+- עמ׳ 47, הערה 1 | entered
+- עמ׳ 48, שו׳ 1 | no change needed | das / dass: Hebrew already fits
+- עמ׳ 50, הערה 1, שורה אחרונה | entered
+- עמ׳ 51, שו׳ 14 | entered | sentence retranslated (Genuss)
+- עמ׳ 52, שו׳ 8 מלמטה | entered
+- עמ׳ 53, הערה 6 | entered
+- עמ׳ 54, שו׳ 5 | no change needed | übereinstimmt / überstimmt: Hebrew already fits
+- עמ׳ 55, שו׳ 1 מלמטה | already entered
+- עמ׳ 55, הערה 1 | already entered
+- עמ׳ 56 ואילך | no change needed | Oehl / Oel: spelling only
+- עמ׳ 69, שו׳ 12 מלמטה | already entered
+- עמ׳ 69, שו׳ 7 מלמטה | already entered
+- עמ׳ 71, שו׳ 5 | already entered
+- עמ׳ 72, שו׳ 11 | already entered
+- עמ׳ 75, שו׳ 14 | already entered
+- עמ׳ 78, שו׳ 8 | already entered
+- עמ׳ 79, שורה אחרונה | already entered
+- עמ׳ 83, שו׳ 18 | already entered
+- עמ׳ 84, שו׳ 1 | already entered | he/v1-055.md; a small digit is blurred in the list image: read there as 7, 2, 4, in the Hebrew list as ז, ג, ד
+- עמ׳ 84, שו׳ 6 מלמטה | already entered
+- עמ׳ 87, שו׳ 13 מלמטה | entered
+- עמ׳ 87, שו׳ 8 מלמטה | entered
+- עמ׳ 87, שו׳ 6 מלמטה | entered
+- עמ׳ 89, שו׳ 13 | entered
+- עמ׳ 94 | entered
+- עמ׳ 97, הערה, שו׳ 1 | entered
+- עמ׳ 99, שו׳ 7 מלמטה | entered
+- עמ׳ 100, שו׳ 20 | entered
+- עמ׳ 103, שו׳ 3 | entered
+- עמ׳ 104, שו׳ 7 | entered
+- עמ׳ 105, שו׳ 9 מלמטה | entered
+- עמ׳ 108, הערה 16, סוף | not found | pp. 108-109 are missing in the scan and in the translation
+- עמ׳ 112, שו׳ 13 מלמטה | entered
+- עמ׳ 124, שו׳ 14 מלמטה | entered
+- עמ׳ 127, שו׳ 15 | entered
+- עמ׳ 128, שו׳ 8 | entered
+- עמ׳ 130, שו׳ 2 | entered
+- עמ׳ 133 | entered
+- עמ׳ 135, שו׳ 4 | entered | placed after the sentence of lines 4-6, not in the middle of it
+- עמ׳ 141, שו׳ 1 מלמטה, הערה | entered | both items of this note stand under one mark
+- עמ׳ 141, שו׳ 2 מלמטה, הערה | entered | both items of this note stand under one mark
+- עמ׳ 143, שו׳ 10 מלמטה | entered | line 10 from the bottom, the first of the two occurrences
+- עמ׳ 144, הערה, שו׳ 2 | entered
+- עמ׳ 144, הערה, שו׳ 3 | entered
+- עמ׳ 147, שו׳ 2 | entered
+- עמ׳ 148, הערה 12, שורה אחרונה | entered
+- עמ׳ 155, שו׳ 16 | no change needed | Derenburg C. / c.: Hebrew already has הנ״ל
+- עמ׳ 161, שו׳ 3 | no change needed | C. / c.: Hebrew already has הנ״ל
+- עמ׳ 161, שו׳ 5 מלמטה | entered
+- עמ׳ 168, שו׳ 4 | entered | the line is evidently counted from the bottom; placed after ״כאחת״
+- עמ׳ 174, שו׳ 6 מלמטה | no change needed | Verwarnung: spelling only
+- עמ׳ 175, הערה, שו׳ 3 | no change needed | Verwarnung(en): spelling only
+- עמ׳ 175, שו׳ 7 מלמטה | no change needed | Verwarnung(en): spelling only
+- עמ׳ 190, הערה 1 | entered
+- עמ׳ 192, שו׳ 1 מלמטה | entered
+- עמ׳ 192, הערה 4ב, שורה אחרונה | entered
+- עמ׳ 192, תחת B. | not found | p. 192 has no section B., and the Mishnah that Frankel means is not evident; text left as it was
+- עמ׳ 193, הערה 5א | entered
+- עמ׳ 194, שו׳ 2 | entered
+- עמ׳ 195, שו׳ 20 | entered | placed at the end of the row of examples, before "המפרשים"
+- עמ׳ 196, הערה 10, שו׳ 1 | entered
+- עמ׳ 200, הערה, שו׳ 1 | entered
+- עמ׳ 201, שו׳ 6 מלמטה | entered
+- עמ׳ 207, השורה שלפני האחרונה | entered
+- עמ׳ 232, הערה 1 | entered
+- עמ׳ 243, הערה 1, שו׳ 2 | entered
+- עמ׳ 244, שו׳ 4 | entered
+- עמ׳ 252 | no change needed | the vowelled word already has the corrected vowels
+- עמ׳ 257, שו׳ 11 | entered | the list says 3, 5 but the book prints 2, 5
+- עמ׳ 271, הערה 4, שו׳ 8 | entered | the occurrence in line 8 of the note
+- עמ׳ 278, הערה, שו׳ 1 | entered
+- עמ׳ 287, הערה 6, שו׳ 1 | entered | the words that depend on it adapted
+- עמ׳ 289, הערה, שו׳ 6 | entered
+- עמ׳ 289, הערה 1, שו׳ 3 | entered
+- עמ׳ 303, הערה, שו׳ 16 מלמטה | entered
+- עמ׳ 304, הערה 1, שו׳ 2 | entered | 37e as printed in the list, with [כך]
+- עמ׳ 308, שו׳ 9 | no change needed | fasst / fast: Hebrew already has כמעט
+- עמ׳ 312, הערה 1, שו׳ 1 | no change needed | comma only: Hebrew already has כה, ה, כ
+- עמ׳ 312, הערה 1, שו׳ 4 | entered | struck out, with a mark
+- עמ׳ 314, הערה, שו׳ 2 מלמטה | entered
+- עמ׳ 316, שו׳ 12 | entered
+- עמ׳ 318, הערה 10, שו׳ 2 ו־4 | entered
+- עמ׳ 320, שו׳ 11, 12 מלמטה | entered
+- עמ׳ 321, שו׳ 1 | entered
+- עמ׳ 321, הערה 15, שו׳ 7, 8 | entered
+- עמ׳ 324, הערה 1 | entered
+- עמ׳ 325, שו׳ 3 | entered
+- עמ׳ 329, שו׳ 14 | entered | reference struck out, with a mark
+- עמ׳ 333, הערה, שו׳ 1 | entered
+- עמ׳ 345, הערה 3, שו׳ 5 | entered
+- עמ׳ 346, שו׳ 11 | entered
+- עמ׳ 346, הערה 6, שורה אחרונה | entered
+- עמ׳ 350, שו׳ 6 | entered
+- עמ׳ 351, שו׳ 14 מלמטה | entered
+- עמ׳ 353, שו׳ 3 | entered
+- עמ׳ 362, הערה, שו׳ 2 מלמטה | entered
+- עמ׳ 363, הערה, שו׳ 5 מלמטה | entered | both items of this line refer to one reference; one mark
+- עמ׳ 363, הערה, שו׳ 5 מלמטה | entered | both items of this line refer to one reference; one mark
+- עמ׳ 366, הערה 12, שו׳ 5 | no change needed | befand / stattfand: Hebrew already says הייתה מחלוקת
+- עמ׳ 371, הערה 7א, שו׳ 1 | entered
+- עמ׳ 384 | entered | added after the sentence on Frankel's Mebo; the list gives no line
+- עמ׳ 395, הערה 10, שו׳ 8 | entered
+- עמ׳ 395, הערה 10, שו׳ 9 מלמטה | entered
+- עמ׳ 397, הערה 11, שו׳ 2 | entered
+- עמ׳ 401, שו׳ 7 | no change needed | misprinted siglum: Hebrew already has הרמב״ם
+- עמ׳ 401, שו׳ 17 | no change needed | misprinted siglum: Hebrew already has הרמב״ם
+- עמ׳ 416, הערה 1, שו׳ 1 | entered
+- עמ׳ 427, הערה, שו׳ 3 | entered
+- עמ׳ 428, שו׳ 12 | entered
+- עמ׳ 445, הערה 1, שו׳ 3 | entered
+- עמ׳ 445, הערה 1, שו׳ 2 | entered
+- עמ׳ 456, שו׳ 7 מלמטה | entered | words adapted (dieses)
+- עמ׳ 459, הערה, שו׳ 10 מלמטה | no change needed | oben / obere: Hebrew already has העליונה
+- עמ׳ 460, שו׳ 10 מלמטה | entered
+- עמ׳ 462, שו׳ 6 מלמטה | no change needed | such / auch: Hebrew already has גם
+- עמ׳ 464, שו׳ 3 | entered
+- עמ׳ 464, הערה 4, שו׳ 3 | entered
+- עמ׳ 481, הערה 7 | entered | added at the end of the note
+
+## Vol. II, p. 505, "zu Bd. I" (25 items)
+
+- p. XIX | entered | pointer to vol. II p. XV (Baruch), at the entry JbB in v1-sigla
+- p. XXVIII, line 18 from bottom | entered | "der erste Teil"; words adapted (Ittur, v1-sigla)
+- p. 85, line 13 | entered
+- p. 96, line 15 | entered | S. 271 with small 4 read as p. 271 note 4
+- p. 126, line 12 | entered | stands in note 8a
+- p. 167, note 4 | entered | pointer to the preface p. XIV
+- p. 200, "note 12", line 10 | entered | the note is no. 19 in the book; "12" is evidently a misprint
+- p. 214, line 10 from bottom | already entered
+- p. 259 | entered | pointer to the preface p. XIV, after "(ראו לעיל סי׳ 9)"; the list gives no line
+- p. 273, note 6, line 1 | entered
+- p. 289, note, line 2 | entered | Schekalim for Joma
+- p. 313, line 18 | entered
+- p. 330, line 6 from bottom | entered
+- p. 440, line 11 | entered | § 5 for § 6
+- p. 461, note 1 | entered | § 3
+- p. 461, last line | entered | b. Sabbath 23a, placed at the end of the source list in note 1 (last line of the page)
+- p. 468, line 6 from bottom | entered
+- p. 471, note, line 10 | entered
+- p. 471, note 10b | entered
+- p. 473, note, line 3 | entered
+- p. 474, note (Grätz) | entered | the list gives no line; placed at the end of note 12, before the star note. Which change "diese Aenderung" means is not said
+- p. 474, line 17 | entered | p. 18 for p. 16
+- p. 475, line 1 | entered | p. 472 note, for p. 477
+- p. 479, line 10 from bottom | entered
+- p. 480, note, line 14 | entered
