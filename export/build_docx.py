@@ -59,7 +59,7 @@ def fixrun(r):
     ts=r.findall(qn('w:t'))
     if len(ts)!=1 or len([c for c in r if c.tag!=qn('w:rPr')])!=1: return
     parts=[]
-    for p in re.split(r'(⟦(?:\d+|[IVXLC]+)⟧)',ts[0].text or ''):   # page marks first: a Roman number is not a Latin word
+    for p in re.split(r'(⟦(?:\d+|[IVXLC]+)⟧|[\u0700-\u074f\u0860-\u086f]+)',ts[0].text or ''):
         if p: parts+=[(False,p)] if p[0]=='⟦' and p[-1]=='⟧' else segs(p)
     parent=r.getparent(); at=parent.index(r); parent.remove(r)
     for ltr,t in parts:
@@ -67,6 +67,11 @@ def fixrun(r):
         x.text=f'[עמ׳ {pg[1]}]' if pg else t; x.set('{http://www.w3.org/XML/1998/namespace}space','preserve')
         pr=n.find(qn('w:rPr'))
         if pr is None: pr=OxmlElement('w:rPr'); n.insert(0,pr)
+        if re.fullmatch(r'[\u0700-\u074f\u0860-\u086f]+', t):
+            # Default Hebrew fonts can leave a blank space for the entire word.
+            for old in pr.findall(qn('w:rFonts')): pr.remove(old)
+            syr='Noto Sans Syriac'
+            pr.insert(int(pr.find(qn('w:rStyle')) is not None),el('w:rFonts',ascii=syr,hAnsi=syr,cs=syr))
         if pr.find(qn('w:b')) is not None and pr.find(qn('w:bCs')) is None: pr.find(qn('w:b')).addnext(el('w:bCs'))
         if pg:
             for tag in('w:b','w:bCs'):

@@ -1,5 +1,5 @@
-"""Run from repository root with Pandoc 3.6 and Python 3."""
-import re,subprocess,zipfile,concurrent.futures
+"""Run from repository root with Pandoc 3.6 and Python 3. Optional arguments: names of editions to rebuild."""
+import re,subprocess,sys,zipfile,concurrent.futures
 from pathlib import Path
 he=Path('markdown/he')
 he.mkdir(parents=True,exist_ok=True)
@@ -14,4 +14,4 @@ def convert(p):
     s=subprocess.check_output(cmd,cwd=he).decode()
     (he/(name+'.md')).write_text(s)
 with concurrent.futures.ThreadPoolExecutor(3) as pool:
-    list(pool.map(convert,sorted(Path('export').glob('*.docx'))))
+    list(pool.map(convert,sorted(p for p in Path('export').glob('*.docx') if len(sys.argv)<2 or p.stem in sys.argv[1:])))
