@@ -118,6 +118,7 @@ Suggested credit — [תיקון טבת / Ephraim Meiri and contributors](https:
 | [theodor-zunz](export/theodor-zunz.docx) | [MD](markdown/he/theodor-zunz.md) | [JSONL](records/theodor-zunz.jsonl) | J. Theodor, *Das Zunz’sche Buch über die „gottesdienstlichen Vorträge“ und der heutige Stand der Midraschforschung*, MGWJ 38 (1894) |
 | [vogelstein-rieger-1](export/vogelstein-rieger-1.docx) | [MD](markdown/he/vogelstein-rieger-1.md) | [JSONL](records/vogelstein-rieger-1.jsonl) | H. Vogelstein, P. Rieger, *Geschichte der Juden in Rom* I, Berlin 1896 |
 | [vogelstein-rieger-2](export/vogelstein-rieger-2.docx) | [MD](markdown/he/vogelstein-rieger-2.md) | [JSONL](records/vogelstein-rieger-2.jsonl) | H. Vogelstein, P. Rieger, *Geschichte der Juden in Rom* II, Berlin 1895 |
+| [ziegler-koenigsgleichnisse](export/ziegler-koenigsgleichnisse.docx) | [MD](markdown/he/ziegler-koenigsgleichnisse.md) | [JSONL](records/ziegler-koenigsgleichnisse.jsonl) | I. Ziegler, *Die Königsgleichnisse des Midrasch, beleuchtet durch die römische Kaiserzeit*, Breslau 1903 |
 | [zuckermandel-1](export/zuckermandel-1.docx) | [MD](markdown/he/zuckermandel-1.md) | [JSONL](records/zuckermandel-1.jsonl) | M. S. Zuckermandel, *Tosefta, Mischna und Boraitha in ihrem Verhältnis zueinander* I, Frankfurt a. M. 1908 |
 | [zuckermandel-2](export/zuckermandel-2.docx) | [MD](markdown/he/zuckermandel-2.md) | [JSONL](records/zuckermandel-2.jsonl) | M. S. Zuckermandel, *Tosefta, Mischna und Boraitha in ihrem Verhältnis zueinander* II, Frankfurt a. M. 1909 |
 
@@ -170,6 +171,7 @@ Each `he/` directory contains Hebrew Markdown. Files ending in `.doubts.md` reco
 - [spanier/akzente](spanier/akzente/he/)
 - [steinschneider](steinschneider/he/)
 - [vogelstein-rieger](vogelstein-rieger/he/)
+- [ziegler-koenigsgleichnisse](ziegler-koenigsgleichnisse/he/)
 - [zuckermandel](zuckermandel/he/)
 
 ## Source text

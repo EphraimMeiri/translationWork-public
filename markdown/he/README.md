@@ -97,5 +97,6 @@ Each row follows one Word export. Source links can include multiple scans or art
 | [theodor-zunz](theodor-zunz.md) | [JSONL](../../records/theodor-zunz.jsonl) | — |
 | [vogelstein-rieger-1](vogelstein-rieger-1.md) | [JSONL](../../records/vogelstein-rieger-1.jsonl) | [1](../ocr/vogelstein-rieger-rom-1-1896.md) |
 | [vogelstein-rieger-2](vogelstein-rieger-2.md) | [JSONL](../../records/vogelstein-rieger-2.jsonl) | [1](../ocr/vogelstein-rieger-rom-2-1895.md) |
+| [ziegler-koenigsgleichnisse](ziegler-koenigsgleichnisse.md) | [JSONL](../../records/ziegler-koenigsgleichnisse.jsonl) | — |
 | [zuckermandel-1](zuckermandel-1.md) | [JSONL](../../records/zuckermandel-1.jsonl) | [1](../ocr/zuckermandel-tosefta-1908.md) |
 | [zuckermandel-2](zuckermandel-2.md) | [JSONL](../../records/zuckermandel-2.jsonl) | [1](../ocr/zuckermandel-tosefta-1908.md) |
