@@ -95,6 +95,8 @@ Suggested credit — [תיקון טבת / Ephraim Meiri and contributors](https:
 | [loew-pflanzennamen](export/loew-pflanzennamen.docx) | [MD](markdown/he/loew-pflanzennamen.md) | [JSONL](records/loew-pflanzennamen.jsonl) | I. Löw, *Aramaeische Pflanzennamen*, Leipzig 1881 |
 | [noeldeke-mandaeisch](export/noeldeke-mandaeisch.docx) | [MD](markdown/he/noeldeke-mandaeisch.md) | [JSONL](records/noeldeke-mandaeisch.jsonl) | Th. Nöldeke, *Mandäische Grammatik*, Halle 1875 |
 | [noeldeke](export/noeldeke.docx) | [MD](markdown/he/noeldeke.md) | [JSONL](records/noeldeke.jsonl) | Th. Nöldeke, *Kurzgefasste syrische Grammatik*, Leipzig 1898 |
+| [sachs-beitraege-1](export/sachs-beitraege-1.docx) | [MD](markdown/he/sachs-beitraege-1.md) | [JSONL](records/sachs-beitraege-1.jsonl) | M. Sachs, *Beiträge zur Sprach- und Alterthumsforschung. Aus jüdischen Quellen* I, Berlin 1852 |
+| [sachs-beitraege-2](export/sachs-beitraege-2.docx) | [MD](markdown/he/sachs-beitraege-2.md) | [JSONL](records/sachs-beitraege-2.jsonl) | M. Sachs, *Beiträge zur Sprach- und Alterthumsforschung. Aus jüdischen Quellen* II, Berlin 1854 |
 | [schlesinger-satzlehre](export/schlesinger-satzlehre.docx) | [MD](markdown/he/schlesinger-satzlehre.md) | [JSONL](records/schlesinger-satzlehre.jsonl) | M. Schlesinger, *Satzlehre der aramäischen Sprache des babylonischen Talmuds*, Leipzig 1928 |
 | [spanier-akzente](export/spanier-akzente.docx) | [MD](markdown/he/spanier-akzente.md) | [JSONL](records/spanier-akzente.jsonl) | A. Spanier, *Die massoretischen Akzente*, Berlin 1927 |
 | [spanier-tosefta](export/spanier-tosefta.docx) | [MD](markdown/he/spanier-tosefta.md) | [JSONL](records/spanier-tosefta.jsonl) | A. Spanier, *Die Toseftaperiode in der tannaitischen Literatur*, Berlin 1922 |
@@ -163,6 +165,8 @@ Each `he/` directory contains Hebrew Markdown. Files ending in `.doubts.md` reco
 - [periodicals/horovitz-politik](periodicals/horovitz-politik/he/)
 - [periodicals/lerner-rabba](periodicals/lerner-rabba/he/)
 - [periodicals/theodor](periodicals/theodor/he/)
+- [sachs-beitraege/1](sachs-beitraege/1/he/)
+- [sachs-beitraege/2](sachs-beitraege/2/he/)
 - [spanier/akzente](spanier/akzente/he/)
 - [steinschneider](steinschneider/he/)
 - [vogelstein-rieger](vogelstein-rieger/he/)

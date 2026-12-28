@@ -49,7 +49,7 @@ SELECT={
  'spanier-akzente':('spanier/akzente',('',)),
 }
 # No separate source text in this release. The scans are cited in each edition.
-NO_OCR={'bacher-review-notes','hoffmann-gerichtshof','schlesinger-satzlehre','bacher-grammar','bacher-avot','krauss-mekhilta','bacher-notizen','bacher-esther','bacher-raschi','bacher-schulwesen','bacher-tanchuma','berliner-lex','lerner-rabba','brockelmann-1','loew-flora-1','loew-flora-3','loew-flora-4'}
+NO_OCR={'bacher-review-notes','hoffmann-gerichtshof','schlesinger-satzlehre','bacher-grammar','bacher-avot','krauss-mekhilta','bacher-notizen','bacher-esther','bacher-raschi','bacher-schulwesen','bacher-tanchuma','berliner-lex','lerner-rabba','brockelmann-1','loew-flora-1','loew-flora-3','loew-flora-4','sachs-beitraege-1','sachs-beitraege-2'}
 def drafts(n):
     mgwj={'agron','caesarea','dunasch','hadassi','ibn-balaam','job-targum','psalms-targum','wortvertauschungen'}
     short=n.removeprefix('bacher-')
@@ -57,6 +57,7 @@ def drafts(n):
     for root in ['vogelstein-rieger','zuckermandel']:
         if n.startswith(root+'-'):return root,'v'+n[-1]+'-*'
     if n.startswith('krauss2-'):return 'krauss2','*'
+    if n.startswith('sachs-beitraege-'):return 'sachs-beitraege/'+n[-1],'*'
     if n=='bacher-ibn-janah':return 'bacher-abulwalid','*'
     if n=='steinschneider-front':return 'steinschneider','front*'
     if n.startswith('loew-'):return n.replace('-','/',1),'*'

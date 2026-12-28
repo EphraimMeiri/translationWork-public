@@ -74,6 +74,8 @@ Each row follows one Word export. Source links can include multiple scans or art
 | [loew-pflanzennamen](loew-pflanzennamen.md) | [JSONL](../../records/loew-pflanzennamen.jsonl) | [1](../ocr/loew-pflanzennamen-1881.md) · [2](../ocr/aramischepflanze00lowi.md) |
 | [noeldeke-mandaeisch](noeldeke-mandaeisch.md) | [JSONL](../../records/noeldeke-mandaeisch.jsonl) | [1](../ocr/noeldeke-mandaeisch-1875.md) |
 | [noeldeke](noeldeke.md) | [JSONL](../../records/noeldeke.jsonl) | [1](../ocr/noeldeke-syrisch-1898.md) |
+| [sachs-beitraege-1](sachs-beitraege-1.md) | [JSONL](../../records/sachs-beitraege-1.jsonl) | — |
+| [sachs-beitraege-2](sachs-beitraege-2.md) | [JSONL](../../records/sachs-beitraege-2.jsonl) | — |
 | [schlesinger-satzlehre](schlesinger-satzlehre.md) | [JSONL](../../records/schlesinger-satzlehre.jsonl) | — |
 | [spanier-akzente](spanier-akzente.md) | [JSONL](../../records/spanier-akzente.jsonl) | [1](../ocr/spanier-akzente-1927.md) |
 | [spanier-tosefta](spanier-tosefta.md) | [JSONL](../../records/spanier-tosefta.jsonl) | [1](../ocr/spanier-toseftaperiode-1922.md) |
