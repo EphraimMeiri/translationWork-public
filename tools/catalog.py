@@ -49,7 +49,9 @@ SELECT={
  'spanier-akzente':('spanier/akzente',('',)),
 }
 # No separate source text in this release. The scans are cited in each edition.
-NO_OCR={'bacher-review-notes','hoffmann-gerichtshof','schlesinger-satzlehre','bacher-grammar','bacher-avot','krauss-mekhilta','bacher-notizen','bacher-esther','bacher-raschi','bacher-schulwesen','bacher-tanchuma','berliner-lex','lerner-rabba','brockelmann-1','loew-flora-1','loew-flora-3','loew-flora-4','sachs-beitraege-1','sachs-beitraege-2','ziegler-koenigsgleichnisse'}
+NO_OCR={'bacher-review-notes','hoffmann-gerichtshof','schlesinger-satzlehre','bacher-grammar','bacher-avot','krauss-mekhilta','bacher-notizen','bacher-esther','bacher-raschi','bacher-schulwesen','bacher-tanchuma','berliner-lex','lerner-rabba','brockelmann-1','loew-flora-1','loew-flora-3','loew-flora-4','sachs-beitraege-1','sachs-beitraege-2','ziegler-koenigsgleichnisse','poznanski-geonim','poznanski-ibn-chiquitilla'}
+# Contributed from outside: Word files only, not covered by the project license.
+CONTRIB={'poznanski-geonim':'David Yosef','poznanski-ibn-chiquitilla':'David Yosef'}
 def drafts(n):
     mgwj={'agron','caesarea','dunasch','hadassi','ibn-balaam','job-targum','psalms-targum','wortvertauschungen'}
     short=n.removeprefix('bacher-')
@@ -94,7 +96,7 @@ def main():
         else:
             root,pat=drafts(n)
             sections=sorted(str(q) for folder in ['he','review'] for q in Path(root,folder).glob(pat+'.md'))
-        assert sections or n in {w['id'] for w in OLD if not w['related_files']} or n=='bacher-review-notes',n
+        assert sections or n in {w['id'] for w in OLD if not w['related_files']} or n=='bacher-review-notes' or n in CONTRIB,n
         if n.startswith('krauss2-'):
             lo,hi={'family':(1,147),'agriculture':(148,236),'trades':(249,309),'commerce':(316,416),'pp147-182':(148,182)}[n[8:]]
             sections=[f for f in sections if lo<=int(Path(f).name[1:4])<=hi]
@@ -123,9 +125,9 @@ def main():
                     assert a.read_bytes()==doc.read('word/media/'+a.name)
                     assert str(a.relative_to('markdown/he')) in text
         assert not (collections.Counter(re.findall('[א-ת]',''.join(r['text'] for r in rows)))-collections.Counter(re.findall('[א-ת]',text))),n
-        works.append(dict(id=n,citation=titles[n],language='he',kind='notes' if n=='bacher-review-notes' else 'sample' if n=='krauss2-pp147-182' else 'translation',docx=str(p),markdown=str(md),jsonl=str(records),paragraphs=len(rows)-len(notes),footnotes=len(notes),ocr_ids=ids,related_files=sections))
+        works.append(dict(id=n,citation=titles[n],language='he',kind='notes' if n=='bacher-review-notes' else 'sample' if n=='krauss2-pp147-182' else 'translation',docx=str(p),markdown=str(md),jsonl=str(records),paragraphs=len(rows)-len(notes),footnotes=len(notes),ocr_ids=ids,related_files=sections,**(dict(contributor=CONTRIB[n],license='none stated; not covered by the project license') if n in CONTRIB else {})))
     dump('catalog.json',dict(schema_version=1,credit='תיקון טבת / Ephraim Meiri and contributors',project_license='CC-BY-4.0',license_scope='Project contributions only',repository='https://github.com/EphraimMeiri/translationWork-public',works=works,ocr=sources,draft_collections=[dict(path='krauss3/he',ocr_ids=['krauss-archaeologie-3','talmudischearch03krau'])],bilingual_excerpts=sorted(str(p) for p in Path('mishnah-panel/out2').glob('*.json')),page_ocr='mishnah-panel/v2_pages.json'))
-    links=['# Hebrew editions','', 'Each row follows one Word export. Source links can include multiple scans or article installments. See the [reuse guide](../../REUSE.md).','','| Edition | Records | OCR in Markdown |','|---|---|---|']
+    links=['# Hebrew editions','', 'Each row follows one Word export. Source links can include multiple scans or article installments. See the [reuse guide](../../REUSE.md). The two Poznański translations, contributed by David Yosef, are not covered by the project license.','','| Edition | Records | OCR in Markdown |','|---|---|---|']
     for w in works:
         key=w['id']
         src=' · '.join(f'[{i}](../ocr/{x}.md)' for i,x in enumerate(w['ocr_ids'],1)) or '—'

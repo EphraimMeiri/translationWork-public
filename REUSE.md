@@ -49,6 +49,6 @@ for row in rows:
 
 ## Attribution and verification
 
-Credit **תיקון טבת / Ephraim Meiri and contributors**, name the original author and work, link to [this repository](https://github.com/EphraimMeiri/translationWork-public) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and describe changes. The license covers project contributions only. Check AI-assisted drafts and OCR against print before quoting.
+Credit **תיקון טבת / Ephraim Meiri and contributors**, name the original author and work, link to [this repository](https://github.com/EphraimMeiri/translationWork-public) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and describe changes. The license covers project contributions only. It does not cover works whose catalog entry has a `license` field, such as the two Poznański translations contributed by David Yosef: ask before reusing those. Check AI-assisted drafts and OCR against print before quoting.
 
 The full checkout contains all paths. A format-specific ZIP includes the catalog for discovery and only its selected files. To regenerate from a full checkout, run `python3 tools/markdown_editions.py`, `python3 tools/records.py`, then `python3 tools/catalog.py` with Python 3.10+ and Pandoc 3.6.4. The catalog builder verifies note counts, Hebrew letter counts and illustration links.

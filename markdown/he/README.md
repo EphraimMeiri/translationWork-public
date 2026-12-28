@@ -1,6 +1,6 @@
 # Hebrew editions
 
-Each row follows one Word export. Source links can include multiple scans or article installments. See the [reuse guide](../../REUSE.md).
+Each row follows one Word export. Source links can include multiple scans or article installments. See the [reuse guide](../../REUSE.md). The two Poznański translations, contributed by David Yosef, are not covered by the project license.
 
 | Edition | Records | OCR in Markdown |
 |---|---|---|
@@ -74,6 +74,8 @@ Each row follows one Word export. Source links can include multiple scans or art
 | [loew-pflanzennamen](loew-pflanzennamen.md) | [JSONL](../../records/loew-pflanzennamen.jsonl) | [1](../ocr/loew-pflanzennamen-1881.md) · [2](../ocr/aramischepflanze00lowi.md) |
 | [noeldeke-mandaeisch](noeldeke-mandaeisch.md) | [JSONL](../../records/noeldeke-mandaeisch.jsonl) | [1](../ocr/noeldeke-mandaeisch-1875.md) |
 | [noeldeke](noeldeke.md) | [JSONL](../../records/noeldeke.jsonl) | [1](../ocr/noeldeke-syrisch-1898.md) |
+| [poznanski-geonim](poznanski-geonim.md) | [JSONL](../../records/poznanski-geonim.jsonl) | — |
+| [poznanski-ibn-chiquitilla](poznanski-ibn-chiquitilla.md) | [JSONL](../../records/poznanski-ibn-chiquitilla.jsonl) | — |
 | [sachs-beitraege-1](sachs-beitraege-1.md) | [JSONL](../../records/sachs-beitraege-1.jsonl) | — |
 | [sachs-beitraege-2](sachs-beitraege-2.md) | [JSONL](../../records/sachs-beitraege-2.jsonl) | — |
 | [schlesinger-satzlehre](schlesinger-satzlehre.md) | [JSONL](../../records/schlesinger-satzlehre.jsonl) | — |

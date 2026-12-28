@@ -19,6 +19,8 @@ Choose an edition below or browse the [editable drafts](#editable-drafts). These
 
 The project's contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([license text](LICENSE)). You can share, adapt and use any portion commercially. Give appropriate credit, link to the license and identify changes. The license covers rights the project controls. It does not restrict public-domain material or grant rights in third-party content.
 
+**Exception.** The Hebrew translations `poznanski-geonim` and `poznanski-ibn-chiquitilla`, in every format, were contributed by David Yosef, who agreed to their inclusion here. No reuse license has been stated for them, so CC BY 4.0 does not cover them. Ask for permission before republishing or adapting them. They were made outside this project and have not been checked here against the German.
+
 Suggested credit — [תיקון טבת / Ephraim Meiri and contributors](https://github.com/EphraimMeiri/translationWork-public), Hebrew draft of [author and work], [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Add a description of any changes.
 
 ## Editions and notes
@@ -95,6 +97,8 @@ Suggested credit — [תיקון טבת / Ephraim Meiri and contributors](https:
 | [loew-pflanzennamen](export/loew-pflanzennamen.docx) | [MD](markdown/he/loew-pflanzennamen.md) | [JSONL](records/loew-pflanzennamen.jsonl) | I. Löw, *Aramaeische Pflanzennamen*, Leipzig 1881 |
 | [noeldeke-mandaeisch](export/noeldeke-mandaeisch.docx) | [MD](markdown/he/noeldeke-mandaeisch.md) | [JSONL](records/noeldeke-mandaeisch.jsonl) | Th. Nöldeke, *Mandäische Grammatik*, Halle 1875 |
 | [noeldeke](export/noeldeke.docx) | [MD](markdown/he/noeldeke.md) | [JSONL](records/noeldeke.jsonl) | Th. Nöldeke, *Kurzgefasste syrische Grammatik*, Leipzig 1898 |
+| [poznanski-geonim](export/poznanski-geonim.docx) | [MD](markdown/he/poznanski-geonim.md) | [JSONL](records/poznanski-geonim.jsonl) | S. Poznański, *Babylonische Geonim im nachgaonäischen Zeitalter*, Berlin 1914 · contributed by David Yosef, not under CC BY |
+| [poznanski-ibn-chiquitilla](export/poznanski-ibn-chiquitilla.docx) | [MD](markdown/he/poznanski-ibn-chiquitilla.md) | [JSONL](records/poznanski-ibn-chiquitilla.jsonl) | S. Poznański, *Mose b. Samuel Hakkohen ibn Chiquitilla*, Leipzig 1895 · contributed by David Yosef, not under CC BY |
 | [sachs-beitraege-1](export/sachs-beitraege-1.docx) | [MD](markdown/he/sachs-beitraege-1.md) | [JSONL](records/sachs-beitraege-1.jsonl) | M. Sachs, *Beiträge zur Sprach- und Alterthumsforschung. Aus jüdischen Quellen* I, Berlin 1852 |
 | [sachs-beitraege-2](export/sachs-beitraege-2.docx) | [MD](markdown/he/sachs-beitraege-2.md) | [JSONL](records/sachs-beitraege-2.jsonl) | M. Sachs, *Beiträge zur Sprach- und Alterthumsforschung. Aus jüdischen Quellen* II, Berlin 1854 |
 | [schlesinger-satzlehre](export/schlesinger-satzlehre.docx) | [MD](markdown/he/schlesinger-satzlehre.md) | [JSONL](records/schlesinger-satzlehre.jsonl) | M. Schlesinger, *Satzlehre der aramäischen Sprache des babylonischen Talmuds*, Leipzig 1928 |

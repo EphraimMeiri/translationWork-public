@@ -3043,6 +3043,36 @@
       ]
     },
     {
+      "id": "poznanski-geonim",
+      "citation": "S. Poznański, *Babylonische Geonim im nachgaonäischen Zeitalter*, Berlin 1914 · contributed by David Yosef, not under CC BY",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/poznanski-geonim.docx",
+      "markdown": "markdown/he/poznanski-geonim.md",
+      "jsonl": "records/poznanski-geonim.jsonl",
+      "paragraphs": 1927,
+      "footnotes": 612,
+      "ocr_ids": [],
+      "related_files": [],
+      "contributor": "David Yosef",
+      "license": "none stated; not covered by the project license"
+    },
+    {
+      "id": "poznanski-ibn-chiquitilla",
+      "citation": "S. Poznański, *Mose b. Samuel Hakkohen ibn Chiquitilla*, Leipzig 1895 · contributed by David Yosef, not under CC BY",
+      "language": "he",
+      "kind": "translation",
+      "docx": "export/poznanski-ibn-chiquitilla.docx",
+      "markdown": "markdown/he/poznanski-ibn-chiquitilla.md",
+      "jsonl": "records/poznanski-ibn-chiquitilla.jsonl",
+      "paragraphs": 709,
+      "footnotes": 562,
+      "ocr_ids": [],
+      "related_files": [],
+      "contributor": "David Yosef",
+      "license": "none stated; not covered by the project license"
+    },
+    {
       "id": "sachs-beitraege-1",
       "citation": "M. Sachs, *Beiträge zur Sprach- und Alterthumsforschung. Aus jüdischen Quellen* I, Berlin 1852",
       "language": "he",
